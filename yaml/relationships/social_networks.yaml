@@ -1,0 +1,64 @@
+# ============================================================================
+# Medieval Social Networks Configuration
+# ============================================================================
+# Three overlapping spatial networks replacing the programmatic calls in
+# create_world_medieval_updated.py.
+#
+# network_type pool_type notes are intentionally minimal for spatial
+# builders — pool filtering is handled internally by the W-S algorithm
+# operating on geography.get_units_by_level().
+# ============================================================================
+
+networks:
+
+  # --------------------------------------------------------------------------
+  # 1. Intra-settlement network — Watts-Strogatz within each smallest unit
+  # --------------------------------------------------------------------------
+  - name: social_contacts_local
+    network_type: local_social_network
+    pool_type: geographic
+    pool:
+      level: MBD_Temp_ID
+    algorithm: watts_strogatz
+    mean_count: 4
+    clustering_level: 0.8
+    storage_key: social_contacts_local
+    assign_activity:
+      contact_activity_key: residence
+      activity_key: social_contacts_local
+
+  # --------------------------------------------------------------------------
+  # 2. Near-range inter-settlement — annulus [0.01, 4.0] km
+  # --------------------------------------------------------------------------
+  - name: social_contacts_near
+    network_type: spatial_social_network
+    pool_type: geographic
+    pool:
+      level: MBD_Temp_ID
+      min_km: 0.01
+      max_km: 4.0
+    algorithm: watts_strogatz
+    mean_count: 4
+    clustering_level: 0.9
+    storage_key: social_contacts_near
+    assign_activity:
+      contact_activity_key: residence
+      activity_key: social_contacts_near
+
+  # --------------------------------------------------------------------------
+  # 3. Medium-range inter-settlement — annulus [3.0, 12.0] km
+  # --------------------------------------------------------------------------
+  - name: social_contacts_med
+    network_type: spatial_social_network
+    pool_type: geographic
+    pool:
+      level: MBD_Temp_ID
+      min_km: 3.0
+      max_km: 12.0
+    algorithm: watts_strogatz
+    mean_count: 4
+    clustering_level: 0.9
+    storage_key: social_contacts_med
+    assign_activity:
+      contact_activity_key: residence
+      activity_key: social_contacts_med

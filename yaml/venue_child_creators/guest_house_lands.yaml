@@ -1,0 +1,44 @@
+# VenueChildCreator Configuration - Guest House Lands
+#
+# Same as household_lands.yaml, but for guest_house venues (households
+# converted to host travellers). The resident host family still works a
+# land, same as any ordinary household.
+
+parent_venue_type: guest_house   # Parent venues to process
+child_venue_type: land           # Type of child venues to create
+
+# No grouping - create exactly one land per guest_house
+group_by_attribute: null
+
+# High capacity ensures only one land is created per guest_house
+max_capacity: 100
+
+# Minimum members needed to create a land
+min_capacity: 1
+
+# Filter: Only assign members aged 12 and above to the land
+member_filters:
+  - attribute: "age"
+    type: "numerical"
+    min: 12
+
+# Exclude the "guest" subset - travellers staying here must not become
+# spurious land workers
+exclude_subset_keys: ["guest"]
+
+# Properties to add to each created land venue
+child_properties:
+  capacity: 100
+
+# Distribution strategy (not really relevant with one child per guest_house)
+distribution_strategy: even
+
+# ========================================
+# ACTIVITY MANAGEMENT
+# ========================================
+
+activity_map_key: "primary_activity"
+subset_key: "worker"
+
+replace_parent_activity: false
+remove_from_parent: false
