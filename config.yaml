@@ -13,7 +13,7 @@ geography:
   levels: ["MBD_Temp_ID", "County", "Country"]
 
   # Load all geographical units (ignores all filters below if true)
-  load_all: true
+  load_all: false
 
   # ========================================
   # FILTER - Specify which geographical units to load
@@ -25,7 +25,7 @@ geography:
     level: County
 
     # Codes to filter (for small lists, comma-separated)
-    codes: ["DURHAM", "NORTHUMBERLAND"]
+    codes: ['DEVON', 'DORSET','SOMERSET','WILTSHIRE','HAMPSHIRE']  # ["DURHAM", "NORTHUMBERLAND"]
     #codes: ["County Durham"]
 
     # Or specify a file path with codes (for large lists)
@@ -74,6 +74,21 @@ fairs:
   # at JUNE2 runtime; written onto each fair calendar_event row per band)
   day_trip_compliance_rate: 0.9
   lodging_compliance_rate: 0.2
+
+# ========================================
+# MARKETS
+# ========================================
+
+markets:
+  # Set to false to skip market venue/activity creation entirely
+  enabled: true
+
+  # Path to market-towns source data
+  data_file: "../my_may/world_specific_code/MedievalYaml/data/Market_towns.csv"
+
+  # Max distance (km) from a town's raw coordinates to its nearest loaded
+  # geo_unit for the town to count as in-region (else skipped)
+  max_distance_km: 10
 
 # ========================================
 # HOUSEHOLDS

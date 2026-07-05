@@ -21,6 +21,7 @@ from may.venue_child_creator import VenueChildCreator
 from may.utils.debug_output import export_venue_allocations, export_people, print_world_examples, export_relationships
 from world_specific_code.MedievalYaml.travel_assignment import assign_travel_activities, convert_to_guest_houses, assign_sailing_activities
 from world_specific_code.MedievalYaml.lords_land_assignment import assign_lords_land_venues
+from world_specific_code.MedievalYaml.market_assignment import assign_market_venues
 from world_specific_code.MedievalYaml.fair_assignment import load_fair_venues
 from world_specific_code.MedievalYaml.calendar_event_registry import CalendarEventRegistry
 
@@ -160,6 +161,14 @@ def main():
     )
 
     assign_lords_land_venues(world)
+
+    markets_config = config.get("markets", {})
+    if markets_config.get("enabled", True):
+        assign_market_venues(
+            world,
+            market_towns_csv_path=markets_config.get("data_file", "../my_may/world_specific_code/MedievalYaml/data/Market_towns.csv"),
+            max_distance_km=markets_config.get("max_distance_km", 10),
+        )
 
     # ========================================
     # TIMELINE - Unified Event Processing

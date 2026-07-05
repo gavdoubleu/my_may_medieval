@@ -1,21 +1,32 @@
+class FakePerson:
+    def __init__(self, age):
+        self.age = age
+        self.activity_map = {}
+
+
 class FakeVenue:
     def __init__(self, venue_id, venue_type, geo_unit, properties=None):
         self.id = venue_id
         self.venue_type = venue_type
         self.geo_unit = geo_unit
         self.properties = properties or {}
+        self.subsets = {}
 
     def migrate_subsets_to(self, other_venue):
         pass
 
+    def add_to_subset(self, person, subset_key=None, activity_name=None):
+        self.subsets.setdefault(subset_key, []).append(person)
+        person.activity_map.setdefault(activity_name, []).append(self)
+
 
 class FakeGeoUnit:
-    def __init__(self, id, name, lat, lon, num_households=0, num_people=0):
+    def __init__(self, id, name, lat, lon, num_households=0, num_people=0, people=None):
         self.id = id
         self.name = name
         self.coordinates = (lat, lon)
         self.venues = [FakeVenue(f"household_{i}", "household", self) for i in range(num_households)]
-        self.people = [object() for _ in range(num_people)]
+        self.people = people if people is not None else [object() for _ in range(num_people)]
 
     def get_venues_by_type(self, venue_type):
         return [venue for venue in self.venues if venue.venue_type == venue_type]
