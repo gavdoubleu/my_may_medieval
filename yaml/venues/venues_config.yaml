@@ -247,6 +247,12 @@ venue_types:
     is_residence: false
     description: "Lord's land — labour obligation for villagers in small manors"
 
+  monastic_house:
+    enabled: true
+    filename: religious_residences.csv
+    description: "Monasteries, priories, nunneries etc. housing religious residents"
+    is_residence: true  # People live here
+
   church:
     enabled: true
     filename: churches.csv
