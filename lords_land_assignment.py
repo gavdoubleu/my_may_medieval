@@ -6,7 +6,8 @@ logger = logging.getLogger("lords_land")
 def assign_lords_land_venues(world, population_threshold=1000, min_age=13):
     """
     Create one lords_land venue per small geo_unit and assign lords_land_work
-    activity to all lay residents aged > 12 (the religious work in their house).
+    activity to all lay residents aged > 12 (the religious work in their house,
+    priests at their church).
 
     Args:
         world: World object
@@ -31,7 +32,7 @@ def assign_lords_land_venues(world, population_threshold=1000, min_age=13):
         venues_created += 1
 
         for person in people:
-            if person.age >= min_age and not person.properties.get("religious"):
+            if person.age >= min_age and not person.properties.get("religious") and not person.properties.get("priest"):
                 venue.add_to_subset(
                     person,
                     subset_key="worker",

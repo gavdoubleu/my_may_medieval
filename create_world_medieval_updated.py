@@ -24,6 +24,7 @@ from world_specific_code.MedievalYaml.lords_land_assignment import assign_lords_
 from world_specific_code.MedievalYaml.market_assignment import assign_market_venues
 from world_specific_code.MedievalYaml.fair_assignment import load_fair_venues
 from world_specific_code.MedievalYaml.religious_residents import create_religious_residents
+from world_specific_code.MedievalYaml.priest_allocation import allocate_priests
 from world_specific_code.MedievalYaml.calendar_event_registry import CalendarEventRegistry
 
 from may.social_networks import SocialNetworkBuilder
@@ -130,6 +131,18 @@ def main():
         male_demography_path=os.path.join(population.data_dir, male_file),
         female_demography_path=os.path.join(population.data_dir, female_file),
         min_age=religious_config.get("min_age", 10),
+    )
+
+    # Priests: one adult man per parish church leaves his household to live at the church
+    priests_config = config.get("priests", {})
+    allocate_priests(
+        world,
+        settlement_parishes_path=priests_config.get(
+            "settlement_parishes_file",
+            "../my_may/world_specific_code/MedievalYaml/data/parish_churches/settlement_parish_churches.csv",
+        ),
+        male_demography_path=os.path.join(population.data_dir, male_file),
+        min_age=priests_config.get("min_age", 24),
     )
     logger.info(world)
 

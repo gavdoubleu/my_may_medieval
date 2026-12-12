@@ -28,6 +28,7 @@ A full-England world `.h5` built by `create_world_medieval_updated.py` from the 
 - [Place religious houses in or beside settlements](tickets/05-religious-houses-to-settlements.md): 1 km threshold; 672 houses in S units, 145 in 144 minted `R…` units (County + parish of nearest S); `build_religious_residence_venues.py`.
 - [How are religious residents created on top of the population?](tickets/06-create-religious-residents.md): new people created after households (`religious_residents.py`), ages ≥10 from the national lay profile, `religious` + `monastic_order` props; 0-resident houses dropped; excluded from travel/sailing/lords land/workplace.
 - [Implement religious_residents.py](tickets/12-implement-religious-residents.md): 13,947 religious created after households; 798 houses, 138 R units (zero demography rows); world build script stale vs MAY preflight API.
+- [Allocate one priest per parish church](tickets/07-allocate-priests.md): `priest_allocation.py` after religious; household man ≥24, unpartnered preferred, church settlement → rest of Parish → create; `church` now a residence, subset `priest`.
 
 ## Not yet specified
 

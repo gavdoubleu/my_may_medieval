@@ -61,6 +61,16 @@ religious:
 
 
 # ========================================
+# PRIESTS
+# ========================================
+
+priests:
+  # One priest per parish church: an adult man from the church settlement (else elsewhere in the Parish)
+  min_age: 24  # canonical minimum age for priestly ordination (Council of Vienne, 1311)
+  settlement_parishes_file: "../my_may/world_specific_code/MedievalYaml/data/parish_churches/settlement_parish_churches.csv"
+
+
+# ========================================
 # VENUES
 # ========================================
 

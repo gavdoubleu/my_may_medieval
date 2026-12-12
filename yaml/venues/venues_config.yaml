@@ -256,8 +256,8 @@ venue_types:
   church:
     enabled: true
     filename: churches.csv
-    description: "Place of worship"
-    is_residence: false
+    description: "Parish church; its priest lives here (priest_allocation.py)"
+    is_residence: true  # The priest lives here
     
     # subset_categories:
     #   - name: "Kids"
