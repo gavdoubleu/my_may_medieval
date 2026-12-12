@@ -73,3 +73,47 @@ def test_two_towns_snapping_to_same_geo_unit_share_one_venue(tmp_path):
     assert len(market_venues) == 1
     # Person is only added once, not once per town snapping to the same geo_unit.
     assert len(market_venues[0].subsets["visitor"]) == 1
+
+
+def test_town_with_settlement_id_is_keyed_to_its_settlement_geo_unit(tmp_path):
+    residents = [FakePerson(30)]
+    geo_units = [
+        FakeGeoUnit(1, "S000001", HOST_LAT, HOST_LON),
+        FakeGeoUnit(2, "S001632", HOST_LAT, HOST_LON + 0.05, people=residents),  # not nearest
+    ]
+    world = FakeWorld(geo_units)
+    market_towns_csv_path = _write_market_towns_csv(tmp_path, [{**_one_town_row(), "settlement_id": 1632}])
+
+    assign_market_venues(world, market_towns_csv_path)
+
+    market_venues = [venue for venue in world.venues.created_venues if venue.venue_type == "market"]
+    assert [venue.geo_unit.name for venue in market_venues] == ["S001632"]
+
+
+def test_town_whose_settlement_geo_unit_is_not_loaded_is_skipped(tmp_path):
+    geo_units = [
+        FakeGeoUnit(1, "S000001", HOST_LAT, HOST_LON),
+        FakeGeoUnit(2, "S000002", HOST_LAT, HOST_LON + 0.05),
+    ]
+    world = FakeWorld(geo_units)
+    market_towns_csv_path = _write_market_towns_csv(tmp_path, [{**_one_town_row(), "settlement_id": 1632}])
+
+    assign_market_venues(world, market_towns_csv_path)
+
+    assert len(world.venues.created_venues) == 0
+
+
+def test_town_without_settlement_id_falls_back_to_nearest_geo_unit(tmp_path):
+    geo_units = [
+        FakeGeoUnit(1, "S000001", HOST_LAT, HOST_LON),
+        FakeGeoUnit(2, "S000002", HOST_LAT + 5, HOST_LON + 5),
+    ]
+    world = FakeWorld(geo_units)
+    market_towns_csv_path = _write_market_towns_csv(tmp_path, [
+        {**_one_town_row(), "settlement_id": float("nan")},
+    ])
+
+    assign_market_venues(world, market_towns_csv_path)
+
+    market_venues = [venue for venue in world.venues.created_venues if venue.venue_type == "market"]
+    assert [venue.geo_unit.name for venue in market_venues] == ["S000001"]

@@ -3,10 +3,11 @@ import math
 
 import numpy as np
 import pandas as pd
-from scipy.spatial import cKDTree
 
-from may.social_networks.builder_functions.geo.geo_neighbors import _extract_coordinates, _km_to_degrees_adjusted
+from may.social_networks.builder_functions.geo.geo_neighbors import _km_to_degrees_adjusted
 from may.social_networks.builder_functions.spatial_kernels import _haversine_km
+
+from hosting_geo_unit import HostingGeoUnitResolver
 
 logger = logging.getLogger("fair_assignment")
 
@@ -77,18 +78,19 @@ def load_fair_venues(
     CalendarEvent per band (day-trip, lodging) registered with `registry`.
 
     Each row of fairs_csv_path with a computed feast date is treated as a single
-    feast occurrence (a recurrence of the same feast across 1348/1349 is two
-    separate occurrences). Its hosting geo_unit is the nearest geo_unit centroid
-    to its raw lat/lon; one fair Venue is created per hosting geo_unit (shared
-    across all feasts hosted there). The catchment geo_unit-set for a
+    feast occurrence (a recurrence of the same feast across years is separate
+    occurrences). Its hosting geo_unit is S{settlement_id:06d}, else (no
+    settlement_id) the nearest geo_unit centroid to its raw lat/lon; one fair
+    Venue is created per hosting geo_unit (shared across all feasts hosted
+    there). The catchment geo_unit-set for a
     (hosting geo_unit, band) pair is computed once and reused for every feast
-    hosted there. Feasts whose nearest geo_unit is farther than
-    catchment_radius_km from the raw coordinates (i.e. the fair isn't really
-    within the currently-loaded geography) are skipped entirely.
+    hosted there. Feasts whose settlement geo_unit is not loaded, or (without a
+    settlement_id) whose nearest geo_unit is farther than catchment_radius_km
+    from the raw coordinates, are skipped entirely as out-of-region.
 
     Args:
         world: World object containing geography and venues.
-        fairs_csv_path: Path to fairs_dates.csv (Place_ID_GAZ, MODNAME, Fair_Feast,
+        fairs_csv_path: Path to fairs_dates.csv (Place_ID_GAZ, MODNAME, settlement_id, Fair_Feast,
             Fair_Duration_Days, Latitude, Longitude, Year, Fair_Feast_Date_Computed).
         registry: CalendarEventRegistry to record day-trip/lodging events into.
         day_trip_compliance_rate: Compliance fraction for Fair_day_trip events.
@@ -103,10 +105,8 @@ def load_fair_venues(
         f"and will be loaded; {len(fairs_df) - len(surviving_fairs)} dropped."
     )
 
-    smallest_level = world.geography.levels[0]
-    all_geo_units = list(world.geography.get_units_by_level(smallest_level).values())
-    coords_lon_lat, geo_units = _extract_coordinates(all_geo_units)
-    tree = cKDTree(coords_lon_lat)
+    resolver = HostingGeoUnitResolver(world, catchment_radius_km)
+    coords_lon_lat, geo_units, tree = resolver.coords_lon_lat, resolver.geo_units, resolver.tree
 
     bands = _fair_bands(day_trip_radius_km, catchment_radius_km)
     max_catchment_deg = _km_to_degrees_adjusted(catchment_radius_km, coords_lon_lat) * 1.2
@@ -115,19 +115,12 @@ def load_fair_venues(
     candidates_by_hosting_geo_unit = {}
     guest_houses_provisioned_by_hosting_geo_unit = set()
     feasts_allocated = 0
-    feasts_skipped_out_of_region = 0
 
     for feast_id, row in surviving_fairs.iterrows():
-        fair_lat, fair_lon = row['Latitude'], row['Longitude']
-
-        _, nearest_index = tree.query([fair_lon, fair_lat])
-        hosting_geo_unit = geo_units[nearest_index]
-        host_lat, host_lon = hosting_geo_unit.coordinates
-
-        nearest_distance_km = _haversine_km(fair_lon, fair_lat, host_lon, host_lat)
-        if nearest_distance_km > catchment_radius_km:
-            feasts_skipped_out_of_region += 1
+        hosting_geo_unit = resolver.resolve(row)
+        if hosting_geo_unit is None:
             continue
+        host_lat, host_lon = hosting_geo_unit.coordinates
 
         if hosting_geo_unit.name not in venues_by_hosting_geo_unit:
             venues_by_hosting_geo_unit[hosting_geo_unit.name] = world.venues.create_venue(
@@ -185,6 +178,7 @@ def load_fair_venues(
 
     logger.info(
         f"fairs: created {len(venues_by_hosting_geo_unit)} venues, "
-        f"{feasts_allocated} feasts allocated, "
-        f"{feasts_skipped_out_of_region} skipped as out-of-region."
+        f"{feasts_allocated} feasts allocated "
+        f"({resolver.counts['by_settlement_id']} by settlement_id, {resolver.counts['by_nearest']} by nearest), "
+        f"{resolver.counts['out_of_region']} skipped as out-of-region."
     )

@@ -112,3 +112,18 @@ def test_two_feasts_at_same_hosting_geo_unit_share_venue_but_not_calendar_events
     assert len(calendar_events_df) == 4  # 2 feasts x 2 bands
     assert calendar_events_df["catchment_rule_id"].nunique() == 4
     assert sorted(calendar_events_df["duration_days"].unique()) == [3, 7]
+
+
+def test_feast_with_settlement_id_is_hosted_at_its_settlement_geo_unit(tmp_path):
+    geo_units = [
+        FakeGeoUnit(1, "S000001", HOST_LAT, HOST_LON, num_households=10),
+        FakeGeoUnit(2, "S001632", HOST_LAT, HOST_LON + 0.05, num_households=10),  # not nearest
+    ]
+    world = FakeWorld(geo_units)
+    fairs_csv_path = _write_fairs_csv(tmp_path, [{**_one_feast_row(), "settlement_id": 1632}])
+    registry = CalendarEventRegistry()
+
+    load_fair_venues(world, fairs_csv_path, registry)
+
+    calendar_events_df, _ = registry.to_dataframes()
+    assert set(calendar_events_df["hosting_geo_unit_id"]) == {2}
