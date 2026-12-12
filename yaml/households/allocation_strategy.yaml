@@ -36,7 +36,12 @@ steps:
     
     max_households: null
     refresh_pools: true
-    enable_demotion: false         # Force the assumption to be met
+    # Adult-poor settlements: a family short of adults becomes a single parent
+    enable_demotion: true
+    demotion_rules:
+      "1 0 1": "Single Parent"
+      "0 0 2": "Medieval Couple"
+      "0 0 1": "Single Adult"
 
   # ---------------------------------------------
   # WAVE 2: ADULT COUPLES
@@ -52,7 +57,10 @@ steps:
     
     max_households: null
     refresh_pools: false
+    # An odd Adult (counts round up) lives alone
     enable_demotion: true
+    demotion_rules:
+      "0 0 1": "Single Adult"
 
   # ---------------------------------------------
   - name: "Excess Kids"
@@ -92,3 +100,42 @@ steps:
       mean: 3
       min: 0     
       max: 10
+
+  # ---------------------------------------------
+  # OVERFLOW: place every child still unhoused
+  # ---------------------------------------------
+  # The excess steps draw how many to add, so adult-poor settlements keep
+  # leftover children. Overflow adds all of them to households in their own
+  # settlement, ignoring capacity, preferring families.
+  - name: "Overflow Kids"
+    type: "household_overflow"
+    refresh_pools: false
+    target_patterns:
+      - "Adults with children"
+      - "Adults only"
+    add_category: "Kids"
+    pattern_bias:
+      "Adults with children": 5.0
+      "Adults only": 1.0
+
+  - name: "Overflow Young Adults"
+    type: "household_overflow"
+    refresh_pools: false
+    target_patterns:
+      - "Adults with children"
+      - "Adults only"
+    add_category: "Young Adults"
+    pattern_bias:
+      "Adults with children": 2.0
+      "Adults only": 1.0
+
+  - name: "Overflow Adults"
+    type: "household_overflow"
+    refresh_pools: false
+    target_patterns:
+      - "Adults with children"
+      - "Adults only"
+    add_category: "Adults"
+    pattern_bias:
+      "Adults with children": 1.0
+      "Adults only": 2.0

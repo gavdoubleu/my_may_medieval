@@ -123,7 +123,7 @@ households:
   data_dir: "../my_may/world_specific_code/MedievalYaml/data/households"
 
   # Household composition data file (CSV with patterns like ">=2 >=0 2 0")
-  data_file: "household_comp_simple.csv"
+  data_file: "household_comp_lay_subsidies.csv"
 
   # Configuration file for age categories and demotion rules
   config_file: "../my_may/world_specific_code/MedievalYaml/yaml/households/households_config.yaml"

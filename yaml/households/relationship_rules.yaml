@@ -84,6 +84,41 @@ rules:
         creates_romantic_couple: true
 
   # =============================================
+  # SINGLE PARENT
+  # =============================================
+  # Target: 1 Kid, 1 Adult (a Nuclear Family demoted for want of adults)
+  # Enforces the same Parent-Child age gap as the Nuclear Family
+  # =============================================
+  - name: "Single Parent"
+    patterns:
+      - ">=1 >=0 >=0"
+
+    roles:
+      child:
+        categories: ["Kids"]
+        count: 1
+      parent:
+        categories: ["Adults"]
+        count: 1
+
+    selection_order:
+      - child
+      - parent
+
+    constraints:
+      - type: "numerical_attribute_difference"
+        attribute: "age"
+        role_1: "parent"
+        role_2: "child"
+        min_difference: 14
+        max_difference: 50
+        preferred_distribution:
+          type: "normal"
+          mean: 28
+          std: 6
+          tolerance: 10
+
+  # =============================================
   # MEDIEVAL COUPLE (No kids)
   # =============================================
   - name: "Medieval Couple"
