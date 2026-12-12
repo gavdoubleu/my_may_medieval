@@ -1,818 +1,818 @@
 geo_unit,name,monastic_order,male_residents,female_residents,latitude,longitude
-TEMP000136,Mottisfont,Augustinian canons,13.0,0.0,51.041427,-1.535646
-TEMP000194,Barton,Augustinian canons,5.0,0.0,50.747136,-1.264722
-TEMP000200,Carisbrooke,Benedictine monks,6.0,0.0,50.691416,-1.313317
-TEMP000223,Beeston,Augustinian canons,8.0,0.0,52.938294,1.223739
-TEMP000292,Hempton or Damsend or Fakenhamdam,Augustinian canons,4.0,0.0,52.826283,0.842401
-TEMP000309,Norwich,Carmelite friars,50.0,0.0,52.634016,1.301195
-TEMP000324,Peterstone,Augustinian canons,6.0,0.0,52.952027,0.76957
-TEMP000363,Welle or Well Hall in Gayton,Benedictine monks,16.0,0.0,52.752293,0.554707
-TEMP000414,Tandridge,Augustinian canons,7.0,0.0,51.25391,-0.027509
-TEMP000419,Waverley,Cistercian monks,50.0,0.0,51.200301,-0.75985
-TEMP000455,Watton,Gilbertine canons & nuns,13.0,59.0,53.934263,-0.44481
-TEMP000518,Ellingham,Benedictine monks,16.0,0.0,50.873716,-1.796679
-TEMP000542,Netley or Letley or Edwardstow,Cistercian monks,15.0,0.0,50.878627,-1.357533
-TEMP000566,Stratfield Saye,Benedictine monks,16.0,0.0,51.373416,-0.984186
-TEMP000584,Christchurch (Twyneham),Augustinian canons,26.0,0.0,50.732158,-1.774223
-TEMP000610,Aldeby,Benedictine monks,4.0,0.0,52.48345,1.608354
-TEMP000619,Blackborough,Benedictine nuns,0.0,23.0,52.698635,0.47474
-TEMP000665,"Thetford, St Mary",Cluniac monks,22.0,0.0,52.417542,0.741601
-TEMP000699,Norman's Burrow or Normansburgh,Cluniac monks,3.0,0.0,52.781071,0.803416
-TEMP000373,Reigate,Augustinian canons,6.0,0.0,51.235429,-0.205143
-TEMP000763,Tooting,Benedictine monks,16.0,0.0,51.433322,-0.165546
-TEMP000813,Warter,Augustinian canons,13.0,0.0,53.942426,-0.676087
-TEMP000858,Hamble,Benedictine monks,16.0,0.0,50.858927,-1.315365
-TEMP000165,Romsey,Benedictine nuns,0.0,90.0,50.989587,-1.501173
-TEMP000309,Norwich Cathedral,Benedictine monks,60.0,0.0,52.631917,1.300682
-TEMP000240,Old Buckenham,Augustinian canons,16.0,0.0,52.491638,1.050295
-TEMP000956,Castle Acre,Cluniac monks,26.0,0.0,52.70223,0.686298
-TEMP000980,Mountjoy,Augustinian canons,6.0,0.0,52.725322,1.194506
-TEMP000989,"Horsham, St Faith",Benedictine monks,13.0,0.0,52.688253,1.277418
-TEMP000999,Lessingham,Benedictine monks,16.0,0.0,52.801007,1.547069
-TEMP000680,Ingham,Trinitarian brothers,16.0,0.0,52.778603,1.543747
-TEMP001022,Shouldham,Gilbertine canons & nuns,12.0,13.0,52.657353,0.482863
-TEMP001032,Docking,Benedictine monks,16.0,0.0,52.901479,0.62275
-TEMP001059,Southwark or St Mary Overy,Augustinian canons,19.0,0.0,51.506117,-0.092217
-TEMP000435,Westminster,Benedictine monks,70.0,0.0,51.500374,-0.127036
-TEMP001263,Binham,Benedictine monks,14.0,0.0,52.917229,0.948033
-TEMP000334,Field Dalling,Cistercian monks,16.0,0.0,52.91099,0.981822
-TEMP001333,Slevesholm or Slusham,Cluniac monks,16.0,0.0,52.535331,0.508371
-TEMP001382,Harmondsworth,Benedictine monks,16.0,0.0,51.48928,-0.478959
-TEMP001385,Hounslow,Trinitarian brothers,16.0,0.0,51.468771,-0.363681
-TEMP001419,Nun Keeling,Benedictine nuns,0.0,16.0,53.934731,-0.256951
-TEMP001511,Appuldurcombe,Benedictine monks,3.0,0.0,50.617105,-1.233731
-TEMP001238,"Isle of Wight, St Cross",Benedictine monks,16.0,0.0,50.702634,-1.296005
-TEMP001546,Bromholm,Cluniac monks,19.0,0.0,52.845362,1.484091
-TEMP001585,Langley (Norfolk),Premonstratensian canons,16.0,0.0,52.572684,1.484473
-TEMP000304,Marham or Marham Barbara,Cistercian nuns,0.0,15.0,52.658141,0.523884
-TEMP001634,Sheen,Carmelite friars,0.0,0.0,51.460213,-0.303772
-TEMP001828,Great Massingham or Datforde,Augustinian canons,5.0,0.0,52.775011,0.658496
-TEMP001853,Westacre or West Acre,Augustinian canons,26.0,0.0,52.705187,0.634665
-TEMP001964,Andwell,Benedictine monks,16.0,0.0,51.268677,-1.013834
-TEMP002048,Quarr,Cistercian monks,14.0,0.0,50.730791,-1.19977
-TEMP002058,Bromehill,Augustinian canons,7.0,0.0,52.457441,0.633261
-TEMP002062,Carrow or Carhoe,Benedictine nuns,0.0,19.0,52.618212,1.310941
-TEMP002065,Coxford or Rudham,Augustinian canons,13.0,0.0,52.826975,0.740781
-TEMP002128,Chertsey,Benedictine monks,25.0,0.0,51.392462,-0.502295
-TEMP000431,"London, St Mary, Clerkenwell",Augustinian canonesses,0.0,26.0,51.523672,-0.10561
-TEMP002177,Ruislip,Benedictine monks,16.0,0.0,51.576633,-0.426659
-TEMP002209,Wilberfoss,Benedictine nuns,0.0,20.0,53.949937,-0.884609
-TEMP002229,Beaulieu,Cistercian monks,36.0,0.0,50.82031,-1.450879
-TEMP002232,Breamore,Augustinian canons,12.0,0.0,50.95995,-1.770231
-TEMP002290,Wendling,Premonstratensian canons,16.0,0.0,52.677944,0.866524
-TEMP002353,"Wereham, St Winwaloe or Werehem or Wirham",Benedictine monks,16.0,0.0,52.607262,0.491269
-TEMP000359,Walsingham,Augustinian canons,26.0,0.0,52.891181,0.873409
-TEMP002526,Snelshall,Benedictine monks,6.0,0.0,52.002617,-0.812401
-TEMP002547,Wymondley or Little Wymondley,Augustinian canons,7.0,0.0,51.936894,-0.228959
-TEMP002631,Hailes,Cistercian monks,28.0,0.0,51.969658,-1.928226
-TEMP002642,Newent,Benedictine monks,16.0,0.0,51.930926,-2.404269
-TEMP002659,Westbury-on-Trym,Benedictine monks,16.0,0.0,51.49302,-2.616446
-TEMP002721,Arbury,Augustinian canons,5.0,0.0,52.500364,-1.508274
-TEMP002736,Monks Kirby,Benedictine monks,16.0,0.0,52.443937,-1.321715
-TEMP002749,Kenilworth,Augustinian canons,26.0,0.0,52.348888,-1.583164
-TEMP002850,Poughley,Augustinian canons,6.0,0.0,51.476833,-1.401502
-TEMP002975,Brimpsfield,Benedictine monks,16.0,0.0,51.813807,-2.085531
-TEMP002984,Horsley,Augustinian canons,2.0,0.0,51.680529,-2.235702
-TEMP003135,Northallerton,Carmelite friars,0.0,0.0,54.342052,-1.435501
-TEMP000219,Wymondham,Benedictine monks,20.0,0.0,52.570508,1.107707
-TEMP003256,Wing,Benedictine monks,16.0,0.0,51.894825,-0.720254
-TEMP003273,St Giles in the Wood or Woodchurch or Flamstead,Benedictine nuns,0.0,19.0,51.819626,-0.435936
-TEMP003300,Hertford,Benedictine monks,6.0,0.0,51.79921,-0.075081
-TEMP003300,"Hertford, Trinitarian Friars",Trinitarian brothers,16.0,0.0,51.79921,-0.075081
-TEMP003313,Milton,Benedictine monks,40.0,0.0,50.819883,-2.286701
-TEMP003321,Bindon,Cistercian monks,10.0,0.0,50.680032,-2.208201
-TEMP003359,Stanley St Leonard,Benedictine monks,16.0,0.0,51.727168,-2.288068
-TEMP003451,Maxstoke,Augustinian canons,13.0,0.0,52.479603,-1.655407
-TEMP003457,Warmington,Benedictine monks,16.0,0.0,52.123412,-1.402541
-TEMP003545,Guisborough,Augustinian canons,26.0,0.0,54.535583,-1.05417
-TEMP003546,Handale or Grendale,Cistercian nuns,0.0,14.0,54.531325,-0.880558
-TEMP003566,Malton,Gilbertine canons,20.0,0.0,54.142149,-0.778419
-TEMP003567,Begare,Cistercian monks,16.0,0.0,54.428196,-1.63775
-TEMP003734,Cirencester,Augustinian canons,40.0,0.0,51.717628,-1.968098
-TEMP003797,Cartmel,Augustinian canons,10.0,0.0,54.201271,-2.952414
-TEMP003881,Upholland,Benedictine monks,13.0,0.0,53.540382,-2.721243
-TEMP003920,Coverham,Premonstratensian canons,16.0,0.0,54.272258,-1.841809
-TEMP003930,Ellerton,Cistercian nuns,0.0,8.0,54.370264,-1.881453
-TEMP003988,Steventon,Benedictine monks,16.0,0.0,51.619529,-1.33262
-TEMP004002,Chetwode,Augustinian canons,3.0,0.0,51.96304,-1.068592
-TEMP004014,Lavendon,Premonstratensian canons,16.0,0.0,52.173012,-0.68233
-TEMP003681,Ware,Benedictine monks,16.0,0.0,51.812674,-0.032871
-TEMP004105,Kingswood,Cistercian monks,20.0,0.0,51.626298,-2.366824
-TEMP004132,Winchcombe,Benedictine monks,50.0,0.0,51.952296,-1.967933
-TEMP004150,Conishead,Augustinian canons,9.0,0.0,54.173371,-3.067191
-TEMP004218,Baysdale or Basedale,Cistercian nuns,0.0,13.0,54.452079,-1.043555
-TEMP004233,Egglestone or Eggleston,Premonstratensian canons,16.0,0.0,54.531132,-1.905329
-TEMP004298,Biddlesden,Cistercian monks,16.0,0.0,52.053867,-1.078608
-TEMP004324,Newton Longville,Cluniac monks,2.0,0.0,51.973719,-0.766883
-TEMP002552,New Bigging or Hitchin,Gilbertine canons,16.0,0.0,51.947452,-0.276312
-TEMP004357,Cheshunt,Benedictine nuns,0.0,6.0,51.717999,-0.019351
-TEMP004380,Redbourn,Benedictine monks,6.0,0.0,51.797619,-0.395599
-TEMP004405,Flaxley or Dean,Cistercian monks,13.0,0.0,51.835758,-2.452762
-TEMP004506,Lytham,Benedictine monks,3.0,0.0,53.744216,-2.976675
-TEMP004619,Allerton Mauleverer,Benedictine monks,16.0,0.0,54.016364,-1.368154
-TEMP019431,Sallay or Sawley,Cistercian monks,18.0,0.0,53.913483,-2.341858
-TEMP004685,Buildwas,Cistercian monks,8.0,0.0,52.63523,-2.530435
-TEMP004691,Haughmond,Augustinian canons,16.0,0.0,52.732034,-2.679775
-TEMP004764,Horton,Benedictine monks,5.0,0.0,50.86609,-1.958731
-TEMP004795,Arden,Benedictine nuns,0.0,14.0,54.308529,-1.202699
-TEMP004812,Easby,Premonstratensian canons,16.0,0.0,54.39785,-1.716568
-TEMP004847,Sandleford,Augustinian canons,4.0,0.0,51.378164,-1.318532
-TEMP004868,Grovebury or Leighton Buzzard or La Grave,Fontevraud nuns,0.0,5.0,51.893065,-0.662958
-TEMP004898,Sopwell,Benedictine nuns,0.0,20.0,51.744125,-0.334225
-TEMP004068,Markyate,Benedictine nuns,0.0,16.0,51.841195,-0.467821
-TEMP004925,Royston,Augustinian canons,13.0,0.0,52.048092,-0.021148
-TEMP003723,Shaftesbury,Benedictine nuns,0.0,120.0,51.006184,-2.198127
-TEMP004969,Deerhurst,Benedictine monks,16.0,0.0,51.96831,-2.190629
-TEMP005026,Holm Cultram,Cistercian monks,18.0,0.0,54.844801,-3.282344
-TEMP005073,Wootton Wawen,Benedictine monks,16.0,0.0,52.267663,-1.777211
-TEMP005090,Burscough,Augustinian canons,6.0,0.0,53.582918,-2.857111
-TEMP005106,Penwortham,Benedictine monks,2.0,0.0,53.755062,-2.724019
-TEMP005219,Ankerwyke or Ankerwick,Benedictine nuns,0.0,12.0,51.443678,-0.557056
-TEMP005337,Shelford,Augustinian canons,13.0,0.0,52.973995,-1.015633
-TEMP005353,Holne or East Holme,Cluniac monks,3.0,0.0,50.673571,-2.145705
-TEMP002963,Sherborne,Benedictine monks,25.0,0.0,50.945887,-2.516553
-TEMP005468,Beadlow or Beaulieu,Benedictine monks,4.0,0.0,52.033817,-0.389825
-TEMP005525,Shrewsbury,Benedictine monks,16.0,0.0,52.707358,-2.743716
-TEMP005686,Elstow,Benedictine nuns,0.0,26.0,52.114993,-0.469437
-TEMP005704,Newnham,Augustinian canons,26.0,0.0,52.13294,-0.443355
-TEMP005777,Abbotsbury,Benedictine monks,14.0,0.0,50.664921,-2.598456
-TEMP002598,Cranborne,Benedictine monks,3.0,0.0,50.91814,-1.924431
-TEMP005833,Studley (Warwickshire),Augustinian canons,10.0,0.0,52.275205,-1.892254
-TEMP005843,Combe,Cistercian monks,17.0,0.0,52.41465,-1.407456
-TEMP003077,"Warwick, St Sepulchre",Augustinian canons,9.0,0.0,52.285077,-1.586518
-TEMP005856,Coventry Cathedral,Benedictine monks,35.0,0.0,52.409203,-1.508155
-TEMP005907,Whitby,Benedictine monks,30.0,0.0,54.489044,-0.609095
-TEMP005455,Pontefract,Cluniac monks,22.0,0.0,53.69804,-1.300785
-TEMP005956,Fountains,Cistercian monks,50.0,0.0,54.109542,-1.581504
-TEMP005978,Caldwell,Augustinian canons,10.0,0.0,52.129652,-0.475948
-TEMP006020,Wenlock,Cluniac monks,40.0,0.0,52.595593,-2.557991
-TEMP006050,Blyth,Benedictine monks,16.0,0.0,53.378009,-1.064959
-TEMP006065,Thurgarton,Augustinian canons,30.0,0.0,53.035631,-0.969475
-TEMP006071,Rufford,Cistercian monks,18.0,0.0,53.176572,-1.035602
-TEMP006091,Loders,Benedictine monks,16.0,0.0,50.745169,-2.723002
-TEMP006119,Wroxall,Benedictine nuns,0.0,12.0,52.334856,-1.675609
-TEMP006138,Cockerham,Augustinian canons,4.0,0.0,53.959486,-2.821425
-TEMP006164,Mount Grace,Carthusian monks,0.0,0.0,54.380247,-1.310578
-TEMP006174,"Richmond, St Martin or Catterick, St Martin",Benedictine monks,2.0,0.0,54.401714,-1.728156
-TEMP006208,Hampole,Cistercian nuns,0.0,15.0,53.587695,-1.236863
-TEMP006215,Ecclesfield,Benedictine monks,16.0,0.0,53.443412,-1.47002
-TEMP006223,Headley,Benedictine monks,16.0,0.0,53.881452,-1.350412
-TEMP006296,Chicksands,Gilbertine canons & nuns,17.0,33.0,52.040977,-0.366501
-TEMP006315,Preen,Cluniac monks,16.0,0.0,52.578788,-2.677314
-TEMP006350,Ratlinghope,Augustinian canons,3.0,0.0,52.566639,-2.883677
-TEMP006445,Lastingham,Benedictine monks,16.0,0.0,54.304488,-0.882428
-TEMP006456,Moxby,Augustinian canonesses,0.0,9.0,54.094569,-1.088275
-TEMP006459,Newburgh,Augustinian canons,26.0,0.0,54.181575,-1.169778
-TEMP006466,Rievaulx,Cistercian monks,70.0,0.0,54.258244,-1.11864
-TEMP006535,Nun Monkton,Benedictine nuns,0.0,16.0,54.015496,-1.220135
-TEMP006564,Harrold,Augustinian canonesses,0.0,8.0,52.199086,-0.619388
-TEMP006586,Chirbury,Augustinian canons,6.0,0.0,52.579285,-3.092016
-TEMP006608,Wombridge,Augustinian canons,8.0,0.0,52.701228,-2.458382
-TEMP006667,Povington,Benedictine monks,16.0,0.0,50.638461,-2.166809
-TEMP006691,Weybourne or Waburn,Augustinian canons,7.0,0.0,52.943726,1.14186
-TEMP006706,Byland,Cistercian monks,30.0,0.0,54.203491,-1.161321
-TEMP006723,Hackness,Benedictine nuns,0.0,19.0,54.300945,-0.512478
-TEMP006731,Broomhall,Benedictine nuns,0.0,4.0,51.395466,-0.631667
-TEMP006758,Burnham,Augustinian canonesses,0.0,20.0,51.515314,-0.660377
-TEMP006760,Nutley or Notley or Crendon Park,Augustinian canons,26.0,0.0,51.776617,-0.964694
-TEMP006767,Luffield,Benedictine monks,12.0,0.0,52.073165,-1.01893
-TEMP006769,Missenden,Augustinian canons,26.0,0.0,51.700543,-0.699074
-TEMP006773,Ravenstone,Augustinian canons,6.0,0.0,52.149849,-0.757642
-TEMP006830,Beckford,Augustinian canons,16.0,0.0,52.020625,-2.036378
-TEMP006864,Tewkesbury,Benedictine monks,37.0,0.0,51.992653,-2.157235
-TEMP006906,Lanercost,Augustinian canons,8.0,0.0,54.966822,-2.698165
-TEMP007007,Keldholme or Dove or Duva,Cistercian nuns,0.0,12.0,54.26661,-0.915436
-TEMP007027,Rosedale,Cistercian nuns,0.0,9.0,54.353742,-0.887479
-TEMP006244,Selby,Benedictine monks,34.0,0.0,53.784001,-1.067604
-TEMP004579,Snaith,Benedictine monks,0.0,2.0,53.692333,-1.030799
-TEMP007148,Bromfield,Benedictine monks,12.0,0.0,52.386778,-2.76253
-TEMP007177,Morville,Benedictine monks,3.0,0.0,52.541956,-2.489484
-TEMP007195,Broadholme,Premonstratensian canonesses,0.0,19.0,53.251345,-0.659737
-TEMP007264,Barking,Benedictine nuns,0.0,37.0,51.535645,0.07588
-TEMP007293,Bicknacre or Woodham Ferrers,Augustinian canons,16.0,0.0,51.694952,0.58246
-TEMP007299,Blackmore,Augustinian canons,5.0,0.0,51.690388,0.317972
-TEMP007362,Earls Colne,Benedictine monks,12.0,0.0,51.926709,0.710853
-TEMP007389,Little Dunmow,Augustinian canons,13.0,0.0,51.864821,0.403698
-TEMP007482,Hatfield Peverel,Benedictine monks,4.0,0.0,51.768689,0.60325
-TEMP007499,Hornchurch,Benedictine monks,16.0,0.0,51.560499,0.226063
-TEMP007563,Latton,Augustinian canons,3.0,0.0,51.738561,0.121508
-TEMP007529,Little Leighs,Augustinian canons,16.0,0.0,51.839102,0.469209
-TEMP007539,Coggeshall,Cistercian monks,24.0,0.0,51.868484,0.692544
-TEMP007462,Maldon,Carmelite friars,16.0,0.0,51.731789,0.676458
-TEMP007480,Hatfield Regis or Hatfield Broadoak,Benedictine monks,16.0,0.0,51.826602,0.243427
-TEMP007619,Panfield,Benedictine monks,16.0,0.0,51.904392,0.522568
-TEMP007637,Prittlewell,Cluniac monks,14.0,0.0,51.553531,0.706056
-TEMP007690,St Osyth or Chich,Augustinian canons,20.0,0.0,51.798778,1.076123
-TEMP007691,Takeley,Benedictine monks,16.0,0.0,51.875402,0.276831
-TEMP007695,Stansgate or Stanesgate,Cluniac monks,3.0,0.0,51.716969,0.793845
-TEMP007706,"Colchester, St John the Baptist",Benedictine monks,28.0,0.0,51.885433,0.901426
-TEMP007713,Thoby or Ginges,Augustinian canons,5.0,0.0,51.663707,0.350882
-TEMP007716,Thremhall,Augustinian canons,6.0,0.0,51.870513,0.222122
-TEMP007721,Tilty,Cistercian monks,10.0,0.0,51.914764,0.32502
-TEMP007568,Walden or Saffron Walden,Benedictine monks,31.0,0.0,52.020863,0.222906
-TEMP007731,Waltham Holy Cross,Augustinian canons,30.0,0.0,51.687184,-0.003596
-TEMP007744,West Mersea,Benedictine monks,16.0,0.0,51.775111,0.91068
-TEMP007757,Wix,Benedictine nuns,0.0,13.0,51.917499,1.143868
-TEMP007543,Beeleigh,Premonstratensian canons,16.0,0.0,51.737989,0.663266
-TEMP007770,Little Horkesley,Cluniac monks,5.0,0.0,51.95192,0.852261
-TEMP007825,Tiptree,Augustinian canons,4.0,0.0,51.798368,0.718823
-TEMP007847,Campsey or Campsey Ash,Augustinian canonesses,0.0,21.0,52.140244,1.386729
-TEMP007897,Blythburgh,Augustinian canons,6.0,0.0,52.321933,1.596525
-TEMP007920,Bricett or Great Bricett,Augustinian canons,16.0,0.0,52.117057,0.975283
-TEMP007931,Bungay,Benedictine nuns,0.0,16.0,52.455549,1.438185
-TEMP007984,"Creeting, St Olave",Benedictine monks,16.0,0.0,52.177125,1.06967
-TEMP007984,"Creeting, St Mary",Benedictine monks,16.0,0.0,52.168833,1.060645
-TEMP008003,Dodnash,Augustinian canons,5.0,0.0,51.980004,1.063507
-TEMP008022,Eye,Benedictine monks,9.0,0.0,52.322084,1.158352
-TEMP008036,Flixton,Augustinian canonesses,0.0,18.0,52.426312,1.404216
-TEMP008103,Hoxne,Benedictine monks,9.0,0.0,52.352178,1.201064
-TEMP008116,Ixworth,Augustinian canons,16.0,0.0,52.296894,0.83038
-TEMP008122,Kersey,Augustinian canons,10.0,0.0,52.062448,0.914104
-TEMP008153,"Mendham, or Herst",Cluniac monks,8.0,0.0,52.388155,1.321545
-TEMP008202,Redlingfield,Benedictine nuns,0.0,13.0,52.29094,1.203993
-TEMP008212,Rumburgh,Benedictine monks,4.0,0.0,52.383902,1.44737
-TEMP008251,Stoke by Clare,Benedictine monks,16.0,0.0,52.060732,0.538214
-TEMP008341,Alnesbourn,Augustinian canons,12.0,0.0,52.018712,1.193239
-TEMP008383,Felixstowe or Walton St Felix,Benedictine monks,5.0,0.0,51.971401,1.341336
-TEMP008386,Letheringham,Augustinian canons,4.0,0.0,52.179018,1.315908
-TEMP008324,Woodbridge,Augustinian canons,8.0,0.0,52.093116,1.313866
-TEMP008391,"Ipswich, Holy Trinity",Augustinian canons,20.0,0.0,52.060688,1.156852
-TEMP008425,Dunwich,Benedictine monks,16.0,0.0,52.276907,1.626749
-TEMP008448,Beauchief,Premonstratensian canons,16.0,0.0,53.332675,-1.499998
-TEMP008479,Gresley,Augustinian canons,16.0,0.0,52.759822,-1.566797
-TEMP008482,Repton,Augustinian canons,26.0,0.0,52.841862,-1.550172
-TEMP008486,Dale or Stanley Park,Premonstratensian canons,16.0,0.0,52.944292,-1.350475
-TEMP008487,Darley,Augustinian canons,13.0,0.0,53.163333,-1.602493
-TEMP008709,Barrow Gurney,Benedictine nuns,0.0,10.0,51.41283,-2.700045
-TEMP008760,Bruton,Augustinian canons,20.0,0.0,51.111615,-2.451359
-TEMP008774,Cannington,Benedictine nuns,0.0,11.0,51.149926,-3.062231
-TEMP008875,Dunster,Benedictine monks,5.0,0.0,51.181777,-3.446409
-TEMP008908,Glastonbury,Benedictine monks,50.0,0.0,51.148059,-2.716204
-TEMP008967,Keynsham,Augustinian canons,26.0,0.0,51.41715,-2.498942
-TEMP009044,Montacute,Cluniac monks,20.0,0.0,50.94932,-2.717413
-TEMP009048,Muchelney,Benedictine monks,24.0,0.0,51.020617,-2.815465
-TEMP009171,Taunton,Augustinian canons,26.0,0.0,51.014053,-3.106366
-TEMP008763,Buckland (Som) or Minchin Buckland,Augustinian canonesses,0.0,19.0,51.047398,-2.998381
-TEMP009150,Stogursey,Benedictine monks,16.0,0.0,51.178867,-3.140152
-TEMP009368,Witham,Carthusian monks,16.0,0.0,51.168227,-2.367309
-TEMP009385,"Ilchester, Holy Trinity, or Whitehall",Augustinian canonesses,0.0,19.0,51.000786,-2.682579
-TEMP009406,Battle,Benedictine monks,50.0,0.0,50.914246,0.486907
-TEMP009570,Michelham,Augustinian canons,13.0,0.0,50.862377,0.213591
-TEMP009439,Withyham,Benedictine monks,16.0,0.0,51.100166,0.132614
-TEMP009589,Otham,Premonstratensian canons,16.0,0.0,50.829158,0.252862
-TEMP009614,Ramestede or Ramscombe,Benedictine nuns,0.0,0.0,50.859254,0.044105
-TEMP009638,Lewes,Cluniac monks,33.0,0.0,50.868636,0.006711
-TEMP009669,Wilmington,Benedictine monks,16.0,0.0,50.817511,0.1905
-TEMP009687,Arundel,Benedictine monks,5.0,0.0,50.855392,-0.55792
-TEMP009713,Boxgrove,Benedictine monks,19.0,0.0,50.859899,-0.712659
-TEMP009763,Durford or Dureford,Premonstratensian canons,16.0,0.0,51.004483,-0.892055
-TEMP009766,Easebourne,Benedictine nuns,0.0,19.0,50.994968,-0.726055
-TEMP009828,Lyminster,Benedictine nuns,0.0,4.0,50.833633,-0.548876
-TEMP009871,Runcton,Benedictine monks,16.0,0.0,50.812551,-0.747475
-TEMP009874,Sele,Benedictine monks,16.0,0.0,50.887407,-0.306004
-TEMP009874,Sele,Carmelite friars,0.0,0.0,50.887407,-0.306004
-TEMP009911,Tortington,Augustinian canons,9.0,0.0,50.835841,-0.576984
-TEMP009921,Warminghurst,Benedictine monks,16.0,0.0,50.940708,-0.410097
-TEMP009944,Shoreham,Carmelite friars,16.0,0.0,50.83292,-0.274305
-TEMP010029,Croxden,Cistercian monks,40.0,0.0,52.954762,-1.903205
-TEMP010048,Farewell,Benedictine nuns,0.0,13.0,52.703098,-1.87922
-TEMP010077,Hulton,Cistercian monks,8.0,0.0,53.038863,-2.1424
-TEMP010091,Lapley,Benedictine monks,16.0,0.0,52.713621,-2.190908
-TEMP010139,Rocester,Augustinian canons,13.0,0.0,52.950983,-1.834748
-TEMP010148,Sandwell,Benedictine monks,4.0,0.0,52.519978,-1.965524
-TEMP010169,Trentham,Augustinian canons,8.0,0.0,52.965307,-2.202441
-TEMP010073,Tutbury,Benedictine monks,10.0,0.0,52.858998,-1.688061
-TEMP010265,Hinchingbrooke,Benedictine nuns,0.0,5.0,52.327961,-0.200338
-TEMP010285,Ramsey,Benedictine monks,70.0,0.0,52.449531,-0.101749
-TEMP010289,St Neots,Benedictine monks,15.0,0.0,52.228216,-0.269342
-TEMP010282,Great Paxton,Augustinian canons,16.0,0.0,52.262676,-0.228435
-TEMP010337,Amesbury,Fontevraud nuns,0.0,117.0,51.174561,-1.7854
-TEMP010351,Avebury,Benedictine monks,2.0,0.0,51.428918,-1.858981
-TEMP010457,Charlton,Premonstratensian canons,16.0,0.0,51.30353,-1.8332
-TEMP010481,Clatford or Hullavington,Benedictine monks,2.0,0.0,51.416121,-1.776249
-TEMP010499,Corsham,Benedictine monks,16.0,0.0,51.433374,-2.182653
-TEMP010547,Easton,Trinitarian brothers,16.0,0.0,51.34231,-1.704192
-TEMP010549,Edington,Bonhommes brothers,16.0,0.0,51.278781,-2.107471
-TEMP010642,Lacock,Augustinian canonesses,0.0,28.0,51.415453,-2.120734
-TEMP010673,Bradenstoke,Augustinian canons,18.0,0.0,51.513363,-2.001098
-TEMP010677,Malmesbury,Benedictine monks,35.0,0.0,51.584517,-2.09809
-TEMP010686,"Marlborough, St Margaret",Gilbertine canons,5.0,0.0,51.421499,-1.729626
-TEMP010708,Monkton Farleigh,Cluniac monks,20.0,0.0,51.386406,-2.280173
-TEMP010723,Ogbourne,Benedictine monks,16.0,0.0,51.47003,-1.719204
-TEMP010820,Upavon,Benedictine monks,16.0,0.0,51.294865,-1.806326
-TEMP010900,Anglesey,Augustinian canons,13.0,0.0,52.237379,0.239146
-TEMP010982,Ely Cathedral,Benedictine monks,53.0,0.0,52.397669,0.262374
-TEMP010920,Linton or Isleham,Benedictine monks,16.0,0.0,52.343097,0.411896
-TEMP010939,Ickleton,Benedictine nuns,0.0,13.0,52.071396,0.171557
-TEMP011012,Swavesey,Benedictine monks,16.0,0.0,52.30495,-0.003791
-TEMP011081,Thorney,Benedictine monks,33.0,0.0,52.620221,-0.105753
-TEMP011111,Pershore,Benedictine monks,30.0,0.0,52.110541,-2.075907
-TEMP011119,Worcester Cathedral,Benedictine monks,50.0,0.0,52.188179,-2.221134
-TEMP011217,Astley,Benedictine monks,4.0,0.0,52.306112,-2.313812
-TEMP011238,Bordesley,Cistercian monks,34.0,0.0,52.316367,-1.935356
-TEMP011321,Great Malvern,Benedictine monks,26.0,0.0,52.11041,-2.328905
-TEMP011322,Little Malvern,Benedictine monks,12.0,0.0,52.061509,-2.335431
-TEMP011123,Westwood,Fontevraud nuns,0.0,14.0,52.273824,-2.183937
-TEMP011391,Whistones,Cistercian nuns,0.0,9.0,52.199997,-2.224031
-TEMP011463,Barnstaple,Cluniac monks,6.0,0.0,51.083187,-4.05931
-TEMP011576,Buckfast or Buckfastleigh,Cistercian monks,18.0,0.0,50.492047,-3.776097
-TEMP011607,Canonsleigh or Leigh,Augustinian canonesses,0.0,25.0,50.948723,-3.327834
-TEMP011723,Cowick,Benedictine monks,16.0,0.0,50.709254,-3.546539
-TEMP011830,Frithelstock,Augustinian canons,10.0,0.0,50.954398,-4.188881
-TEMP011525,Modbury,Benedictine monks,16.0,0.0,50.348336,-3.891434
-TEMP012152,Newenham,Cistercian monks,23.0,0.0,50.771811,-3.012229
-TEMP012192,Otterton,Benedictine monks,16.0,0.0,50.659171,-3.302955
-TEMP012198,Pilton,Benedictine monks,5.0,0.0,51.087984,-4.063207
-TEMP012206,Polsloe,Benedictine nuns,0.0,16.0,50.734552,-3.501882
-TEMP012325,"Exeter, St James",Cluniac monks,2.0,0.0,50.70877,-3.515618
-TEMP012327,"Exeter, St Nicholas",Benedictine monks,6.0,0.0,50.721907,-3.535041
-TEMP011825,Tavistock,Benedictine monks,18.0,0.0,50.549566,-4.145483
-TEMP012414,Torre,Premonstratensian canons,16.0,0.0,50.463951,-3.540579
-TEMP012418,"Totnes, Holy Trinity, or Holy Trinity, Warland",Trinitarian brothers,16.0,0.0,50.429291,-3.684424
-TEMP012418,"Totnes, St Mary",Benedictine monks,10.0,0.0,50.43118,-3.688124
-TEMP012660,Canons Ashby,Augustinian canons,13.0,0.0,52.149773,-1.15668
-TEMP012669,Chalcombe,Augustinian canons,12.0,0.0,52.092186,-1.284726
-TEMP012697,Daventry,Cluniac monks,18.0,0.0,52.258462,-1.15906
-TEMP012721,Everdon,Benedictine monks,16.0,0.0,52.211639,-1.130643
-TEMP012866,Rothwell,Augustinian canonesses,0.0,14.0,52.422726,-0.801462
-TEMP012880,Wothorpe,Benedictine nuns,0.0,6.0,52.63553,-0.486339
-TEMP012917,Weedon Beck,Benedictine monks,16.0,0.0,52.228287,-1.074638
-TEMP012918,Weedon Lois or Weedon Pinkney,Benedictine monks,16.0,0.0,52.118144,-1.122312
-TEMP012946,Peterborough,Benedictine monks,64.0,0.0,52.572977,-0.241226
-TEMP012963,Dore,Cistercian monks,16.0,0.0,51.968874,-2.893647
-TEMP012964,Aconbury,Augustinian canonesses,0.0,8.0,51.99784,-2.704925
-TEMP013022,Clifford,Cluniac monks,11.0,0.0,52.094664,-3.092394
-TEMP013028,Craswall or Craswell,Grandmontine monks,10.0,0.0,52.032736,-3.06157
-TEMP013042,Ewyas Harold,Benedictine monks,2.0,0.0,51.960739,-2.916728
-TEMP013116,Livers Ocle,Benedictine monks,16.0,0.0,52.114313,-2.619182
-TEMP013128,Monkland,Benedictine monks,16.0,0.0,52.214876,-2.790321
-TEMP013182,Titley,Benedictine monks,16.0,0.0,52.235683,-2.980325
-TEMP013321,Bamburgh,Augustinian canons,6.0,0.0,55.607984,-1.718321
-TEMP013340,Blanchland,Premonstratensian canons,10.0,0.0,54.848239,-2.055201
-TEMP013413,Hexham,Augustinian canons,26.0,0.0,54.971454,-2.102391
-TEMP013414,Lindisfarne or Holy Island,Benedictine monks,6.0,0.0,55.670646,-1.800794
-TEMP013415,Holystone,Augustinian canonesses,0.0,10.0,55.318491,-2.071456
-TEMP013425,Lambley,Benedictine nuns,0.0,5.0,54.928202,-2.509446
-TEMP013454,Ovingham,Augustinian canons,4.0,0.0,54.96786,-1.868774
-TEMP013490,Tynemouth,Benedictine monks,25.0,0.0,55.017633,-1.422976
-TEMP013494,Warkworth,Benedictine monks,2.0,0.0,55.349212,-1.612057
-TEMP013679,Carham,Augustinian canons,2.0,0.0,55.63857,-2.321694
-TEMP013689,Brinkburn,Augustinian canons,10.0,0.0,55.278895,-1.818499
-TEMP013755,Edith Weston,Benedictine monks,16.0,0.0,52.63754,-0.630089
-TEMP013778,Belvoir,Benedictine monks,4.0,0.0,52.896332,-0.782502
-TEMP013787,Breedon,Augustinian canons,6.0,0.0,52.805749,-1.399175
-TEMP013825,Garendon,Cistercian monks,18.0,0.0,52.774308,-1.258356
-TEMP013841,Hinckley,Benedictine monks,16.0,0.0,52.540408,-1.371836
-TEMP013858,Kirby Bellars,Augustinian canons,13.0,0.0,52.757568,-0.937519
-TEMP013863,Langley (Leicestershire),Benedictine nuns,0.0,13.0,52.807667,-1.358397
-TEMP013892,Owston,Augustinian canons,20.0,0.0,52.66422,-0.856976
-TEMP013965,Charley,Augustinian canons,3.0,0.0,52.728132,-1.291433
-TEMP014025,Grace Dieu,Augustinian canonesses,0.0,20.0,52.761333,-1.356484
-TEMP014053,Ulverscroft,Augustinian canons,10.0,0.0,52.709766,-1.260618
-TEMP014103,Bicester,Augustinian canons,12.0,0.0,51.895982,-1.154197
-TEMP014147,Cogges,Benedictine monks,1.0,0.0,51.783881,-1.478094
-TEMP014157,Clattercote,Gilbertine canons,10.0,0.0,52.139011,-1.33224
-TEMP014173,Dorchester,Augustinian canons,13.0,0.0,51.643613,-1.164579
-TEMP014186,Eynsham,Benedictine monks,30.0,0.0,51.779803,-1.373745
-TEMP014199,Goring,Augustinian canonesses,0.0,36.0,51.521987,-1.14027
-TEMP014256,Cold Norton,Augustinian canons,5.0,0.0,51.950519,-1.512598
-TEMP014257,Minster Lovell,Benedictine monks,16.0,0.0,51.800318,-1.531533
-TEMP014278,"Oxford, Trinitarian Friars",Trinitarian brothers,16.0,0.0,51.751827,-1.247331
-TEMP014283,Rewley,Cistercian monks,16.0,0.0,51.754316,-1.268471
-TEMP014284,Osney or Oseney,Augustinian canons,50.0,0.0,51.749434,-1.271432
-TEMP014315,Bruern,Cistercian monks,12.0,0.0,51.881447,-1.616348
-TEMP014381,Godstow,Benedictine nuns,0.0,24.0,51.778495,-1.299563
-TEMP014390,Wroxton,Augustinian canons,12.0,0.0,52.073007,-1.391541
-TEMP014454,Birkenhead,Benedictine monks,16.0,0.0,53.389613,-3.011438
-TEMP014502,"Chester, St Werburgh",Benedictine monks,30.0,0.0,53.191874,-2.890318
-TEMP014522,Combermere,Cistercian monks,14.0,0.0,52.992755,-2.615811
-TEMP014782,Vale Royal,Cistercian monks,21.0,0.0,53.2246,-2.542592
-TEMP014788,Warburton,Premonstratensian canons,16.0,0.0,53.40221,-2.457074
-TEMP014845,Rochester Cathedral,Benedictine monks,55.0,0.0,51.388612,0.503277
-TEMP014850,"Canterbury, Christ Church or Holy Trinity Cathedral",Benedictine monks,80.0,0.0,51.280767,1.082069
-TEMP014871,Leeds,Augustinian canons,26.0,0.0,51.248746,0.611736
-TEMP014895,Bilsington,Augustinian canons,7.0,0.0,51.082969,0.9156
-TEMP014925,St Radegund or Bradsole,Premonstratensian canons,16.0,0.0,51.131484,1.250655
-TEMP015007,Combwell,Augustinian canons,8.0,0.0,51.073893,0.433427
-TEMP015057,"Dover, St Martin",Benedictine monks,14.0,0.0,51.126869,1.307109
-TEMP015101,Folkestone,Benedictine monks,16.0,0.0,51.078751,1.181455
-TEMP015599,Monks Horton,Cluniac monks,13.0,0.0,51.114394,1.007632
-TEMP015210,Langdon or West Langdon,Premonstratensian canons,16.0,0.0,51.17442,1.325123
-TEMP015224,Lewisham,Benedictine monks,16.0,0.0,51.455707,-0.016087
-TEMP015252,Minster in Sheppey,Benedictine nuns,0.0,17.0,51.42215,0.812202
-TEMP015259,Moatenden,Trinitarian brothers,16.0,0.0,51.187943,0.601441
-TEMP015243,Malling,Benedictine nuns,0.0,30.0,51.292231,0.410072
-TEMP015098,Lesnes or Westwood,Augustinian canons,13.0,0.0,51.48902,0.128832
-TEMP015597,Lossenham,Carmelite friars,16.0,0.0,51.020152,0.622209
-TEMP015644,Wearmouth,Benedictine monks,3.0,0.0,54.913181,-1.374945
-TEMP015711,Neasham,Benedictine nuns,0.0,13.0,54.48511,-1.503316
-TEMP015718,Alkborough,Benedictine monks,0.0,0.0,53.685241,-0.665994
-TEMP015719,Alvingham,Gilbertine canons & nuns,9.0,16.0,53.400829,0.056137
-TEMP015775,Burwell,Benedictine monks,1.0,0.0,53.296935,0.033138
-TEMP015783,Cammeringham,Premonstratensian canons,16.0,0.0,53.328258,-0.578047
-TEMP015803,Colsterworth,Augustinian canons,16.0,0.0,52.807345,-0.620311
-TEMP015813,Crowland,Benedictine monks,41.0,0.0,52.67622,-0.165903
-TEMP015839,Elsham,Augustinian canons,8.0,0.0,53.597102,-0.439082
-TEMP015843,Brakenholme,Augustinian canons,16.0,0.0,53.242534,0.210408
-TEMP015894,Haugham,Benedictine monks,16.0,0.0,53.312739,0.002364
-TEMP015906,Hough,Augustinian canons,6.0,0.0,53.00699,-0.62588
-TEMP015907,Humberston,Benedictine monks,12.0,0.0,53.527139,-0.023751
-TEMP015929,Kirkstead,Cistercian monks,36.0,0.0,53.139367,-0.224197
-TEMP015942,Great Limber,Cistercian monks,16.0,0.0,53.561774,-0.287884
-TEMP015946,Long Bennington,Cistercian monks,16.0,0.0,52.98584,-0.745724
-TEMP015956,Markby,Augustinian canons,13.0,0.0,53.285342,0.229118
-TEMP015964,Minting,Benedictine monks,16.0,0.0,53.245282,-0.222604
-TEMP015980,North Ormsby or Nun Ormsby,Gilbertine canons & nuns,8.0,12.0,53.420774,-0.061959
-TEMP015992,West Ravendale,Premonstratensian canons,16.0,0.0,53.480629,-0.150998
-TEMP015902,Spalding,Benedictine monks,40.0,0.0,52.784801,-0.152446
-TEMP016034,Stixwould,Cistercian nuns,0.0,30.0,53.177221,-0.240381
-TEMP018024,Stow,Benedictine monks,16.0,0.0,53.327572,-0.677127
-TEMP016076,Vaudey,Cistercian monks,18.0,0.0,52.78115,-0.463901
-TEMP016102,Wilsford,Benedictine monks,16.0,0.0,52.974944,-0.503284
-TEMP016135,Bonby,Benedictine monks,1.0,0.0,53.626437,-0.483366
-TEMP015973,Newhouse or Newsham,Premonstratensian canons,16.0,0.0,53.604367,-0.296168
-TEMP016165,Tupholme,Premonstratensian canons,16.0,0.0,53.198331,-0.288652
-TEMP016176,Sempringham,Gilbertine canons & nuns,40.0,40.0,52.882222,-0.357862
-TEMP015759,Bourne,Augustinian canons,13.0,0.0,52.766561,-0.374978
-TEMP016319,Newbo,Premonstratensian canons,16.0,0.0,52.932594,-0.726435
-TEMP016334,Wellow or Grimsby,Augustinian canons,13.0,0.0,53.559558,-0.085246
-TEMP016350,Kyme or North Kyme,Augustinian canons,13.0,0.0,53.031711,-0.249291
-TEMP016357,Swineshead,Cistercian monks,20.0,0.0,52.94953,-0.141582
-TEMP016101,Willoughton,Benedictine monks,16.0,0.0,53.427196,-0.597866
-TEMP016405,Bodmin,Augustinian canons,13.0,0.0,50.470752,-4.716106
-TEMP016577,"Docco or Docco, at Lanow, near St Kew",Augustinian canons,16.0,0.0,50.564965,-4.789168
-TEMP016613,Minster or Talcarne (in Boscastle),Benedictine monks,16.0,0.0,50.683274,-4.675794
-TEMP016745,St Germans,Augustinian canons,26.0,0.0,50.397145,-4.310336
-TEMP016751,St Michael's Mount,Benedictine monks,16.0,0.0,50.11657,-5.478152
-TEMP016911,Tywardreath,Benedictine monks,6.0,0.0,50.356248,-4.693043
-TEMP004651,Bushmead,Augustinian canons,4.0,0.0,52.233766,-0.367945
-TEMP006561,Dunstable,Augustinian canons,13.0,0.0,51.886034,-0.517514
-TEMP004657,Wardon or St Mary de Sartis,Cistercian monks,30.0,0.0,52.081866,-0.366163
-TEMP005687,Woburn,Cistercian monks,40.0,0.0,51.983209,-0.596234
-TEMP003198,Bisham,Augustinian canons,13.0,0.0,51.556883,-0.779224
-TEMP003195,Abingdon,Benedictine monks,50.0,0.0,51.67075,-1.278297
-TEMP006742,Hurley,Benedictine monks,13.0,0.0,51.549679,-0.809733
-TEMP004845,Reading,Benedictine monks,65.0,0.0,51.456841,-0.965368
-TEMP016982,Wallingford,Benedictine monks,6.0,0.0,51.601266,-1.126378
-TEMP004876,Medmenham,Augustinian canons,16.0,0.0,51.547421,-0.83882
-TEMP002470,Bradwell,Benedictine monks,6.0,0.0,52.048075,-0.795278
-TEMP002890,Gore or Gare or Gorefields,Benedictine nuns,0.0,19.0,52.133187,-0.808896
-TEMP003673,Ivinghoe or St Margaret's in the Wood or Mursley,Benedictine nuns,0.0,19.0,51.795485,-0.529299
-TEMP003245,Little Marlow,Benedictine nuns,0.0,13.0,51.5813,-0.71701
-TEMP003251,Tickford or Newport Pagnell,Cluniac monks,16.0,0.0,52.087518,-0.712338
-TEMP010947,Barnwell,Augustinian canons,25.0,0.0,52.209557,0.138516
-TEMP011089,Spinney,Augustinian canons,10.0,0.0,52.322197,0.279751
-TEMP011037,"Cambridge, Buckingham College",Benedictine monks,16.0,0.0,52.21063,0.116103
-TEMP017136,"Cambridge, St Radegund",Benedictine nuns,0.0,15.0,52.209218,0.12224
-TEMP010915,Chatteris,Benedictine nuns,0.0,16.0,52.45287,0.048748
-TEMP010909,Swaffham Bulbeck,Benedictine nuns,0.0,13.0,52.247476,0.282046
-TEMP011106,"Cambridge, St Edmund",Gilbertine canons,3.0,0.0,52.199818,0.122367
-TEMP010922,Fordham,Gilbertine canons,5.0,0.0,52.30152,0.38998
-TEMP010919,Marmont,Gilbertine canons,3.0,0.0,52.589739,0.203157
-TEMP011106,Cambridge,Carmelite friars,50.0,0.0,52.202849,0.115904
-TEMP014653,Mobberley,Augustinian canons,2.0,0.0,53.318139,-2.316154
-TEMP014684,Norton,Augustinian canons,26.0,0.0,53.342354,-2.679401
-TEMP014573,"Chester, St Mary",Benedictine nuns,0.0,16.0,53.186717,-2.894588
-TEMP014502,Chester,Carmelite friars,20.0,0.0,53.188786,-2.893412
-TEMP016585,Launceston,Augustinian canons,26.0,0.0,50.640748,-4.36584
-TEMP017023,St Anthony in Roseland,Augustinian canons,2.0,0.0,50.149154,-5.003855
-TEMP016804,Tregony,Augustinian canons,1.0,0.0,50.266297,-4.915428
-TEMP017026,Gorran,Benedictine monks,16.0,0.0,50.246728,-4.807984
-TEMP016692,Lamanna,Benedictine monks,2.0,0.0,50.337018,-4.450353
-TEMP016423,Perranzabuloe or Perran,Benedictine monks,16.0,0.0,50.32563,-5.134426
-TEMP016373,St Mary Vale,Benedictine monks,16.0,0.0,50.482613,-4.656837
-TEMP016543,"Tresco or Scilly, St Nicholas",Benedictine monks,16.0,0.0,49.947459,-6.330378
-TEMP017063,St Carrok,Cluniac monks,2.0,0.0,50.36169,-4.623963
-TEMP017063,St Veep,Cluniac monks,16.0,0.0,50.36169,-4.623963
-TEMP002702,Carlisle Cathedral,Augustinian canons,26.0,0.0,54.894722,-2.938665
-TEMP003051,St Bees,Benedictine monks,8.0,0.0,54.493752,-3.593381
-TEMP002718,Wetheral,Benedictine monks,7.0,0.0,54.879087,-2.830411
-TEMP003419,Armathwaite or Inglewood and Ainstable,Benedictine nuns,0.0,10.0,54.778656,-2.721376
-TEMP017216,Seton or Lekelay,Benedictine nuns,0.0,4.0,54.2978,-3.372104
-TEMP004172,Calder II,Cistercian monks,13.0,0.0,54.443815,-3.464727
-TEMP008568,Breadsall,Augustinian canons,4.0,0.0,52.968815,-1.433864
-TEMP017284,"Derby, Kingsmead or St Mary de Pratis or St Mary de Pre",Benedictine nuns,0.0,8.0,52.926265,-1.489594
-TEMP008552,"Derby, St James",Cluniac monks,3.0,0.0,52.922319,-1.478138
-TEMP011716,Cornworthy,Augustinian canonesses,0.0,13.0,50.388544,-3.657286
-TEMP012353,Hartland,Augustinian canons,16.0,0.0,50.996632,-4.508489
-TEMP011987,Ipplepen,Augustinian canons,3.0,0.0,50.489802,-3.645244
-TEMP012325,Marsh Barton or St Mary de Marisco,Augustinian canons,4.0,0.0,50.707978,-3.527115
-TEMP011612,Plympton,Augustinian canons,40.0,0.0,50.387507,-4.058564
-TEMP012347,Brightley,Cistercian monks,13.0,0.0,50.758713,-3.988228
-TEMP011585,Buckland (Devon),Cistercian monks,17.0,0.0,50.48146,-4.132512
-TEMP012076,Dunkeswell,Cistercian monks,12.0,0.0,50.889307,-3.220676
-TEMP011998,Carswell or Kerswell,Cluniac monks,16.0,0.0,50.84982,-3.316899
-TEMP012201,Plymouth,Carmelite friars,8.0,0.0,50.371646,-4.130588
-TEMP005348,Cerne,Benedictine monks,22.0,0.0,50.811883,-2.474096
-TEMP006085,Frampton,Benedictine monks,16.0,0.0,50.750148,-2.531447
-TEMP004933,Spettisbury,Benedictine monks,16.0,0.0,50.81868,-2.126614
-TEMP006113,Wareham,Benedictine monks,16.0,0.0,50.684111,-2.107349
-TEMP008989,Forde or Ford,Cistercian monks,13.0,0.0,50.842246,-2.910966
-TEMP019638,Tarrant Kaines,Cistercian nuns,0.0,40.0,50.830971,-2.112143
-TEMP005586,Wilkeswood or Wilcheswood,unknown,16.0,0.0,50.61549,-2.0075
-TEMP019589,Bridport,Carmelite friars,16.0,0.0,50.732338,-2.758028
-TEMP017290,Baxterwood or Haswell,Augustinian canons,0.0,0.0,54.775154,-1.605959
-TEMP015625,Durham Cathedral,Benedictine monks,69.0,0.0,54.773611,-1.576352
-TEMP017291,Finchale,Benedictine monks,15.0,0.0,54.818108,-1.540541
-TEMP013527,Jarrow,Benedictine monks,4.0,0.0,54.980122,-1.47237
-TEMP007287,Berden,Augustinian canons,8.0,0.0,51.951334,0.12601
-TEMP017366,"Colchester, St Botolph",Augustinian canons,14.0,0.0,51.887344,0.904285
-TEMP007486,Castle Hedingham,Benedictine nuns,0.0,8.0,51.990145,0.587224
-TEMP007404,Stratford Langthorne or West Ham,Cistercian monks,18.0,0.0,51.533001,0.003902
-TEMP017524,"Bristol, St Mary Magdalen",Augustinian canonesses,0.0,5.0,51.457883,-2.597562
-TEMP017524,"Bristol, St Augustine",Augustinian canons,25.0,0.0,51.451609,-2.60062
-TEMP003743,"Gloucestershire, St Oswald",Augustinian canons,10.0,0.0,51.869345,-2.247991
-TEMP003743,Llanthony by Gloucestershire or Llanthony Secunda,Augustinian canons,13.0,0.0,51.860214,-2.257095
-TEMP017524,"Bristol, St James",Benedictine monks,6.0,0.0,51.458678,-2.5931
-TEMP003743,"Gloucestershire, St Peter",Benedictine monks,46.0,0.0,51.866629,-2.245385
-TEMP019198,"Poulton, St Mary",Gilbertine canons,5.0,0.0,51.699324,-1.863558
-TEMP017524,Bristol,Carmelite friars,10.0,0.0,51.454841,-2.598249
-TEMP003743,Gloucester,Carmelite friars,31.0,0.0,51.865901,-2.241004
-TEMP000577,Selborne,Augustinian canons,14.0,0.0,51.105274,-0.92142
-TEMP001162,"Southampton, St Denys",Augustinian canons,13.0,0.0,50.925151,-1.380814
-TEMP001217,Southwick,Augustinian canons,13.0,0.0,50.871689,-1.107034
-TEMP000895,Andover,Benedictine monks,16.0,0.0,51.210122,-1.478557
-TEMP000528,Hayling,Benedictine monks,16.0,0.0,50.802676,-0.977537
-TEMP001729,Monk Sherborne,Benedictine monks,16.0,0.0,51.319307,-1.127338
-TEMP000856,"Winchester, Hyde or New Minster",Benedictine monks,35.0,0.0,51.068502,-1.313983
-TEMP000190,"Winchester, St Swithun or Old Minster or Cathedral",Benedictine monks,64.0,0.0,51.060312,-1.314537
-TEMP002025,Wherwell,Benedictine nuns,0.0,80.0,51.164334,-1.441317
-TEMP000190,"Winchester, St Mary or Nunnaminster",Benedictine nuns,0.0,70.0,51.060889,-1.309837
-TEMP001714,Wintney,Cistercian nuns,10.0,0.0,51.290523,-0.888647
-TEMP000921,"Isle of Wight, St Helen",Cluniac monks,16.0,0.0,50.702082,-1.100184
-TEMP000167,Titchfield,Premonstratensian canons,16.0,0.0,50.8569,-1.231392
-TEMP001731,Winchester,Carmelite friars,28.0,0.0,51.056891,-1.315007
-TEMP013107,Limebrook,Augustinian canonesses,0.0,10.0,52.289215,-2.919119
-TEMP013065,Flanesford,Augustinian canons,13.0,0.0,51.871525,-2.61282
-TEMP012966,Wigmore,Augustinian canons,18.0,0.0,52.336555,-2.865592
-TEMP013205,"Wormsley or St Leonard, Pyon",Augustinian canons,10.0,0.0,52.131758,-2.825781
-TEMP013243,"Hereford, St Guthlac",Benedictine monks,6.0,0.0,52.057997,-2.708309
-TEMP013089,Kilpeck,Benedictine monks,0.0,0.0,51.968496,-2.80546
-TEMP013104,Leominster,Benedictine monks,15.0,0.0,52.229798,-2.735236
-TEMP002929,Cathale,Augustinian canons,0.0,0.0,51.694257,-0.123408
-TEMP002558,Salburn or Standon,Benedictine monks,16.0,0.0,51.87994,-0.009795
-TEMP017731,St Albans,Benedictine monks,90.0,0.0,51.749959,-0.343289
-TEMP002956,Rowney,Benedictine nuns,0.0,4.0,51.864414,-0.044126
-TEMP002588,St Mary de Pré,Benedictine nuns,0.0,13.0,51.761006,-0.368421
-TEMP002920,Ashridge,Bonhommes brothers,16.0,0.0,51.799393,-0.559942
-TEMP002552,Hitchin,Carmelite friars,20.0,0.0,51.944813,-0.277825
-TEMP017733,"Huntingdon, St Mary",Augustinian canons,16.0,0.0,52.329401,-0.181741
-TEMP010270,Stonely,Augustinian canons,10.0,0.0,52.294997,-0.367956
-TEMP010292,St Ives,Benedictine monks,6.0,0.0,52.32211,-0.072403
-TEMP010305,Sawtry,Cistercian monks,16.0,0.0,52.427264,-0.24186
-TEMP014850,"Canterbury, St Gregory",Augustinian canons,13.0,0.0,51.282308,1.083822
-TEMP015401,Tonbridge,Augustinian canons,13.0,0.0,51.190993,0.271204
-TEMP014850,"Canterbury, St Augustine",Benedictine monks,60.0,0.0,51.278282,1.088099
-TEMP015099,Faversham,Benedictine monks,13.0,0.0,51.318717,0.895418
-TEMP015399,Throwley,Benedictine monks,16.0,0.0,51.266853,0.856417
-TEMP017747,"Canterbury, Holy Sepulchre",Benedictine nuns,0.0,12.0,51.273434,1.084222
-TEMP015099,Davington,Benedictine nuns,0.0,20.0,51.319653,0.884041
-TEMP014881,Higham or Lillechurch,Benedictine nuns,0.0,16.0,51.440926,0.469747
-TEMP014844,Boxley,Cistercian monks,24.0,0.0,51.300244,0.524662
-TEMP015213,New Romney,Cistercian monks,16.0,0.0,50.986045,0.939741
-TEMP015224,Brockley,Premonstratensian canons,16.0,0.0,51.465225,-0.030001
-TEMP015309,Aylesford,Carmelite friars,20.0,0.0,51.302697,0.471554
-TEMP015340,Sandwich,Carmelite friars,24.0,0.0,51.273368,1.3385
-TEMP017842,Lancaster,Benedictine monks,16.0,0.0,54.05079,-2.805641
-TEMP002687,Furness,Cistercian monks,28.0,0.0,54.135692,-3.198028
-TEMP017806,Whalley or Stanlow,Cistercian monks,40.0,0.0,53.820127,-2.409879
-TEMP005883,Wyresdale,Cistercian monks,16.0,0.0,53.982344,-2.67033
-TEMP017828,Kersal,Cluniac monks,2.0,0.0,53.510218,-2.288491
-TEMP005092,Cockersand,Premonstratensian canons,16.0,0.0,53.976716,-2.874806
-TEMP003487,Hornby,Premonstratensian canons,16.0,0.0,54.115419,-2.648038
-TEMP013886,Bradley,Augustinian canons,4.0,0.0,52.549564,-0.785918
-TEMP017898,Launde,Augustinian canons,26.0,0.0,52.630614,-0.822385
-TEMP017897,"Leicester, St Mary of the Meadows",Augustinian canons,40.0,0.0,52.648486,-1.138555
-TEMP017911,Croxton Kerrial,Premonstratensian canons,16.0,0.0,52.839768,-0.779646
-TEMP015739,Lincoln,Carmelite friars,34.0,0.0,53.224952,-0.543189
-TEMP012878,Stamford,Carmelite friars,35.0,0.0,52.655003,-0.469997
-TEMP016334,"Grimsby, St Leonard",Augustinian canonesses,0.0,13.0,53.553045,-0.093098
-TEMP016312,Hirst,Augustinian canons,1.0,0.0,53.582927,-0.825791
-TEMP012878,Newstead by Stamford,Augustinian canons,7.0,0.0,52.65353,-0.465723
-TEMP015975,Nocton or Nocton Park,Augustinian canons,9.0,0.0,53.169277,-0.389937
-TEMP018012,Thornholme,Augustinian canons,18.0,0.0,53.600213,-0.542666
-TEMP015885,Thornton-on-Humber,Augustinian canons,36.0,0.0,53.65535,-0.312908
-TEMP018020,Torksey,Augustinian canons,7.0,0.0,53.300523,-0.741779
-TEMP015729,Bardney,Benedictine monks,26.0,0.0,53.221154,-0.333568
-TEMP018048,Covenham,Benedictine monks,16.0,0.0,53.440598,0.035962
-TEMP012819,Deeping,Benedictine monks,3.0,0.0,52.672002,-0.290248
-TEMP016000,Freiston,Benedictine monks,13.0,0.0,52.973883,0.050706
-TEMP017997,Hartsholme,Benedictine monks,16.0,0.0,53.214862,-0.585264
-TEMP015814,Henes,Benedictine monks,1.0,0.0,53.58713,-0.894008
-TEMP016328,Hykeham,Benedictine monks,16.0,0.0,53.174407,-0.602006
-TEMP018108,"Lincoln, St Mary Magdalene",Benedictine monks,3.0,0.0,53.229934,-0.519827
-TEMP016255,Sandtoft,Benedictine monks,1.0,0.0,53.566581,-0.877299
-TEMP012878,"Stamford, St Leonard",Benedictine monks,5.0,0.0,52.653836,-0.46552
-TEMP015882,Winghale,Benedictine monks,16.0,0.0,53.458692,-0.451029
-TEMP018054,Stainfield,Benedictine nuns,0.0,24.0,53.2442,-0.335027
-TEMP016219,Axholme or Epworth in the Isle of Axholme,Carthusian monks,0.0,0.0,53.507743,-0.785794
-TEMP018078,Louth Park,Cistercian monks,24.0,0.0,53.376378,0.034437
-TEMP015996,Revesby,Cistercian monks,34.0,0.0,53.128591,-0.060542
-TEMP018020,Fosse,Cistercian nuns,0.0,10.0,53.294419,-0.746536
-TEMP015953,Gokewell,Cistercian nuns,0.0,15.0,53.581112,-0.580919
-TEMP016292,Greenfield,Cistercian nuns,0.0,15.0,53.27958,0.147682
-TEMP015932,Heynings,Cistercian nuns,0.0,20.0,53.357823,-0.729511
-TEMP015940,Legbourne,Cistercian nuns,0.0,20.0,53.337733,0.041595
-TEMP015768,Nun Cotham or Nun Coton,Cistercian nuns,0.0,20.0,53.58511,-0.255518
-TEMP017936,Bridge End or Holland Bridge or Bridgend in Horbling,Gilbertine canons,3.0,0.0,52.911978,-0.301693
-TEMP017997,"Lincoln, St Katherine",Gilbertine canons,13.0,0.0,53.213148,-0.548236
-TEMP016140,Newstead on Ancholme,Gilbertine canons,13.0,0.0,53.527673,-0.493027
-TEMP016277,Bullington,Gilbertine canons & nuns,12.0,18.0,53.276549,-0.350237
-TEMP016356,Catley,Gilbertine canons & nuns,6.0,9.0,53.085571,-0.331008
-TEMP016348,Haverholme,Gilbertine canons & nuns,7.0,11.0,53.030676,-0.348702
-TEMP016020,Sixhills,Gilbertine canons & nuns,10.0,18.0,53.36885,-0.253274
-TEMP015993,Tunstall,Gilbertine nuns,0.0,19.0,53.484643,-0.492064
-TEMP018039,Orford or Irford,Premonstratensian canonesses,0.0,19.0,53.433857,-0.202361
-TEMP015732,Barlings,Premonstratensian canons,16.0,0.0,53.247989,-0.369538
-TEMP015956,Hagnaby,Premonstratensian canons,16.0,0.0,53.301882,0.225926
-TEMP015758,Boston,Carmelite friars,22.0,0.0,52.975221,-0.025341
-TEMP019702,"London, Holy Trinity, Aldgate or Christ Church, Aldgate",Augustinian canons,26.0,0.0,51.514295,-0.078771
-TEMP018112,"London, St Bartholomew Smithfield",Augustinian canons,26.0,0.0,51.518955,-0.099737
-TEMP019702,"London, St Helen Bishopsgate",Benedictine nuns,0.0,26.0,51.514743,-0.08184
-TEMP001660,"London, St Mary Graces or Eastminster or New Abbey",Cistercian monks,6.0,0.0,51.509485,-0.071936
-TEMP001919,Haliwell or Holywell,Augustinian canonesses,0.0,19.0,51.523887,-0.079935
-TEMP002180,Kilburn,Augustinian canonesses,0.0,19.0,51.541708,-0.186302
-TEMP004890,Bentley,Augustinian canons,4.0,0.0,51.626473,-0.333615
-TEMP001106,Stratford at Bow or St Leonard Bromley or St Leonard Stratford,Benedictine nuns,0.0,30.0,51.528321,-0.013044
-TEMP000426,Syon,Brigettine nuns & brothers,0.0,19.0,51.476925,-0.312449
-TEMP000431,"London, Charterhouse",Carthusian monks,0.0,0.0,51.521902,-0.100528
-TEMP018162,Crabhouse or Wiggenhall,Augustinian canonesses,0.0,10.0,52.636331,0.339062
-TEMP000953,Creake,Augustinian canons,16.0,0.0,52.92028,0.758676
-TEMP001293,Flitcham or St Mary at the Well,Augustinian canons,8.0,0.0,52.808566,0.572873
-TEMP001304,Hickling,Augustinian canons,12.0,0.0,52.767439,1.583213
-TEMP000214,Pentney,Augustinian canons,20.0,0.0,52.680091,0.515225
-TEMP018134,Weybridge,Augustinian canons,4.0,0.0,52.647603,1.568349
-TEMP000336,Wormegay,Augustinian canons,7.0,0.0,52.686922,0.443353
-TEMP018148,Lynn,Benedictine monks,16.0,0.0,52.751641,0.394438
-TEMP001612,Modney or Modeney,Benedictine monks,2.0,0.0,52.540029,0.368772
-TEMP001314,Molycourt or St Mary de Bello Loco,Benedictine monks,16.0,0.0,52.602378,0.261397
-TEMP000309,"Norwich, St Leonard",Benedictine monks,8.0,0.0,52.631176,1.311294
-TEMP018163,Sporle,Benedictine monks,16.0,0.0,52.66968,0.734618
-TEMP018123,St Benet of Hulme or St Benet of Holm,Benedictine monks,26.0,0.0,52.686158,1.524948
-TEMP001037,Toft Monks,Benedictine monks,16.0,0.0,52.503289,1.556369
-TEMP018151,"Yarmouth or St Nicholas, Yarmouth",Benedictine monks,10.0,0.0,52.611339,1.727295
-TEMP018130,Horstead,Benedictine nuns,0.0,19.0,52.729399,1.350115
-TEMP000962,West Dereham,Premonstratensian canons,16.0,0.0,52.576689,0.450842
-TEMP000245,Blakeney,Carmelite friars,16.0,0.0,52.955198,1.02357
-TEMP000633,Burnham Norton,Carmelite friars,25.0,0.0,52.95118,0.735644
-TEMP018148,King's Lynn,Carmelite friars,42.0,0.0,52.747352,0.397718
-TEMP018151,Yarmouth,Carmelite friars,16.0,0.0,52.608524,1.722841
-TEMP013739,Fineshade or St Mary of Castle Hymel,Augustinian canons,10.0,0.0,52.569027,-0.56568
-TEMP012611,Grafton Regis,Augustinian canons,2.0,0.0,52.112086,-0.908243
-TEMP012695,"Northampton, St James",Augustinian canons,15.0,0.0,52.240532,-0.925317
-TEMP012878,"Stamford, St Michael",Benedictine nuns,0.0,16.0,52.647145,-0.483337
-TEMP012869,Pipewell,Cistercian monks,24.0,0.0,52.462005,-0.764686
-TEMP012667,Catesby,Cistercian nuns,0.0,14.0,52.232209,-1.246359
-TEMP018186,Sewardsley,Cistercian nuns,0.0,5.0,52.150328,-0.952572
-TEMP018201,"Northampton, St Andrew",Cluniac monks,20.0,0.0,52.243227,-0.900705
-TEMP012753,Delapré or St Mary de Pratis,Cluniac nuns,0.0,19.0,52.224833,-0.889128
-TEMP012923,Sulby,Premonstratensian canons,16.0,0.0,52.414784,-1.034015
-TEMP013315,Alnwick,Premonstratensian canons,26.0,0.0,55.419667,-1.718796
-TEMP013335,Berwick upon Tweed,Cistercian nuns,0.0,19.0,55.779562,-2.026508
-TEMP013577,Coquet Island,Benedictine monks,2.0,0.0,55.333984,-1.53856
-TEMP013503,Farne,Benedictine monks,3.0,0.0,55.616304,-1.655246
-TEMP013503,Farne Island,Benedictine monks,16.0,0.0,55.616304,-1.655246
-TEMP013349,Guyzance or Brainshaugh,Premonstratensian canonesses,0.0,2.0,55.321866,-1.673245
-TEMP019710,"Newcastle-upon-Tyne, Holy Trinity (Wallknoll)",Trinitarian brothers,16.0,0.0,54.971199,-1.60359
-TEMP019710,"Newcastle-upon-Tyne, St Bartholomew",Benedictine nuns,0.0,19.0,54.972765,-1.61497
-TEMP013441,Newminster,Cistercian monks,16.0,0.0,55.166318,-1.705035
-TEMP013470,Hulne,Carmelite friars,28.0,0.0,55.43497,-1.742963
-TEMP019710,Newcastle ,Carmelite friars,30.0,0.0,54.968368,-1.613315
-TEMP005530,Felley,Augustinian canons,6.0,0.0,53.056495,-1.280039
-TEMP018243,Newstead or Novo Loco,Augustinian canons,13.0,0.0,53.078592,-1.192285
-TEMP005771,Worksop or Radford,Augustinian canons,18.0,0.0,53.303822,-1.115958
-TEMP005315,Wallingwells or St Mary of the Park,Benedictine nuns,0.0,13.0,53.351499,-1.141647
-TEMP004730,Beauvale,Carthusian monks,13.0,0.0,53.036378,-1.266757
-TEMP005764,Lenton,Cluniac monks,25.0,0.0,52.943551,-1.179047
-TEMP018229,Mattersey,Gilbertine canons,6.0,0.0,53.398618,-0.944022
-TEMP007213,Welbeck,Premonstratensian canons,16.0,0.0,53.262107,-1.155826
-TEMP018281,Nottingham,Carmelite friars,36.0,0.0,52.952529,-1.151728
-TEMP014282,"Oxford, St Frideswide",Augustinian canons,18.0,0.0,51.749821,-1.255702
-TEMP014278,"Oxford, Canterbury College",Benedictine monks,6.0,0.0,51.751042,-1.254349
-TEMP014280,"Oxford, Durham College",Benedictine monks,10.0,0.0,51.755605,-1.256076
-TEMP014282,"Oxford, Gloucestershire College",Benedictine monks,13.0,0.0,51.755055,-1.264026
-TEMP018298,Pheleley or Pheleleie or Felelia,Benedictine monks,0.0,0.0,51.878222,-1.431501
-TEMP014230,Littlemore,Benedictine nuns,0.0,10.0,51.717023,-1.211946
-TEMP014230,Studley (Oxfordshire),Benedictine nuns,0.0,50.0,51.717023,-1.211946
-TEMP014280,"Oxford, St Bernard's College",Cistercian monks,0.0,0.0,51.756228,-1.258507
-TEMP014349,Thame,Cistercian monks,17.0,0.0,51.727898,-0.963871
-TEMP014282,Oxford,Carmelite friars,70.0,0.0,51.753993,-1.261112
-TEMP013708,Brooke,Augustinian canons,3.0,0.0,52.64683,-0.751034
-TEMP006326,Ludlow,Carmelite friars,0.0,0.0,52.371668,-2.720169
-TEMP006036,"Brewood, White Ladies or Brewood, St Leonard",Augustinian canonesses,0.0,10.0,52.665831,-2.258148
-TEMP005277,Lilleshall,Augustinian canons,13.0,0.0,52.724649,-2.390192
-TEMP006347,Alberbury,Grandmontine monks,10.0,0.0,52.73101,-2.926417
-TEMP009352,Barlinch,Augustinian canons,10.0,0.0,51.050244,-3.529371
-TEMP008883,Burtle Moor or Burcle or Sprawlesmede,Augustinian canons,3.0,0.0,51.186064,-2.873678
-TEMP009115,Stavordale,Augustinian canons,13.0,0.0,51.08687,-2.377828
-TEMP009059,Worspring,Augustinian canons,16.0,0.0,51.390586,-2.945072
-TEMP009016,Athelney,Benedictine monks,18.0,0.0,51.058404,-2.934746
-TEMP018654,Bath,Benedictine monks,30.0,0.0,51.3817,-2.359172
-TEMP008940,Hinton,Carthusian monks,20.0,0.0,51.331136,-2.320016
-TEMP009197,Cleeve,Cistercian monks,28.0,0.0,51.157289,-3.363685
-TEMP008574,Calwich,Augustinian canons,4.0,0.0,52.986611,-1.809216
-TEMP010138,Ranton,Augustinian canons,8.0,0.0,52.815837,-2.241191
-TEMP009987,St Thomas near Stafford,Augustinian canons,16.0,0.0,52.804062,-2.07551
-TEMP010159,Stone,Augustinian canons,13.0,0.0,52.901628,-2.143353
-TEMP018753,Burton,Benedictine monks,31.0,0.0,52.800774,-1.629339
-TEMP018744,Canwell,Benedictine monks,6.0,0.0,52.602351,-1.78452
-TEMP010060,Blithbury,Benedictine nuns,0.0,0.0,52.785697,-1.867312
-TEMP006036,"Brewood, Black Ladies",Benedictine nuns,0.0,5.0,52.681695,-2.226519
-TEMP010092,Dieulacres or Poulton,Cistercian monks,10.0,0.0,53.117947,-2.026359
-TEMP010048,Radmore,Cistercian monks,16.0,0.0,52.703275,-1.939011
-TEMP018922,Butley,Augustinian canons,26.0,0.0,52.089969,1.465415
-TEMP018908,Chipley,Augustinian canons,3.0,0.0,52.118466,0.572185
-TEMP008368,Herringfleet or St Olave's,Augustinian canons,16.0,0.0,52.538116,1.624272
-TEMP018916,"Ipswich, St Peter or Ipswich, St Peter and St Paul",Augustinian canons,13.0,0.0,52.053083,1.154133
-TEMP000665,"Thetford, Holy Sepulchre",Augustinian canons,9.0,0.0,52.413639,0.740584
-TEMP018915,Bury St Edmunds,Benedictine monks,70.0,0.0,52.242925,0.717068
-TEMP008011,Edwardstone,Benedictine monks,2.0,0.0,52.058467,0.828802
-TEMP008005,Snape,Benedictine monks,10.0,0.0,52.16803,1.493975
-TEMP008260,"Sudbury, St Bartholomew",Benedictine monks,2.0,0.0,52.052071,0.727329
-TEMP001804,"Thetford, St George & St Gregory",Benedictine nuns,0.0,26.0,52.406296,0.751542
-TEMP008230,Sibton,Cistercian monks,20.0,0.0,52.275694,1.465264
-TEMP008409,"Wangford or St Peter's, Reydon",Cluniac monks,4.0,0.0,52.354458,1.619702
-TEMP008139,Leiston,Premonstratensian canons,16.0,0.0,52.221647,1.57746
-TEMP018916,Ipswich,Carmelite friars,40.0,0.0,52.056915,1.154108
-TEMP001880,Merton or St Mary of Merton,Augustinian canons,20.0,0.0,51.414189,-0.181242
-TEMP000751,Newark or New Place by Guildford,Augustinian canons,13.0,0.0,51.308781,-0.507514
-TEMP001098,Sheen,Carthusian monks,0.0,0.0,51.468876,-0.314708
-TEMP000745,Bermondsey,Cluniac monks,24.0,0.0,51.497448,-0.080141
-TEMP009793,Hardham or Heringham,Augustinian canons,8.0,0.0,50.944653,-0.52947
-TEMP009516,Hastings or Warbleton,Augustinian canons,5.0,0.0,50.856182,0.577135
-TEMP009729,Pynham or De Calceto or La Chaucee,Augustinian canons,3.0,0.0,50.847366,-0.54583
-TEMP009823,Shulbred or Shulbrede or Wolinchmere,Augustinian canons,6.0,0.0,51.061711,-0.751119
-TEMP009689,Atherington,Benedictine monks,16.0,0.0,50.799212,-0.579667
-TEMP009890,Rusper,Benedictine nuns,0.0,13.0,51.114352,-0.301408
-TEMP009623,Robertsbridge,Cistercian monks,15.0,0.0,50.987211,0.499192
-TEMP014878,Bayham or Beigham,Premonstratensian canons,16.0,0.0,51.103929,0.355355
-TEMP005051,Alcester,Benedictine monks,10.0,0.0,52.219043,-1.873102
-TEMP003440,Alvecote,Benedictine monks,4.0,0.0,52.635508,-1.630798
-TEMP003448,Wolston,Benedictine monks,16.0,0.0,52.379313,-1.391699
-TEMP002744,Henwood or Estwell,Benedictine nuns,0.0,15.0,52.405867,-1.731716
-TEMP019073,Polesworth,Benedictine nuns,0.0,16.0,52.617845,-1.612966
-TEMP019047,"Coventry, St Anne",Carthusian monks,0.0,0.0,52.400997,-1.494136
-TEMP002722,Merevale,Cistercian monks,10.0,0.0,52.577164,-1.570487
-TEMP006959,Stoneleigh,Cistercian monks,15.0,0.0,52.33847,-1.5332
-TEMP019083,Pinley,Cistercian nuns,0.0,9.0,52.289626,-1.68806
-TEMP005066,Nuneaton,Fontevraud nuns,0.0,89.0,52.525293,-1.477238
-TEMP004205,Thelsford,Trinitarian brothers,16.0,0.0,52.222129,-1.603836
-TEMP006930,Coventry,Carmelite friars,20.0,0.0,52.405018,-1.50491
-TEMP003021,Ravenstonedale,Gilbertine canons,16.0,0.0,54.433198,-2.429689
-TEMP003790,Shap,Premonstratensian canons,16.0,0.0,54.530336,-2.699813
-TEMP006888,Appleby,Carmelite friars,12.0,0.0,54.581284,-2.490636
-TEMP010328,Ivychurch or Ederose,Augustinian canons,14.0,0.0,51.048159,-1.741498
-TEMP010618,Longleat,Augustinian canons,6.0,0.0,51.186063,-2.274577
-TEMP010620,Maiden Bradley,Augustinian canons,13.0,0.0,51.161902,-2.288348
-TEMP010636,Kington St Michael,Benedictine nuns,0.0,13.0,51.49911,-2.152498
-TEMP010862,Wilton,Benedictine nuns,0.0,80.0,51.078407,-1.859614
-TEMP010415,Stanley,Cistercian monks,5.0,0.0,51.447692,-2.057526
-TEMP010686,Marlborough,Carmelite friars,16.0,0.0,51.419267,-1.731507
-TEMP011397,Dodford,Augustinian canons,3.0,0.0,52.35407,-2.099895
-TEMP019220,Evesham,Benedictine monks,38.0,0.0,52.091653,-1.947392
-TEMP004203,Cookhill,Cistercian nuns,0.0,12.0,52.265463,-1.863253
-TEMP011271,"Dudley, St James",Cluniac monks,3.0,0.0,52.516969,-2.08681
-TEMP011290,Halesowen,Premonstratensian canons,16.0,0.0,52.443461,-2.036708
-TEMP019413,"York, All Saints, Fishergate",Benedictine monks,4.0,0.0,53.953467,-1.073928
-TEMP019413,"York, Holy Trinity",Benedictine monks,16.0,0.0,53.956582,-1.088979
-TEMP005465,"York, St Mary",Benedictine monks,60.0,0.0,53.962222,-1.087873
-TEMP019413,"York, St Clement or Clementhorpe",Benedictine nuns,0.0,13.0,53.950932,-1.08347
-TEMP019413,"York, St Andrew",Gilbertine canons,8.0,0.0,53.952349,-1.076447
-TEMP005465,York,Carmelite friars,40.0,0.0,53.958914,-1.077468
-TEMP001675,Bridlington,Augustinian canons,30.0,0.0,54.094237,-0.201942
-TEMP019260,Haltemprice,Augustinian canons,13.0,0.0,53.764498,-0.420021
-TEMP003176,Kirkham,Augustinian canons,26.0,0.0,54.082805,-0.876467
-TEMP019258,North Ferriby,Augustinian canons,16.0,0.0,53.719262,-0.502754
-TEMP000444,Burstall or Birstall,Benedictine monks,16.0,0.0,53.646286,0.05778
-TEMP000806,Nunburnholme,Benedictine nuns,0.0,10.0,53.924519,-0.702896
-TEMP019346,Thicket,Benedictine nuns,0.0,16.0,53.882429,-0.938473
-TEMP019355,Hull or Kingston upon Hull,Carthusian monks,0.0,0.0,53.748962,-0.332857
-TEMP000079,Meaux,Cistercian monks,42.0,0.0,53.839327,-0.343204
-TEMP005189,Esholt,Cistercian nuns,0.0,14.0,53.852632,-1.71612
-TEMP005189,Swine,Cistercian nuns,0.0,30.0,53.852632,-1.71612
-TEMP019355,Kingston upon Hull,Carmelite friars,25.0,0.0,53.742522,-0.33605
-TEMP007032,Hood,Augustinian canons,1.0,0.0,54.234072,-1.227524
-TEMP002827,Marton,Augustinian canons,16.0,0.0,54.118447,-1.107046
-TEMP003936,Goathland,Benedictine monks,1.0,0.0,54.394091,-0.706197
-TEMP004797,Middlesbrough,Benedictine monks,3.0,0.0,54.582676,-1.233927
-TEMP004560,Foukeholme,Benedictine nuns,0.0,4.0,54.33963,-1.315573
-TEMP003955,Marrick,Benedictine nuns,0.0,20.0,54.375571,-1.898481
-TEMP000080,Yedingham or Little Mareis,Benedictine nuns,0.0,16.0,54.206025,-0.628213
-TEMP004230,Jervaulx,Cistercian monks,20.0,0.0,54.267037,-1.738118
-TEMP019412,Wykeham,Cistercian nuns,0.0,18.0,54.223669,-0.525943
-TEMP007017,Grosmont,Grandmontine monks,5.0,0.0,54.44065,-0.724918
-TEMP006470,Scarborough,Carmelite friars,16.0,0.0,54.284356,-0.39652
-TEMP006486,Bolton,Augustinian canons,15.0,0.0,53.982903,-1.890116
-TEMP019293,Drax,Augustinian canons,13.0,0.0,53.747383,-0.985528
-TEMP019452,Healaugh Park,Augustinian canons,10.0,0.0,53.911052,-1.262501
-TEMP005659,Nostell,Augustinian canons,26.0,0.0,53.65059,-1.386827
-TEMP005662,Kirkstall,Cistercian monks,36.0,0.0,53.820642,-1.606946
-TEMP003149,Roche,Cistercian monks,20.0,0.0,53.402477,-1.183355
-TEMP005208,Kirklees,Cistercian nuns,0.0,12.0,53.695171,-1.736743
-TEMP019464,Nun Appleton,Cistercian nuns,0.0,30.0,53.853047,-1.156807
-TEMP005205,Sinningthwaite,Cistercian nuns,0.0,16.0,53.932532,-1.298388
-TEMP004597,Monk Bretton,Cluniac monks,16.0,0.0,53.554124,-1.437828
-TEMP019494,Arthington,Cluniac nuns,0.0,19.0,53.901719,-1.562041
-TEMP005193,Knaresborough,Trinitarian brothers,16.0,0.0,53.99586,-1.45717
-TEMP004582,Doncaster,Carmelite friars,0.0,0.0,53.522578,-1.134902
-TEMP018112,London,Carmelite friars,80.0,0.0,51.513312,-0.107208
+S008539,Mottisfont,Augustinian canons,13.0,0.0,51.041427,-1.535646
+S008944,Barton,Augustinian canons,5.0,0.0,50.747136,-1.264722
+S008996,Carisbrooke,Benedictine monks,6.0,0.0,50.691416,-1.313317
+S013337,Beeston,Augustinian canons,8.0,0.0,52.938294,1.223739
+S013638,Hempton or Damsend or Fakenhamdam,Augustinian canons,4.0,0.0,52.826283,0.842401
+S014197,Norwich,Carmelite friars,50.0,0.0,52.634016,1.301195
+S013276,Peterstone,Augustinian canons,6.0,0.0,52.952027,0.76957
+S013885,Welle or Well Hall in Gayton,Benedictine monks,16.0,0.0,52.752293,0.554707
+S019990,Tandridge,Augustinian canons,7.0,0.0,51.25391,-0.027509
+S020105,Waverley,Cistercian monks,50.0,0.0,51.200301,-0.75985
+S022916,Watton,Gilbertine canons & nuns,13.0,59.0,53.934263,-0.44481
+S008821,Ellingham,Benedictine monks,16.0,0.0,50.873716,-1.796679
+S008785,Netley or Letley or Edwardstow,Cistercian monks,15.0,0.0,50.878627,-1.357533
+S008161,Stratfield Saye,Benedictine monks,16.0,0.0,51.373416,-0.984186
+S008852,Christchurch (Twyneham),Augustinian canons,26.0,0.0,50.732158,-1.774223
+S014515,Aldeby,Benedictine monks,4.0,0.0,52.48345,1.608354
+S013971,Blackborough,Benedictine nuns,0.0,23.0,52.698635,0.47474
+S013244,"Thetford, St Mary",Cluniac monks,22.0,0.0,52.417542,0.741601
+S013804,Norman's Burrow or Normansburgh,Cluniac monks,3.0,0.0,52.781071,0.803416
+S020014,Reigate,Augustinian canons,6.0,0.0,51.235429,-0.205143
+S001010,Tooting,Benedictine monks,16.0,0.0,51.433322,-0.165546
+S022898,Warter,Augustinian canons,13.0,0.0,53.942426,-0.676087
+S008826,Hamble,Benedictine monks,16.0,0.0,50.858927,-1.315365
+S008647,Romsey,Benedictine nuns,0.0,90.0,50.989587,-1.501173
+S014201,Norwich Cathedral,Benedictine monks,60.0,0.0,52.631917,1.300682
+S014569,Old Buckenham,Augustinian canons,16.0,0.0,52.491638,1.050295
+S013941,Castle Acre,Cluniac monks,26.0,0.0,52.70223,0.686298
+S013861,Mountjoy,Augustinian canons,6.0,0.0,52.725322,1.194506
+S014035,"Horsham, St Faith",Benedictine monks,13.0,0.0,52.688253,1.277418
+S013679,Lessingham,Benedictine monks,16.0,0.0,52.801007,1.547069
+S013729,Ingham,Trinitarian brothers,16.0,0.0,52.778603,1.543747
+S013236,Shouldham,Gilbertine canons & nuns,12.0,13.0,52.657353,0.482863
+S013379,Docking,Benedictine monks,16.0,0.0,52.901479,0.62275
+S020169,Southwark or St Mary Overy,Augustinian canons,19.0,0.0,51.506117,-0.092217
+S013131,Westminster,Benedictine monks,70.0,0.0,51.500374,-0.127036
+S013370,Binham,Benedictine monks,14.0,0.0,52.917229,0.948033
+S013247,Field Dalling,Cistercian monks,16.0,0.0,52.91099,0.981822
+S014501,Slevesholm or Slusham,Cluniac monks,16.0,0.0,52.535331,0.508371
+S013147,Harmondsworth,Benedictine monks,16.0,0.0,51.48928,-0.478959
+S013136,Hounslow,Trinitarian brothers,16.0,0.0,51.468771,-0.363681
+S001261,Nun Keeling,Benedictine nuns,0.0,16.0,53.934731,-0.256951
+S009075,Appuldurcombe,Benedictine monks,3.0,0.0,50.617105,-1.233731
+S008995,"Isle of Wight, St Cross",Benedictine monks,16.0,0.0,50.702634,-1.296005
+S000682,Bromholm,Cluniac monks,19.0,0.0,52.845362,1.484091
+S014332,Langley (Norfolk),Premonstratensian canons,16.0,0.0,52.572684,1.484473
+S013206,Marham or Marham Barbara,Cistercian nuns,0.0,15.0,52.658141,0.523884
+S019775,Sheen,Carmelite friars,0.0,0.0,51.460213,-0.303772
+S013821,Great Massingham or Datforde,Augustinian canons,5.0,0.0,52.775011,0.658496
+S014739,Westacre or West Acre,Augustinian canons,26.0,0.0,52.705187,0.634665
+S008302,Andwell,Benedictine monks,16.0,0.0,51.268677,-1.013834
+S008956,Quarr,Cistercian monks,14.0,0.0,50.730791,-1.19977
+S014652,Bromehill,Augustinian canons,7.0,0.0,52.457441,0.633261
+S014246,Carrow or Carhoe,Benedictine nuns,0.0,19.0,52.618212,1.310941
+S013582,Coxford or Rudham,Augustinian canons,13.0,0.0,52.826975,0.740781
+S019820,Chertsey,Benedictine monks,25.0,0.0,51.392462,-0.502295
+S013002,"London, St Mary, Clerkenwell",Augustinian canonesses,0.0,26.0,51.523672,-0.10561
+S000634,Ruislip,Benedictine monks,16.0,0.0,51.576633,-0.426659
+S022910,Wilberfoss,Benedictine nuns,0.0,20.0,53.949937,-0.884609
+S008863,Beaulieu,Cistercian monks,36.0,0.0,50.82031,-1.450879
+S008660,Breamore,Augustinian canons,12.0,0.0,50.95995,-1.770231
+S014017,Wendling,Premonstratensian canons,16.0,0.0,52.677944,0.866524
+S014358,"Wereham, St Winwaloe or Werehem or Wirham",Benedictine monks,16.0,0.0,52.607262,0.491269
+S013453,Walsingham,Augustinian canons,26.0,0.0,52.891181,0.873409
+S002352,Snelshall,Benedictine monks,6.0,0.0,52.002617,-0.812401
+S009740,Wymondley or Little Wymondley,Augustinian canons,7.0,0.0,51.936894,-0.228959
+S007683,Hailes,Cistercian monks,28.0,0.0,51.969658,-1.928226
+S007713,Newent,Benedictine monks,16.0,0.0,51.930926,-2.404269
+S008086,Westbury-on-Trym,Benedictine monks,16.0,0.0,51.49302,-2.616446
+S021000,Arbury,Augustinian canons,5.0,0.0,52.500364,-1.508274
+S021035,Monks Kirby,Benedictine monks,16.0,0.0,52.443937,-1.321715
+S020935,Kenilworth,Augustinian canons,26.0,0.0,52.348888,-1.583164
+S001948,Poughley,Augustinian canons,6.0,0.0,51.476833,-1.401502
+S007861,Brimpsfield,Benedictine monks,16.0,0.0,51.813807,-2.085531
+S007980,Horsley,Augustinian canons,2.0,0.0,51.680529,-2.235702
+S023524,Northallerton,Carmelite friars,0.0,0.0,54.342052,-1.435501
+S014745,Wymondham,Benedictine monks,20.0,0.0,52.570508,1.107707
+S002381,Wing,Benedictine monks,16.0,0.0,51.894825,-0.720254
+S009852,St Giles in the Wood or Woodchurch or Flamstead,Benedictine nuns,0.0,19.0,51.819626,-0.435936
+S010104,Hertford,Benedictine monks,6.0,0.0,51.79921,-0.075081
+S010104,"Hertford, Trinitarian Friars",Trinitarian brothers,16.0,0.0,51.79921,-0.075081
+S006344,Milton,Benedictine monks,40.0,0.0,50.819883,-2.286701
+S006527,Bindon,Cistercian monks,10.0,0.0,50.680032,-2.208201
+S007947,Stanley St Leonard,Benedictine monks,16.0,0.0,51.727168,-2.288068
+S021030,Maxstoke,Augustinian canons,13.0,0.0,52.479603,-1.655407
+S021309,Warmington,Benedictine monks,16.0,0.0,52.123412,-1.402541
+S023306,Guisborough,Augustinian canons,26.0,0.0,54.535583,-1.05417
+S023323,Handale or Grendale,Cistercian nuns,0.0,14.0,54.531325,-0.880558
+S023853,Malton,Gilbertine canons,20.0,0.0,54.142149,-0.778419
+S023465,Begare,Cistercian monks,16.0,0.0,54.428196,-1.63775
+S007962,Cirencester,Augustinian canons,40.0,0.0,51.717628,-1.968098
+S011274,Cartmel,Augustinian canons,10.0,0.0,54.201271,-2.952414
+S011520,Upholland,Benedictine monks,13.0,0.0,53.540382,-2.721243
+S023709,Coverham,Premonstratensian canons,16.0,0.0,54.272258,-1.841809
+S023540,Ellerton,Cistercian nuns,0.0,8.0,54.370264,-1.881453
+S001834,Steventon,Benedictine monks,16.0,0.0,51.619529,-1.33262
+S002300,Chetwode,Augustinian canons,3.0,0.0,51.96304,-1.068592
+S002450,Lavendon,Premonstratensian canons,16.0,0.0,52.173012,-0.68233
+S009714,Ware,Benedictine monks,16.0,0.0,51.812674,-0.032871
+S008115,Kingswood,Cistercian monks,20.0,0.0,51.626298,-2.366824
+S007660,Winchcombe,Benedictine monks,50.0,0.0,51.952296,-1.967933
+S011271,Conishead,Augustinian canons,9.0,0.0,54.173371,-3.067191
+S023443,Baysdale or Basedale,Cistercian nuns,0.0,13.0,54.452079,-1.043555
+S023340,Egglestone or Eggleston,Premonstratensian canons,16.0,0.0,54.531132,-1.905329
+S002258,Biddlesden,Cistercian monks,16.0,0.0,52.053867,-1.078608
+S002529,Newton Longville,Cluniac monks,2.0,0.0,51.973719,-0.766883
+S010119,New Bigging or Hitchin,Gilbertine canons,16.0,0.0,51.947452,-0.276312
+S010008,Cheshunt,Benedictine nuns,0.0,6.0,51.717999,-0.019351
+S009810,Redbourn,Benedictine monks,6.0,0.0,51.797619,-0.395599
+S007845,Flaxley or Dean,Cistercian monks,13.0,0.0,51.835758,-2.452762
+S000505,Lytham,Benedictine monks,3.0,0.0,53.744216,-2.976675
+S024716,Allerton Mauleverer,Benedictine monks,16.0,0.0,54.016364,-1.368154
+S001320,Sallay or Sawley,Cistercian monks,18.0,0.0,53.913483,-2.341858
+S017116,Buildwas,Cistercian monks,8.0,0.0,52.63523,-2.530435
+S016978,Haughmond,Augustinian canons,16.0,0.0,52.732034,-2.679775
+S006301,Horton,Benedictine monks,5.0,0.0,50.86609,-1.958731
+S023573,Arden,Benedictine nuns,0.0,14.0,54.308529,-1.202699
+S023956,Easby,Premonstratensian canons,16.0,0.0,54.39785,-1.716568
+S002112,Sandleford,Augustinian canons,4.0,0.0,51.378164,-1.318532
+S002384,Grovebury or Leighton Buzzard or La Grave,Fontevraud nuns,0.0,5.0,51.893065,-0.662958
+S010101,Sopwell,Benedictine nuns,0.0,20.0,51.744125,-0.334225
+S010154,Markyate,Benedictine nuns,0.0,16.0,51.841195,-0.467821
+S002653,Royston,Augustinian canons,13.0,0.0,52.048092,-0.021148
+S006167,Shaftesbury,Benedictine nuns,0.0,120.0,51.006184,-2.198127
+S007694,Deerhurst,Benedictine monks,16.0,0.0,51.96831,-2.190629
+S004548,Holm Cultram,Cistercian monks,18.0,0.0,54.844801,-3.282344
+S021180,Wootton Wawen,Benedictine monks,16.0,0.0,52.267663,-1.777211
+S000528,Burscough,Augustinian canons,6.0,0.0,53.582918,-2.857111
+S000524,Penwortham,Benedictine monks,2.0,0.0,53.755062,-2.724019
+S020176,Ankerwyke or Ankerwick,Benedictine nuns,0.0,12.0,51.443678,-0.557056
+S016127,Shelford,Augustinian canons,13.0,0.0,52.973995,-1.015633
+S006582,Holne or East Holme,Cluniac monks,3.0,0.0,50.673571,-2.145705
+S006187,Sherborne,Benedictine monks,25.0,0.0,50.945887,-2.516553
+S001516,Beadlow or Beaulieu,Benedictine monks,4.0,0.0,52.033817,-0.389825
+S017027,Shrewsbury,Benedictine monks,16.0,0.0,52.707358,-2.743716
+S001610,Elstow,Benedictine nuns,0.0,26.0,52.114993,-0.469437
+S001453,Newnham,Augustinian canons,26.0,0.0,52.13294,-0.443355
+S006546,Abbotsbury,Benedictine monks,14.0,0.0,50.664921,-2.598456
+S006219,Cranborne,Benedictine monks,3.0,0.0,50.91814,-1.924431
+S001110,Studley (Warwickshire),Augustinian canons,10.0,0.0,52.275205,-1.892254
+S021064,Combe,Cistercian monks,17.0,0.0,52.41465,-1.407456
+S021136,"Warwick, St Sepulchre",Augustinian canons,9.0,0.0,52.285077,-1.586518
+S021340,Coventry Cathedral,Benedictine monks,35.0,0.0,52.409203,-1.508155
+S023385,Whitby,Benedictine monks,30.0,0.0,54.489044,-0.609095
+S024446,Pontefract,Cluniac monks,22.0,0.0,53.69804,-1.300785
+S024072,Fountains,Cistercian monks,50.0,0.0,54.109542,-1.581504
+S001708,Caldwell,Augustinian canons,10.0,0.0,52.129652,-0.475948
+S017153,Wenlock,Cluniac monks,40.0,0.0,52.595593,-2.557991
+S015896,Blyth,Benedictine monks,16.0,0.0,53.378009,-1.064959
+S016077,Thurgarton,Augustinian canons,30.0,0.0,53.035631,-0.969475
+S016010,Rufford,Cistercian monks,18.0,0.0,53.176572,-1.035602
+S006485,Loders,Benedictine monks,16.0,0.0,50.745169,-2.723002
+S021119,Wroxall,Benedictine nuns,0.0,12.0,52.334856,-1.675609
+S011332,Cockerham,Augustinian canons,4.0,0.0,53.959486,-2.821425
+S023499,Mount Grace,Carthusian monks,0.0,0.0,54.380247,-1.310578
+S023504,"Richmond, St Martin or Catterick, St Martin",Benedictine monks,2.0,0.0,54.401714,-1.728156
+S024570,Hampole,Cistercian nuns,0.0,15.0,53.587695,-1.236863
+S024667,Ecclesfield,Benedictine monks,16.0,0.0,53.443412,-1.47002
+S024271,Headley,Benedictine monks,16.0,0.0,53.881452,-1.350412
+S001497,Chicksands,Gilbertine canons & nuns,17.0,33.0,52.040977,-0.366501
+S017177,Preen,Cluniac monks,16.0,0.0,52.578788,-2.677314
+S017188,Ratlinghope,Augustinian canons,3.0,0.0,52.566639,-2.883677
+S023639,Lastingham,Benedictine monks,16.0,0.0,54.304488,-0.882428
+S023892,Moxby,Augustinian canonesses,0.0,9.0,54.094569,-1.088275
+S023823,Newburgh,Augustinian canons,26.0,0.0,54.181575,-1.169778
+S023642,Rievaulx,Cistercian monks,70.0,0.0,54.258244,-1.11864
+S024129,Nun Monkton,Benedictine nuns,0.0,16.0,54.015496,-1.220135
+S001690,Harrold,Augustinian canonesses,0.0,8.0,52.199086,-0.619388
+S017166,Chirbury,Augustinian canons,6.0,0.0,52.579285,-3.092016
+S017036,Wombridge,Augustinian canons,8.0,0.0,52.701228,-2.458382
+S006596,Povington,Benedictine monks,16.0,0.0,50.638461,-2.166809
+S013332,Weybourne or Waburn,Augustinian canons,7.0,0.0,52.943726,1.14186
+S023803,Byland,Cistercian monks,30.0,0.0,54.203491,-1.161321
+S023587,Hackness,Benedictine nuns,0.0,19.0,54.300945,-0.512478
+S002090,Broomhall,Benedictine nuns,0.0,4.0,51.395466,-0.631667
+S002345,Burnham,Augustinian canonesses,0.0,20.0,51.515314,-0.660377
+S002195,Nutley or Notley or Crendon Park,Augustinian canons,26.0,0.0,51.776617,-0.964694
+S002136,Luffield,Benedictine monks,12.0,0.0,52.073165,-1.01893
+S002245,Missenden,Augustinian canons,26.0,0.0,51.700543,-0.699074
+S002456,Ravenstone,Augustinian canons,6.0,0.0,52.149849,-0.757642
+S007634,Beckford,Augustinian canons,16.0,0.0,52.020625,-2.036378
+S007648,Tewkesbury,Benedictine monks,37.0,0.0,51.992653,-2.157235
+S004270,Lanercost,Augustinian canons,8.0,0.0,54.966822,-2.698165
+S023684,Keldholme or Dove or Duva,Cistercian nuns,0.0,12.0,54.26661,-0.915436
+S024023,Rosedale,Cistercian nuns,0.0,9.0,54.353742,-0.887479
+S001403,Selby,Benedictine monks,34.0,0.0,53.784001,-1.067604
+S024464,Snaith,Benedictine monks,0.0,2.0,53.692333,-1.030799
+S017354,Bromfield,Benedictine monks,12.0,0.0,52.386778,-2.76253
+S017200,Morville,Benedictine monks,3.0,0.0,52.541956,-2.489484
+S015964,Broadholme,Premonstratensian canonesses,0.0,19.0,53.251345,-0.659737
+S000353,Barking,Benedictine nuns,0.0,37.0,51.535645,0.07588
+S007381,Bicknacre or Woodham Ferrers,Augustinian canons,16.0,0.0,51.694952,0.58246
+S007365,Blackmore,Augustinian canons,5.0,0.0,51.690388,0.317972
+S006833,Earls Colne,Benedictine monks,12.0,0.0,51.926709,0.710853
+S007129,Little Dunmow,Augustinian canons,13.0,0.0,51.864821,0.403698
+S007243,Hatfield Peverel,Benedictine monks,4.0,0.0,51.768689,0.60325
+S007529,Hornchurch,Benedictine monks,16.0,0.0,51.560499,0.226063
+S006795,Latton,Augustinian canons,3.0,0.0,51.738561,0.121508
+S007186,Little Leighs,Augustinian canons,16.0,0.0,51.839102,0.469209
+S006821,Coggeshall,Cistercian monks,24.0,0.0,51.868484,0.692544
+S000338,Maldon,Carmelite friars,16.0,0.0,51.731789,0.676458
+S007154,Hatfield Regis or Hatfield Broadoak,Benedictine monks,16.0,0.0,51.826602,0.243427
+S007088,Panfield,Benedictine monks,16.0,0.0,51.904392,0.522568
+S007519,Prittlewell,Cluniac monks,14.0,0.0,51.553531,0.706056
+S007165,St Osyth or Chich,Augustinian canons,20.0,0.0,51.798778,1.076123
+S007117,Takeley,Benedictine monks,16.0,0.0,51.875402,0.276831
+S007345,Stansgate or Stanesgate,Cluniac monks,3.0,0.0,51.716969,0.793845
+S007114,"Colchester, St John the Baptist",Benedictine monks,28.0,0.0,51.885433,0.901426
+S007421,Thoby or Ginges,Augustinian canons,5.0,0.0,51.663707,0.350882
+S007084,Thremhall,Augustinian canons,6.0,0.0,51.870513,0.222122
+S007054,Tilty,Cistercian monks,10.0,0.0,51.914764,0.32502
+S006860,Walden or Saffron Walden,Benedictine monks,31.0,0.0,52.020863,0.222906
+S007396,Waltham Holy Cross,Augustinian canons,30.0,0.0,51.687184,-0.003596
+S007227,West Mersea,Benedictine monks,16.0,0.0,51.775111,0.91068
+S007027,Wix,Benedictine nuns,0.0,13.0,51.917499,1.143868
+S007322,Beeleigh,Premonstratensian canons,16.0,0.0,51.737989,0.663266
+S006980,Little Horkesley,Cluniac monks,5.0,0.0,51.95192,0.852261
+S007233,Tiptree,Augustinian canons,4.0,0.0,51.798368,0.718823
+S019351,Campsey or Campsey Ash,Augustinian canonesses,0.0,21.0,52.140244,1.386729
+S018759,Blythburgh,Augustinian canons,6.0,0.0,52.321933,1.596525
+S019464,Bricett or Great Bricett,Augustinian canons,16.0,0.0,52.117057,0.975283
+S018764,Bungay,Benedictine nuns,0.0,16.0,52.455549,1.438185
+S001000,"Creeting, St Olave",Benedictine monks,16.0,0.0,52.177125,1.06967
+S019331,"Creeting, St Mary",Benedictine monks,16.0,0.0,52.168833,1.060645
+S019662,Dodnash,Augustinian canons,5.0,0.0,51.980004,1.063507
+S018999,Eye,Benedictine monks,9.0,0.0,52.322084,1.158352
+S018835,Flixton,Augustinian canonesses,0.0,18.0,52.426312,1.404216
+S018949,Hoxne,Benedictine monks,9.0,0.0,52.352178,1.201064
+S019064,Ixworth,Augustinian canons,16.0,0.0,52.296894,0.83038
+S019585,Kersey,Augustinian canons,10.0,0.0,52.062448,0.914104
+S018870,"Mendham, or Herst",Cluniac monks,8.0,0.0,52.388155,1.321545
+S019086,Redlingfield,Benedictine nuns,0.0,13.0,52.29094,1.203993
+S018876,Rumburgh,Benedictine monks,4.0,0.0,52.383902,1.44737
+S019568,Stoke by Clare,Benedictine monks,16.0,0.0,52.060732,0.538214
+S019612,Alnesbourn,Augustinian canons,12.0,0.0,52.018712,1.193239
+S019683,Felixstowe or Walton St Felix,Benedictine monks,5.0,0.0,51.971401,1.341336
+S019328,Letheringham,Augustinian canons,4.0,0.0,52.179018,1.315908
+S018776,Woodbridge,Augustinian canons,8.0,0.0,52.093116,1.313866
+S019559,"Ipswich, Holy Trinity",Augustinian canons,20.0,0.0,52.060688,1.156852
+S019039,Dunwich,Benedictine monks,16.0,0.0,52.276907,1.626749
+S004601,Beauchief,Premonstratensian canons,16.0,0.0,53.332675,-1.499998
+S004582,Gresley,Augustinian canons,16.0,0.0,52.759822,-1.566797
+S004581,Repton,Augustinian canons,26.0,0.0,52.841862,-1.550172
+S004580,Dale or Stanley Park,Premonstratensian canons,16.0,0.0,52.944292,-1.350475
+S000096,Darley,Augustinian canons,13.0,0.0,53.163333,-1.602493
+S017455,Barrow Gurney,Benedictine nuns,0.0,10.0,51.41283,-2.700045
+S017848,Bruton,Augustinian canons,20.0,0.0,51.111615,-2.451359
+S017768,Cannington,Benedictine nuns,0.0,11.0,51.149926,-3.062231
+S017691,Dunster,Benedictine monks,5.0,0.0,51.181777,-3.446409
+S017784,Glastonbury,Benedictine monks,50.0,0.0,51.148059,-2.716204
+S017443,Keynsham,Augustinian canons,26.0,0.0,51.41715,-2.498942
+S018180,Montacute,Cluniac monks,20.0,0.0,50.94932,-2.717413
+S018040,Muchelney,Benedictine monks,24.0,0.0,51.020617,-2.815465
+S018080,Taunton,Augustinian canons,26.0,0.0,51.014053,-3.106366
+S000832,Buckland (Som) or Minchin Buckland,Augustinian canonesses,0.0,19.0,51.047398,-2.998381
+S017688,Stogursey,Benedictine monks,16.0,0.0,51.178867,-3.140152
+S017757,Witham,Carthusian monks,16.0,0.0,51.168227,-2.367309
+S018104,"Ilchester, Holy Trinity, or Whitehall",Augustinian canonesses,0.0,19.0,51.000786,-2.682579
+S001042,Battle,Benedictine monks,50.0,0.0,50.914246,0.486907
+S020670,Michelham,Augustinian canons,13.0,0.0,50.862377,0.213591
+S020267,Withyham,Benedictine monks,16.0,0.0,51.100166,0.132614
+S020927,Otham,Premonstratensian canons,16.0,0.0,50.829158,0.252862
+S020642,Ramestede or Ramscombe,Benedictine nuns,0.0,0.0,50.859254,0.044105
+S020719,Lewes,Cluniac monks,33.0,0.0,50.868636,0.006711
+S001076,Wilmington,Benedictine monks,16.0,0.0,50.817511,0.1905
+S020727,Arundel,Benedictine monks,5.0,0.0,50.855392,-0.55792
+S020694,Boxgrove,Benedictine monks,19.0,0.0,50.859899,-0.712659
+S020385,Durford or Dureford,Premonstratensian canons,16.0,0.0,51.004483,-0.892055
+S020429,Easebourne,Benedictine nuns,0.0,19.0,50.994968,-0.726055
+S001085,Lyminster,Benedictine nuns,0.0,4.0,50.833633,-0.548876
+S001055,Runcton,Benedictine monks,16.0,0.0,50.812551,-0.747475
+S020634,Sele,Benedictine monks,16.0,0.0,50.887407,-0.306004
+S020634,Sele,Carmelite friars,0.0,0.0,50.887407,-0.306004
+S020759,Tortington,Augustinian canons,9.0,0.0,50.835841,-0.576984
+S020535,Warminghurst,Benedictine monks,16.0,0.0,50.940708,-0.410097
+S001090,Shoreham,Carmelite friars,16.0,0.0,50.83292,-0.274305
+S018351,Croxden,Cistercian monks,40.0,0.0,52.954762,-1.903205
+S018560,Farewell,Benedictine nuns,0.0,13.0,52.703098,-1.87922
+S018320,Hulton,Cistercian monks,8.0,0.0,53.038863,-2.1424
+S018552,Lapley,Benedictine monks,16.0,0.0,52.713621,-2.190908
+S018358,Rocester,Augustinian canons,13.0,0.0,52.950983,-1.834748
+S018658,Sandwell,Benedictine monks,4.0,0.0,52.519978,-1.965524
+S018352,Trentham,Augustinian canons,8.0,0.0,52.965307,-2.202441
+S018424,Tutbury,Benedictine monks,10.0,0.0,52.858998,-1.688061
+S010207,Hinchingbrooke,Benedictine nuns,0.0,5.0,52.327961,-0.200338
+S010172,Ramsey,Benedictine monks,70.0,0.0,52.449531,-0.101749
+S010295,St Neots,Benedictine monks,15.0,0.0,52.228216,-0.269342
+S010285,Great Paxton,Augustinian canons,16.0,0.0,52.262676,-0.228435
+S022086,Amesbury,Fontevraud nuns,0.0,117.0,51.174561,-1.7854
+S021816,Avebury,Benedictine monks,2.0,0.0,51.428918,-1.858981
+S001215,Charlton,Premonstratensian canons,16.0,0.0,51.30353,-1.8332
+S001178,Clatford or Hullavington,Benedictine monks,2.0,0.0,51.416121,-1.776249
+S021800,Corsham,Benedictine monks,16.0,0.0,51.433374,-2.182653
+S021917,Easton,Trinitarian brothers,16.0,0.0,51.34231,-1.704192
+S021978,Edington,Bonhommes brothers,16.0,0.0,51.278781,-2.107471
+S021805,Lacock,Augustinian canonesses,0.0,28.0,51.415453,-2.120734
+S021710,Bradenstoke,Augustinian canons,18.0,0.0,51.513363,-2.001098
+S022294,Malmesbury,Benedictine monks,35.0,0.0,51.584517,-2.09809
+S021823,"Marlborough, St Margaret",Gilbertine canons,5.0,0.0,51.421499,-1.729626
+S021858,Monkton Farleigh,Cluniac monks,20.0,0.0,51.386406,-2.280173
+S021755,Ogbourne,Benedictine monks,16.0,0.0,51.47003,-1.719204
+S021986,Upavon,Benedictine monks,16.0,0.0,51.294865,-1.806326
+S002882,Anglesey,Augustinian canons,13.0,0.0,52.237379,0.239146
+S002748,Ely Cathedral,Benedictine monks,53.0,0.0,52.397669,0.262374
+S002899,Linton or Isleham,Benedictine monks,16.0,0.0,52.343097,0.411896
+S002588,Ickleton,Benedictine nuns,0.0,13.0,52.071396,0.171557
+S002826,Swavesey,Benedictine monks,16.0,0.0,52.30495,-0.003791
+S003001,Thorney,Benedictine monks,33.0,0.0,52.620221,-0.105753
+S022317,Pershore,Benedictine monks,30.0,0.0,52.110541,-2.075907
+S022548,Worcester Cathedral,Benedictine monks,50.0,0.0,52.188179,-2.221134
+S022443,Astley,Benedictine monks,4.0,0.0,52.306112,-2.313812
+S022448,Bordesley,Cistercian monks,34.0,0.0,52.316367,-1.935356
+S022608,Great Malvern,Benedictine monks,26.0,0.0,52.11041,-2.328905
+S022660,Little Malvern,Benedictine monks,12.0,0.0,52.061509,-2.335431
+S022478,Westwood,Fontevraud nuns,0.0,14.0,52.273824,-2.183937
+S022534,Whistones,Cistercian nuns,0.0,9.0,52.199997,-2.224031
+S004980,Barnstaple,Cluniac monks,6.0,0.0,51.083187,-4.05931
+S005859,Buckfast or Buckfastleigh,Cistercian monks,18.0,0.0,50.492047,-3.776097
+S000212,Canonsleigh or Leigh,Augustinian canonesses,0.0,25.0,50.948723,-3.327834
+S005601,Cowick,Benedictine monks,16.0,0.0,50.709254,-3.546539
+S000244,Frithelstock,Augustinian canons,10.0,0.0,50.954398,-4.188881
+S004894,Modbury,Benedictine monks,16.0,0.0,50.348336,-3.891434
+S005466,Newenham,Cistercian monks,23.0,0.0,50.771811,-3.012229
+S005698,Otterton,Benedictine monks,16.0,0.0,50.659171,-3.302955
+S004969,Pilton,Benedictine monks,5.0,0.0,51.087984,-4.063207
+S005580,Polsloe,Benedictine nuns,0.0,16.0,50.734552,-3.501882
+S005581,"Exeter, St James",Cluniac monks,2.0,0.0,50.70877,-3.515618
+S005636,"Exeter, St Nicholas",Benedictine monks,6.0,0.0,50.721907,-3.535041
+S005786,Tavistock,Benedictine monks,18.0,0.0,50.549566,-4.145483
+S005910,Torre,Premonstratensian canons,16.0,0.0,50.463951,-3.540579
+S000186,"Totnes, Holy Trinity, or Holy Trinity, Warland",Trinitarian brothers,16.0,0.0,50.429291,-3.684424
+S005952,"Totnes, St Mary",Benedictine monks,10.0,0.0,50.43118,-3.688124
+S014938,Canons Ashby,Augustinian canons,13.0,0.0,52.149773,-1.15668
+S015082,Chalcombe,Augustinian canons,12.0,0.0,52.092186,-1.284726
+S014895,Daventry,Cluniac monks,18.0,0.0,52.258462,-1.15906
+S014912,Everdon,Benedictine monks,16.0,0.0,52.211639,-1.130643
+S015264,Rothwell,Augustinian canonesses,0.0,14.0,52.422726,-0.801462
+S015133,Wothorpe,Benedictine nuns,0.0,6.0,52.63553,-0.486339
+S014909,Weedon Beck,Benedictine monks,16.0,0.0,52.228287,-1.074638
+S014950,Weedon Lois or Weedon Pinkney,Benedictine monks,16.0,0.0,52.118144,-1.122312
+S014761,Peterborough,Benedictine monks,64.0,0.0,52.572977,-0.241226
+S009503,Dore,Cistercian monks,16.0,0.0,51.968874,-2.893647
+S009507,Aconbury,Augustinian canonesses,0.0,8.0,51.99784,-2.704925
+S009333,Clifford,Cluniac monks,11.0,0.0,52.094664,-3.092394
+S009463,Craswall or Craswell,Grandmontine monks,10.0,0.0,52.032736,-3.06157
+S009531,Ewyas Harold,Benedictine monks,2.0,0.0,51.960739,-2.916728
+S009319,Livers Ocle,Benedictine monks,16.0,0.0,52.114313,-2.619182
+S009216,Monkland,Benedictine monks,16.0,0.0,52.214876,-2.790321
+S009189,Titley,Benedictine monks,16.0,0.0,52.235683,-2.980325
+S015416,Bamburgh,Augustinian canons,6.0,0.0,55.607984,-1.718321
+S015832,Blanchland,Premonstratensian canons,10.0,0.0,54.848239,-2.055201
+S015793,Hexham,Augustinian canons,26.0,0.0,54.971454,-2.102391
+S015389,Lindisfarne or Holy Island,Benedictine monks,6.0,0.0,55.670646,-1.800794
+S015863,Holystone,Augustinian canonesses,0.0,10.0,55.318491,-2.071456
+S015819,Lambley,Benedictine nuns,0.0,5.0,54.928202,-2.509446
+S015788,Ovingham,Augustinian canons,4.0,0.0,54.96786,-1.868774
+S015735,Tynemouth,Benedictine monks,25.0,0.0,55.017633,-1.422976
+S015541,Warkworth,Benedictine monks,2.0,0.0,55.349212,-1.612057
+S015401,Carham,Augustinian canons,2.0,0.0,55.63857,-2.321694
+S015563,Brinkburn,Augustinian canons,10.0,0.0,55.278895,-1.818499
+S016790,Edith Weston,Benedictine monks,16.0,0.0,52.63754,-0.630089
+S011645,Belvoir,Benedictine monks,4.0,0.0,52.896332,-0.782502
+S011675,Breedon,Augustinian canons,6.0,0.0,52.805749,-1.399175
+S011723,Garendon,Cistercian monks,18.0,0.0,52.774308,-1.258356
+S011927,Hinckley,Benedictine monks,16.0,0.0,52.540408,-1.371836
+S011734,Kirby Bellars,Augustinian canons,13.0,0.0,52.757568,-0.937519
+S011685,Langley (Leicestershire),Benedictine nuns,0.0,13.0,52.807667,-1.358397
+S011796,Owston,Augustinian canons,20.0,0.0,52.66422,-0.856976
+S011740,Charley,Augustinian canons,3.0,0.0,52.728132,-1.291433
+S011713,Grace Dieu,Augustinian canonesses,0.0,20.0,52.761333,-1.356484
+S011763,Ulverscroft,Augustinian canons,10.0,0.0,52.709766,-1.260618
+S016225,Bicester,Augustinian canons,12.0,0.0,51.895982,-1.154197
+S016512,Cogges,Benedictine monks,1.0,0.0,51.783881,-1.478094
+S016245,Clattercote,Gilbertine canons,10.0,0.0,52.139011,-1.33224
+S016668,Dorchester,Augustinian canons,13.0,0.0,51.643613,-1.164579
+S016500,Eynsham,Benedictine monks,30.0,0.0,51.779803,-1.373745
+S016729,Goring,Augustinian canonesses,0.0,36.0,51.521987,-1.14027
+S016352,Cold Norton,Augustinian canons,5.0,0.0,51.950519,-1.512598
+S016504,Minster Lovell,Benedictine monks,16.0,0.0,51.800318,-1.531533
+S016576,"Oxford, Trinitarian Friars",Trinitarian brothers,16.0,0.0,51.751827,-1.247331
+S016558,Rewley,Cistercian monks,16.0,0.0,51.754316,-1.268471
+S016559,Osney or Oseney,Augustinian canons,50.0,0.0,51.749434,-1.271432
+S016433,Bruern,Cistercian monks,12.0,0.0,51.881447,-1.616348
+S016511,Godstow,Benedictine nuns,0.0,24.0,51.778495,-1.299563
+S016271,Wroxton,Augustinian canons,12.0,0.0,52.073007,-1.391541
+S003080,Birkenhead,Benedictine monks,16.0,0.0,53.389613,-3.011438
+S003314,"Chester, St Werburgh",Benedictine monks,30.0,0.0,53.191874,-2.890318
+S003450,Combermere,Cistercian monks,14.0,0.0,52.992755,-2.615811
+S003266,Vale Royal,Cistercian monks,21.0,0.0,53.2246,-2.542592
+S003058,Warburton,Premonstratensian canons,16.0,0.0,53.40221,-2.457074
+S010516,Rochester Cathedral,Benedictine monks,55.0,0.0,51.388612,0.503277
+S000492,"Canterbury, Christ Church or Holy Trinity Cathedral",Benedictine monks,80.0,0.0,51.280767,1.082069
+S010798,Leeds,Augustinian canons,26.0,0.0,51.248746,0.611736
+S011182,Bilsington,Augustinian canons,7.0,0.0,51.082969,0.9156
+S011025,St Radegund or Bradsole,Premonstratensian canons,16.0,0.0,51.131484,1.250655
+S011041,Combwell,Augustinian canons,8.0,0.0,51.073893,0.433427
+S011029,"Dover, St Martin",Benedictine monks,14.0,0.0,51.126869,1.307109
+S011091,Folkestone,Benedictine monks,16.0,0.0,51.078751,1.181455
+S010325,Monks Horton,Cluniac monks,13.0,0.0,51.114394,1.007632
+S010938,Langdon or West Langdon,Premonstratensian canons,16.0,0.0,51.17442,1.325123
+S010413,Lewisham,Benedictine monks,16.0,0.0,51.455707,-0.016087
+S010416,Minster in Sheppey,Benedictine nuns,0.0,17.0,51.42215,0.812202
+S011233,Moatenden,Trinitarian brothers,16.0,0.0,51.187943,0.601441
+S010725,Malling,Benedictine nuns,0.0,30.0,51.292231,0.410072
+S011125,Lesnes or Westwood,Augustinian canons,13.0,0.0,51.48902,0.128832
+S011113,Lossenham,Carmelite friars,16.0,0.0,51.020152,0.622209
+S000324,Wearmouth,Benedictine monks,3.0,0.0,54.913181,-1.374945
+S006771,Neasham,Benedictine nuns,0.0,13.0,54.48511,-1.503316
+S012047,Alkborough,Benedictine monks,0.0,0.0,53.685241,-0.665994
+S012252,Alvingham,Gilbertine canons & nuns,9.0,16.0,53.400829,0.056137
+S012389,Burwell,Benedictine monks,1.0,0.0,53.296935,0.033138
+S012381,Cammeringham,Premonstratensian canons,16.0,0.0,53.328258,-0.578047
+S012916,Colsterworth,Augustinian canons,16.0,0.0,52.807345,-0.620311
+S012970,Crowland,Benedictine monks,41.0,0.0,52.67622,-0.165903
+S012087,Elsham,Augustinian canons,8.0,0.0,53.597102,-0.439082
+S012477,Brakenholme,Augustinian canons,16.0,0.0,53.242534,0.210408
+S012382,Haugham,Benedictine monks,16.0,0.0,53.312739,0.002364
+S012703,Hough,Augustinian canons,6.0,0.0,53.00699,-0.62588
+S012139,Humberston,Benedictine monks,12.0,0.0,53.527139,-0.023751
+S012628,Kirkstead,Cistercian monks,36.0,0.0,53.139367,-0.224197
+S012116,Great Limber,Cistercian monks,16.0,0.0,53.561774,-0.287884
+S012710,Long Bennington,Cistercian monks,16.0,0.0,52.98584,-0.745724
+S012423,Markby,Augustinian canons,13.0,0.0,53.285342,0.229118
+S012472,Minting,Benedictine monks,16.0,0.0,53.245282,-0.222604
+S012245,North Ormsby or Nun Ormsby,Gilbertine canons & nuns,8.0,12.0,53.420774,-0.061959
+S012186,West Ravendale,Premonstratensian canons,16.0,0.0,53.480629,-0.150998
+S012873,Spalding,Benedictine monks,40.0,0.0,52.784801,-0.152446
+S012579,Stixwould,Cistercian nuns,0.0,30.0,53.177221,-0.240381
+S000595,Stow,Benedictine monks,16.0,0.0,53.327572,-0.677127
+S012922,Vaudey,Cistercian monks,18.0,0.0,52.78115,-0.463901
+S012747,Wilsford,Benedictine monks,16.0,0.0,52.974944,-0.503284
+S012072,Bonby,Benedictine monks,1.0,0.0,53.626437,-0.483366
+S012089,Newhouse or Newsham,Premonstratensian canons,16.0,0.0,53.604367,-0.296168
+S012525,Tupholme,Premonstratensian canons,16.0,0.0,53.198331,-0.288652
+S012842,Sempringham,Gilbertine canons & nuns,40.0,40.0,52.882222,-0.357862
+S012038,Bourne,Augustinian canons,13.0,0.0,52.766561,-0.374978
+S012788,Newbo,Premonstratensian canons,16.0,0.0,52.932594,-0.726435
+S012124,Wellow or Grimsby,Augustinian canons,13.0,0.0,53.559558,-0.085246
+S012689,Kyme or North Kyme,Augustinian canons,13.0,0.0,53.031711,-0.249291
+S012766,Swineshead,Cistercian monks,20.0,0.0,52.94953,-0.141582
+S012035,Willoughton,Benedictine monks,16.0,0.0,53.427196,-0.597866
+S003707,Bodmin,Augustinian canons,13.0,0.0,50.470752,-4.716106
+S003604,"Docco or Docco, at Lanow, near St Kew",Augustinian canons,16.0,0.0,50.564965,-4.789168
+S000059,Minster or Talcarne (in Boscastle),Benedictine monks,16.0,0.0,50.683274,-4.675794
+S003478,St Germans,Augustinian canons,26.0,0.0,50.397145,-4.310336
+S004218,St Michael's Mount,Benedictine monks,16.0,0.0,50.11657,-5.478152
+S003498,Tywardreath,Benedictine monks,6.0,0.0,50.356248,-4.693043
+R000001,Bushmead,Augustinian canons,4.0,0.0,52.233766,-0.367945
+S001592,Dunstable,Augustinian canons,13.0,0.0,51.886034,-0.517514
+R000002,Wardon or St Mary de Sartis,Cistercian monks,30.0,0.0,52.081866,-0.366163
+R000003,Woburn,Cistercian monks,40.0,0.0,51.983209,-0.596234
+S001919,Bisham,Augustinian canons,13.0,0.0,51.556883,-0.779224
+S024762,Abingdon,Benedictine monks,50.0,0.0,51.67075,-1.278297
+S001925,Hurley,Benedictine monks,13.0,0.0,51.549679,-0.809733
+S002023,Reading,Benedictine monks,65.0,0.0,51.456841,-0.965368
+S001885,Wallingford,Benedictine monks,6.0,0.0,51.601266,-1.126378
+S002446,Medmenham,Augustinian canons,16.0,0.0,51.547421,-0.83882
+S002496,Bradwell,Benedictine monks,6.0,0.0,52.048075,-0.795278
+R000004,Gore or Gare or Gorefields,Benedictine nuns,0.0,19.0,52.133187,-0.808896
+R000005,Ivinghoe or St Margaret's in the Wood or Mursley,Benedictine nuns,0.0,19.0,51.795485,-0.529299
+R000006,Little Marlow,Benedictine nuns,0.0,13.0,51.5813,-0.71701
+S002488,Tickford or Newport Pagnell,Cluniac monks,16.0,0.0,52.087518,-0.712338
+R000007,Barnwell,Augustinian canons,25.0,0.0,52.209557,0.138516
+R000008,Spinney,Augustinian canons,10.0,0.0,52.322197,0.279751
+S003008,"Cambridge, Buckingham College",Benedictine monks,16.0,0.0,52.21063,0.116103
+S002764,"Cambridge, St Radegund",Benedictine nuns,0.0,15.0,52.209218,0.12224
+S002796,Chatteris,Benedictine nuns,0.0,16.0,52.45287,0.048748
+S002599,Swaffham Bulbeck,Benedictine nuns,0.0,13.0,52.247476,0.282046
+S002768,"Cambridge, St Edmund",Gilbertine canons,3.0,0.0,52.199818,0.122367
+S002909,Fordham,Gilbertine canons,5.0,0.0,52.30152,0.38998
+R000009,Marmont,Gilbertine canons,3.0,0.0,52.589739,0.203157
+S002768,Cambridge,Carmelite friars,50.0,0.0,52.202849,0.115904
+S003131,Mobberley,Augustinian canons,2.0,0.0,53.318139,-2.316154
+R000010,Norton,Augustinian canons,26.0,0.0,53.342354,-2.679401
+S003316,"Chester, St Mary",Benedictine nuns,0.0,16.0,53.186717,-2.894588
+S003314,Chester,Carmelite friars,20.0,0.0,53.188786,-2.893412
+S004228,Launceston,Augustinian canons,26.0,0.0,50.640748,-4.36584
+S004146,St Anthony in Roseland,Augustinian canons,2.0,0.0,50.149154,-5.003855
+S004013,Tregony,Augustinian canons,1.0,0.0,50.266297,-4.915428
+S004008,Gorran,Benedictine monks,16.0,0.0,50.246728,-4.807984
+R000011,Lamanna,Benedictine monks,2.0,0.0,50.337018,-4.450353
+S003489,Perranzabuloe or Perran,Benedictine monks,16.0,0.0,50.32563,-5.134426
+S003672,St Mary Vale,Benedictine monks,16.0,0.0,50.482613,-4.656837
+R000012,"Tresco or Scilly, St Nicholas",Benedictine monks,16.0,0.0,49.947459,-6.330378
+S003876,St Carrok,Cluniac monks,2.0,0.0,50.36169,-4.623963
+S003876,St Veep,Cluniac monks,16.0,0.0,50.36169,-4.623963
+S004319,Carlisle Cathedral,Augustinian canons,26.0,0.0,54.894722,-2.938665
+S004555,St Bees,Benedictine monks,8.0,0.0,54.493752,-3.593381
+S004315,Wetheral,Benedictine monks,7.0,0.0,54.879087,-2.830411
+S004359,Armathwaite or Inglewood and Ainstable,Benedictine nuns,0.0,10.0,54.778656,-2.721376
+S004529,Seton or Lekelay,Benedictine nuns,0.0,4.0,54.2978,-3.372104
+S004519,Calder II,Cistercian monks,13.0,0.0,54.443815,-3.464727
+R000013,Breadsall,Augustinian canons,4.0,0.0,52.968815,-1.433864
+S004787,"Derby, Kingsmead or St Mary de Pratis or St Mary de Pre",Benedictine nuns,0.0,8.0,52.926265,-1.489594
+S004789,"Derby, St James",Cluniac monks,3.0,0.0,52.922319,-1.478138
+S005990,Cornworthy,Augustinian canonesses,0.0,13.0,50.388544,-3.657286
+S005039,Hartland,Augustinian canons,16.0,0.0,50.996632,-4.508489
+S005875,Ipplepen,Augustinian canons,3.0,0.0,50.489802,-3.645244
+S005581,Marsh Barton or St Mary de Marisco,Augustinian canons,4.0,0.0,50.707978,-3.527115
+S005994,Plympton,Augustinian canons,40.0,0.0,50.387507,-4.058564
+R000014,Brightley,Cistercian monks,13.0,0.0,50.758713,-3.988228
+R000015,Buckland (Devon),Cistercian monks,17.0,0.0,50.48146,-4.132512
+S005179,Dunkeswell,Cistercian monks,12.0,0.0,50.889307,-3.220676
+S005346,Carswell or Kerswell,Cluniac monks,16.0,0.0,50.84982,-3.316899
+S006006,Plymouth,Carmelite friars,8.0,0.0,50.371646,-4.130588
+S006381,Cerne,Benedictine monks,22.0,0.0,50.811883,-2.474096
+S006475,Frampton,Benedictine monks,16.0,0.0,50.750148,-2.531447
+S006379,Spettisbury,Benedictine monks,16.0,0.0,50.81868,-2.126614
+S006629,Wareham,Benedictine monks,16.0,0.0,50.684111,-2.107349
+R000016,Forde or Ford,Cistercian monks,13.0,0.0,50.842246,-2.910966
+S006372,Tarrant Kaines,Cistercian nuns,0.0,40.0,50.830971,-2.112143
+S006621,Wilkeswood or Wilcheswood,unknown,16.0,0.0,50.61549,-2.0075
+S006511,Bridport,Carmelite friars,16.0,0.0,50.732338,-2.758028
+R000017,Baxterwood or Haswell,Augustinian canons,0.0,0.0,54.775154,-1.605959
+S000327,Durham Cathedral,Benedictine monks,69.0,0.0,54.773611,-1.576352
+R000018,Finchale,Benedictine monks,15.0,0.0,54.818108,-1.540541
+R000019,Jarrow,Benedictine monks,4.0,0.0,54.980122,-1.47237
+S007029,Berden,Augustinian canons,8.0,0.0,51.951334,0.12601
+S007111,"Colchester, St Botolph",Augustinian canons,14.0,0.0,51.887344,0.904285
+S006908,Castle Hedingham,Benedictine nuns,0.0,8.0,51.990145,0.587224
+S006805,Stratford Langthorne or West Ham,Cistercian monks,18.0,0.0,51.533001,0.003902
+S008107,"Bristol, St Mary Magdalen",Augustinian canonesses,0.0,5.0,51.457883,-2.597562
+S008107,"Bristol, St Augustine",Augustinian canons,25.0,0.0,51.451609,-2.60062
+S007575,"Gloucestershire, St Oswald",Augustinian canons,10.0,0.0,51.869345,-2.247991
+R000020,Llanthony by Gloucestershire or Llanthony Secunda,Augustinian canons,13.0,0.0,51.860214,-2.257095
+S008107,"Bristol, St James",Benedictine monks,6.0,0.0,51.458678,-2.5931
+S007575,"Gloucestershire, St Peter",Benedictine monks,46.0,0.0,51.866629,-2.245385
+S021591,"Poulton, St Mary",Gilbertine canons,5.0,0.0,51.699324,-1.863558
+S008107,Bristol,Carmelite friars,10.0,0.0,51.454841,-2.598249
+S007575,Gloucester,Carmelite friars,31.0,0.0,51.865901,-2.241004
+R000021,Selborne,Augustinian canons,14.0,0.0,51.105274,-0.92142
+S008755,"Southampton, St Denys",Augustinian canons,13.0,0.0,50.925151,-1.380814
+S008799,Southwick,Augustinian canons,13.0,0.0,50.871689,-1.107034
+S008305,Andover,Benedictine monks,16.0,0.0,51.210122,-1.478557
+S008142,Hayling,Benedictine monks,16.0,0.0,50.802676,-0.977537
+R000022,Monk Sherborne,Benedictine monks,16.0,0.0,51.319307,-1.127338
+S008537,"Winchester, Hyde or New Minster",Benedictine monks,35.0,0.0,51.068502,-1.313983
+S000409,"Winchester, St Swithun or Old Minster or Cathedral",Benedictine monks,64.0,0.0,51.060312,-1.314537
+S008403,Wherwell,Benedictine nuns,0.0,80.0,51.164334,-1.441317
+S000409,"Winchester, St Mary or Nunnaminster",Benedictine nuns,0.0,70.0,51.060889,-1.309837
+R000023,Wintney,Cistercian nuns,10.0,0.0,51.290523,-0.888647
+S008934,"Isle of Wight, St Helen",Cluniac monks,16.0,0.0,50.702082,-1.100184
+S008761,Titchfield,Premonstratensian canons,16.0,0.0,50.8569,-1.231392
+S000403,Winchester,Carmelite friars,28.0,0.0,51.056891,-1.315007
+R000024,Limebrook,Augustinian canonesses,0.0,10.0,52.289215,-2.919119
+S009605,Flanesford,Augustinian canons,13.0,0.0,51.871525,-2.61282
+S009110,Wigmore,Augustinian canons,18.0,0.0,52.336555,-2.865592
+R000025,"Wormsley or St Leonard, Pyon",Augustinian canons,10.0,0.0,52.131758,-2.825781
+S009449,"Hereford, St Guthlac",Benedictine monks,6.0,0.0,52.057997,-2.708309
+S009528,Kilpeck,Benedictine monks,0.0,0.0,51.968496,-2.80546
+S009196,Leominster,Benedictine monks,15.0,0.0,52.229798,-2.735236
+R000026,Cathale,Augustinian canons,0.0,0.0,51.694257,-0.123408
+S009623,Salburn or Standon,Benedictine monks,16.0,0.0,51.87994,-0.009795
+S010100,St Albans,Benedictine monks,90.0,0.0,51.749959,-0.343289
+R000027,Rowney,Benedictine nuns,0.0,4.0,51.864414,-0.044126
+R000028,St Mary de Pré,Benedictine nuns,0.0,13.0,51.761006,-0.368421
+S009873,Ashridge,Bonhommes brothers,16.0,0.0,51.799393,-0.559942
+S010119,Hitchin,Carmelite friars,20.0,0.0,51.944813,-0.277825
+S010208,"Huntingdon, St Mary",Augustinian canons,16.0,0.0,52.329401,-0.181741
+R000029,Stonely,Augustinian canons,10.0,0.0,52.294997,-0.367956
+S000474,St Ives,Benedictine monks,6.0,0.0,52.32211,-0.072403
+R000030,Sawtry,Cistercian monks,16.0,0.0,52.427264,-0.24186
+S000492,"Canterbury, St Gregory",Augustinian canons,13.0,0.0,51.282308,1.083822
+S010864,Tonbridge,Augustinian canons,13.0,0.0,51.190993,0.271204
+S000492,"Canterbury, St Augustine",Benedictine monks,60.0,0.0,51.278282,1.088099
+S000491,Faversham,Benedictine monks,13.0,0.0,51.318717,0.895418
+S010742,Throwley,Benedictine monks,16.0,0.0,51.266853,0.856417
+S000492,"Canterbury, Holy Sepulchre",Benedictine nuns,0.0,12.0,51.273434,1.084222
+S010633,Davington,Benedictine nuns,0.0,20.0,51.319653,0.884041
+R000031,Higham or Lillechurch,Benedictine nuns,0.0,16.0,51.440926,0.469747
+R000032,Boxley,Cistercian monks,24.0,0.0,51.300244,0.524662
+R000033,New Romney,Cistercian monks,16.0,0.0,50.986045,0.939741
+R000034,Brockley,Premonstratensian canons,16.0,0.0,51.465225,-0.030001
+S010706,Aylesford,Carmelite friars,20.0,0.0,51.302697,0.471554
+S000485,Sandwich,Carmelite friars,24.0,0.0,51.273368,1.3385
+S011324,Lancaster,Benedictine monks,16.0,0.0,54.05079,-2.805641
+R000035,Furness,Cistercian monks,28.0,0.0,54.135692,-3.198028
+S011382,Whalley or Stanlow,Cistercian monks,40.0,0.0,53.820127,-2.409879
+R000036,Wyresdale,Cistercian monks,16.0,0.0,53.982344,-2.67033
+R000037,Kersal,Cluniac monks,2.0,0.0,53.510218,-2.288491
+R000038,Cockersand,Premonstratensian canons,16.0,0.0,53.976716,-2.874806
+S011308,Hornby,Premonstratensian canons,16.0,0.0,54.115419,-2.648038
+R000039,Bradley,Augustinian canons,4.0,0.0,52.549564,-0.785918
+S011843,Launde,Augustinian canons,26.0,0.0,52.630614,-0.822385
+S000582,"Leicester, St Mary of the Meadows",Augustinian canons,40.0,0.0,52.648486,-1.138555
+R000040,Croxton Kerrial,Premonstratensian canons,16.0,0.0,52.839768,-0.779646
+S012530,Lincoln,Carmelite friars,34.0,0.0,53.224952,-0.543189
+S012981,Stamford,Carmelite friars,35.0,0.0,52.655003,-0.469997
+S012124,"Grimsby, St Leonard",Augustinian canonesses,0.0,13.0,53.553045,-0.093098
+R000041,Hirst,Augustinian canons,1.0,0.0,53.582927,-0.825791
+S012981,Newstead by Stamford,Augustinian canons,7.0,0.0,52.65353,-0.465723
+R000042,Nocton or Nocton Park,Augustinian canons,9.0,0.0,53.169277,-0.389937
+R000043,Thornholme,Augustinian canons,18.0,0.0,53.600213,-0.542666
+R000044,Thornton-on-Humber,Augustinian canons,36.0,0.0,53.65535,-0.312908
+S012415,Torksey,Augustinian canons,7.0,0.0,53.300523,-0.741779
+R000045,Bardney,Benedictine monks,26.0,0.0,53.221154,-0.333568
+S012218,Covenham,Benedictine monks,16.0,0.0,53.440598,0.035962
+R000046,Deeping,Benedictine monks,3.0,0.0,52.672002,-0.290248
+S012721,Freiston,Benedictine monks,13.0,0.0,52.973883,0.050706
+R000047,Hartsholme,Benedictine monks,16.0,0.0,53.214862,-0.585264
+R000048,Henes,Benedictine monks,1.0,0.0,53.58713,-0.894008
+S012590,Hykeham,Benedictine monks,16.0,0.0,53.174407,-0.602006
+R000049,"Lincoln, St Mary Magdalene",Benedictine monks,3.0,0.0,53.229934,-0.519827
+R000050,Sandtoft,Benedictine monks,1.0,0.0,53.566581,-0.877299
+S012981,"Stamford, St Leonard",Benedictine monks,5.0,0.0,52.653836,-0.46552
+R000051,Winghale,Benedictine monks,16.0,0.0,53.458692,-0.451029
+S012483,Stainfield,Benedictine nuns,0.0,24.0,53.2442,-0.335027
+R000052,Axholme or Epworth in the Isle of Axholme,Carthusian monks,0.0,0.0,53.507743,-0.785794
+S012287,Louth Park,Cistercian monks,24.0,0.0,53.376378,0.034437
+S012627,Revesby,Cistercian monks,34.0,0.0,53.128591,-0.060542
+S012415,Fosse,Cistercian nuns,0.0,10.0,53.294419,-0.746536
+R000053,Gokewell,Cistercian nuns,0.0,15.0,53.581112,-0.580919
+R000054,Greenfield,Cistercian nuns,0.0,15.0,53.27958,0.147682
+R000055,Heynings,Cistercian nuns,0.0,20.0,53.357823,-0.729511
+S012326,Legbourne,Cistercian nuns,0.0,20.0,53.337733,0.041595
+R000056,Nun Cotham or Nun Coton,Cistercian nuns,0.0,20.0,53.58511,-0.255518
+S012817,Bridge End or Holland Bridge or Bridgend in Horbling,Gilbertine canons,3.0,0.0,52.911978,-0.301693
+S000618,"Lincoln, St Katherine",Gilbertine canons,13.0,0.0,53.213148,-0.548236
+R000057,Newstead on Ancholme,Gilbertine canons,13.0,0.0,53.527673,-0.493027
+R000058,Bullington,Gilbertine canons & nuns,12.0,18.0,53.276549,-0.350237
+R000059,Catley,Gilbertine canons & nuns,6.0,9.0,53.085571,-0.331008
+R000060,Haverholme,Gilbertine canons & nuns,7.0,11.0,53.030676,-0.348702
+S012311,Sixhills,Gilbertine canons & nuns,10.0,18.0,53.36885,-0.253274
+R000061,Tunstall,Gilbertine nuns,0.0,19.0,53.484643,-0.492064
+S012219,Orford or Irford,Premonstratensian canonesses,0.0,19.0,53.433857,-0.202361
+R000062,Barlings,Premonstratensian canons,16.0,0.0,53.247989,-0.369538
+R000063,Hagnaby,Premonstratensian canons,16.0,0.0,53.301882,0.225926
+S012726,Boston,Carmelite friars,22.0,0.0,52.975221,-0.025341
+S012989,"London, Holy Trinity, Aldgate or Christ Church, Aldgate",Augustinian canons,26.0,0.0,51.514295,-0.078771
+S013186,"London, St Bartholomew Smithfield",Augustinian canons,26.0,0.0,51.518955,-0.099737
+S012989,"London, St Helen Bishopsgate",Benedictine nuns,0.0,26.0,51.514743,-0.08184
+S013126,"London, St Mary Graces or Eastminster or New Abbey",Cistercian monks,6.0,0.0,51.509485,-0.071936
+S013199,Haliwell or Holywell,Augustinian canonesses,0.0,19.0,51.523887,-0.079935
+R000064,Kilburn,Augustinian canonesses,0.0,19.0,51.541708,-0.186302
+R000065,Bentley,Augustinian canons,4.0,0.0,51.626473,-0.333615
+S013078,Stratford at Bow or St Leonard Bromley or St Leonard Stratford,Benedictine nuns,0.0,30.0,51.528321,-0.013044
+S012996,Syon,Brigettine nuns & brothers,0.0,19.0,51.476925,-0.312449
+S013000,"London, Charterhouse",Carthusian monks,0.0,0.0,51.521902,-0.100528
+R000066,Crabhouse or Wiggenhall,Augustinian canonesses,0.0,10.0,52.636331,0.339062
+R000067,Creake,Augustinian canons,16.0,0.0,52.92028,0.758676
+R000068,Flitcham or St Mary at the Well,Augustinian canons,8.0,0.0,52.808566,0.572873
+S013763,Hickling,Augustinian canons,12.0,0.0,52.767439,1.583213
+R000069,Pentney,Augustinian canons,20.0,0.0,52.680091,0.515225
+R000070,Weybridge,Augustinian canons,4.0,0.0,52.647603,1.568349
+R000071,Wormegay,Augustinian canons,7.0,0.0,52.686922,0.443353
+S013933,Lynn,Benedictine monks,16.0,0.0,52.751641,0.394438
+R000072,Modney or Modeney,Benedictine monks,2.0,0.0,52.540029,0.368772
+R000073,Molycourt or St Mary de Bello Loco,Benedictine monks,16.0,0.0,52.602378,0.261397
+S014212,"Norwich, St Leonard",Benedictine monks,8.0,0.0,52.631176,1.311294
+S014106,Sporle,Benedictine monks,16.0,0.0,52.66968,0.734618
+R000074,St Benet of Hulme or St Benet of Holm,Benedictine monks,26.0,0.0,52.686158,1.524948
+R000075,Toft Monks,Benedictine monks,16.0,0.0,52.503289,1.556369
+S014168,"Yarmouth or St Nicholas, Yarmouth",Benedictine monks,10.0,0.0,52.611339,1.727295
+S013891,Horstead,Benedictine nuns,0.0,19.0,52.729399,1.350115
+S014342,West Dereham,Premonstratensian canons,16.0,0.0,52.576689,0.450842
+S013300,Blakeney,Carmelite friars,16.0,0.0,52.955198,1.02357
+S013275,Burnham Norton,Carmelite friars,25.0,0.0,52.95118,0.735644
+S013933,King's Lynn,Carmelite friars,42.0,0.0,52.747352,0.397718
+S014168,Yarmouth,Carmelite friars,16.0,0.0,52.608524,1.722841
+R000076,Fineshade or St Mary of Castle Hymel,Augustinian canons,10.0,0.0,52.569027,-0.56568
+S014822,Grafton Regis,Augustinian canons,2.0,0.0,52.112086,-0.908243
+S015185,"Northampton, St James",Augustinian canons,15.0,0.0,52.240532,-0.925317
+S012988,"Stamford, St Michael",Benedictine nuns,0.0,16.0,52.647145,-0.483337
+R000077,Pipewell,Cistercian monks,24.0,0.0,52.462005,-0.764686
+R000078,Catesby,Cistercian nuns,0.0,14.0,52.232209,-1.246359
+R000079,Sewardsley,Cistercian nuns,0.0,5.0,52.150328,-0.952572
+S015199,"Northampton, St Andrew",Cluniac monks,20.0,0.0,52.243227,-0.900705
+S000704,Delapré or St Mary de Pratis,Cluniac nuns,0.0,19.0,52.224833,-0.889128
+R000080,Sulby,Premonstratensian canons,16.0,0.0,52.414784,-1.034015
+S015848,Alnwick,Premonstratensian canons,26.0,0.0,55.419667,-1.718796
+R000081,Berwick upon Tweed,Cistercian nuns,0.0,19.0,55.779562,-2.026508
+R000082,Coquet Island,Benedictine monks,2.0,0.0,55.333984,-1.53856
+R000083,Farne,Benedictine monks,3.0,0.0,55.616304,-1.655246
+R000083,Farne Island,Benedictine monks,16.0,0.0,55.616304,-1.655246
+S015548,Guyzance or Brainshaugh,Premonstratensian canonesses,0.0,2.0,55.321866,-1.673245
+S000323,"Newcastle-upon-Tyne, Holy Trinity (Wallknoll)",Trinitarian brothers,16.0,0.0,54.971199,-1.60359
+S000323,"Newcastle-upon-Tyne, St Bartholomew",Benedictine nuns,0.0,19.0,54.972765,-1.61497
+S015851,Newminster,Cistercian monks,16.0,0.0,55.166318,-1.705035
+R000084,Hulne,Carmelite friars,28.0,0.0,55.43497,-1.742963
+S000323,Newcastle ,Carmelite friars,30.0,0.0,54.968368,-1.613315
+R000085,Felley,Augustinian canons,6.0,0.0,53.056495,-1.280039
+R000086,Newstead or Novo Loco,Augustinian canons,13.0,0.0,53.078592,-1.192285
+S015937,Worksop or Radford,Augustinian canons,18.0,0.0,53.303822,-1.115958
+R000087,Wallingwells or St Mary of the Park,Benedictine nuns,0.0,13.0,53.351499,-1.141647
+R000088,Beauvale,Carthusian monks,13.0,0.0,53.036378,-1.266757
+S016151,Lenton,Cluniac monks,25.0,0.0,52.943551,-1.179047
+R000089,Mattersey,Gilbertine canons,6.0,0.0,53.398618,-0.944022
+R000090,Welbeck,Premonstratensian canons,16.0,0.0,53.262107,-1.155826
+S016204,Nottingham,Carmelite friars,36.0,0.0,52.952529,-1.151728
+S016560,"Oxford, St Frideswide",Augustinian canons,18.0,0.0,51.749821,-1.255702
+S016576,"Oxford, Canterbury College",Benedictine monks,6.0,0.0,51.751042,-1.254349
+S016531,"Oxford, Durham College",Benedictine monks,10.0,0.0,51.755605,-1.256076
+S016574,"Oxford, Gloucestershire College",Benedictine monks,13.0,0.0,51.755055,-1.264026
+R000091,Pheleley or Pheleleie or Felelia,Benedictine monks,0.0,0.0,51.878222,-1.431501
+S016611,Littlemore,Benedictine nuns,0.0,10.0,51.717023,-1.211946
+S016611,Studley (Oxfordshire),Benedictine nuns,0.0,50.0,51.717023,-1.211946
+S016531,"Oxford, St Bernard's College",Cistercian monks,0.0,0.0,51.756228,-1.258507
+R000092,Thame,Cistercian monks,17.0,0.0,51.727898,-0.963871
+S016574,Oxford,Carmelite friars,70.0,0.0,51.753993,-1.261112
+S016789,Brooke,Augustinian canons,3.0,0.0,52.64683,-0.751034
+S017373,Ludlow,Carmelite friars,0.0,0.0,52.371668,-2.720169
+R000093,"Brewood, White Ladies or Brewood, St Leonard",Augustinian canonesses,0.0,10.0,52.665831,-2.258148
+R000094,Lilleshall,Augustinian canons,13.0,0.0,52.724649,-2.390192
+R000095,Alberbury,Grandmontine monks,10.0,0.0,52.73101,-2.926417
+R000096,Barlinch,Augustinian canons,10.0,0.0,51.050244,-3.529371
+R000097,Burtle Moor or Burcle or Sprawlesmede,Augustinian canons,3.0,0.0,51.186064,-2.873678
+R000098,Stavordale,Augustinian canons,13.0,0.0,51.08687,-2.377828
+R000099,Worspring,Augustinian canons,16.0,0.0,51.390586,-2.945072
+R000100,Athelney,Benedictine monks,18.0,0.0,51.058404,-2.934746
+S017496,Bath,Benedictine monks,30.0,0.0,51.3817,-2.359172
+S017529,Hinton,Carthusian monks,20.0,0.0,51.331136,-2.320016
+S017732,Cleeve,Cistercian monks,28.0,0.0,51.157289,-3.363685
+S000132,Calwich,Augustinian canons,4.0,0.0,52.986611,-1.809216
+R000101,Ranton,Augustinian canons,8.0,0.0,52.815837,-2.241191
+S018481,St Thomas near Stafford,Augustinian canons,16.0,0.0,52.804062,-2.07551
+S000984,Stone,Augustinian canons,13.0,0.0,52.901628,-2.143353
+S000953,Burton,Benedictine monks,31.0,0.0,52.800774,-1.629339
+R000102,Canwell,Benedictine monks,6.0,0.0,52.602351,-1.78452
+R000103,Blithbury,Benedictine nuns,0.0,0.0,52.785697,-1.867312
+R000104,"Brewood, Black Ladies",Benedictine nuns,0.0,5.0,52.681695,-2.226519
+R000105,Dieulacres or Poulton,Cistercian monks,10.0,0.0,53.117947,-2.026359
+R000106,Radmore,Cistercian monks,16.0,0.0,52.703275,-1.939011
+S019507,Butley,Augustinian canons,26.0,0.0,52.089969,1.465415
+S019472,Chipley,Augustinian canons,3.0,0.0,52.118466,0.572185
+R000107,Herringfleet or St Olave's,Augustinian canons,16.0,0.0,52.538116,1.624272
+S019593,"Ipswich, St Peter or Ipswich, St Peter and St Paul",Augustinian canons,13.0,0.0,52.053083,1.154133
+S013244,"Thetford, Holy Sepulchre",Augustinian canons,9.0,0.0,52.413639,0.740584
+S019213,Bury St Edmunds,Benedictine monks,70.0,0.0,52.242925,0.717068
+R000108,Edwardstone,Benedictine monks,2.0,0.0,52.058467,0.828802
+S019356,Snape,Benedictine monks,10.0,0.0,52.16803,1.493975
+S019604,"Sudbury, St Bartholomew",Benedictine monks,2.0,0.0,52.052071,0.727329
+S014664,"Thetford, St George & St Gregory",Benedictine nuns,0.0,26.0,52.406296,0.751542
+S019067,Sibton,Cistercian monks,20.0,0.0,52.275694,1.465264
+R000109,"Wangford or St Peter's, Reydon",Cluniac monks,4.0,0.0,52.354458,1.619702
+R000110,Leiston,Premonstratensian canons,16.0,0.0,52.221647,1.57746
+S019593,Ipswich,Carmelite friars,40.0,0.0,52.056915,1.154108
+R000111,Merton or St Mary of Merton,Augustinian canons,20.0,0.0,51.414189,-0.181242
+S019909,Newark or New Place by Guildford,Augustinian canons,13.0,0.0,51.308781,-0.507514
+S013141,Sheen,Carthusian monks,0.0,0.0,51.468876,-0.314708
+S019753,Bermondsey,Cluniac monks,24.0,0.0,51.497448,-0.080141
+S020221,Hardham or Heringham,Augustinian canons,8.0,0.0,50.944653,-0.52947
+S001048,Hastings or Warbleton,Augustinian canons,5.0,0.0,50.856182,0.577135
+R000112,Pynham or De Calceto or La Chaucee,Augustinian canons,3.0,0.0,50.847366,-0.54583
+R000113,Shulbred or Shulbrede or Wolinchmere,Augustinian canons,6.0,0.0,51.061711,-0.751119
+S020837,Atherington,Benedictine monks,16.0,0.0,50.799212,-0.579667
+R000114,Rusper,Benedictine nuns,0.0,13.0,51.114352,-0.301408
+S020398,Robertsbridge,Cistercian monks,15.0,0.0,50.987211,0.499192
+S011075,Bayham or Beigham,Premonstratensian canons,16.0,0.0,51.103929,0.355355
+S021224,Alcester,Benedictine monks,10.0,0.0,52.219043,-1.873102
+R000115,Alvecote,Benedictine monks,4.0,0.0,52.635508,-1.630798
+S021109,Wolston,Benedictine monks,16.0,0.0,52.379313,-1.391699
+R000116,Henwood or Estwell,Benedictine nuns,0.0,15.0,52.405867,-1.731716
+S020965,Polesworth,Benedictine nuns,0.0,16.0,52.617845,-1.612966
+R000117,"Coventry, St Anne",Carthusian monks,0.0,0.0,52.400997,-1.494136
+R000118,Merevale,Cistercian monks,10.0,0.0,52.577164,-1.570487
+R000119,Stoneleigh,Cistercian monks,15.0,0.0,52.33847,-1.5332
+S021191,Pinley,Cistercian nuns,0.0,9.0,52.289626,-1.68806
+R000120,Nuneaton,Fontevraud nuns,0.0,89.0,52.525293,-1.477238
+S021227,Thelsford,Trinitarian brothers,16.0,0.0,52.222129,-1.603836
+S021090,Coventry,Carmelite friars,20.0,0.0,52.405018,-1.50491
+S021445,Ravenstonedale,Gilbertine canons,16.0,0.0,54.433198,-2.429689
+R000121,Shap,Premonstratensian canons,16.0,0.0,54.530336,-2.699813
+S021404,Appleby,Carmelite friars,12.0,0.0,54.581284,-2.490636
+S022245,Ivychurch or Ederose,Augustinian canons,14.0,0.0,51.048159,-1.741498
+R000122,Longleat,Augustinian canons,6.0,0.0,51.186063,-2.274577
+R000123,Maiden Bradley,Augustinian canons,13.0,0.0,51.161902,-2.288348
+S021734,Kington St Michael,Benedictine nuns,0.0,13.0,51.49911,-2.152498
+S022207,Wilton,Benedictine nuns,0.0,80.0,51.078407,-1.859614
+S001149,Stanley,Cistercian monks,5.0,0.0,51.447692,-2.057526
+S021823,Marlborough,Carmelite friars,16.0,0.0,51.419267,-1.731507
+R000124,Dodford,Augustinian canons,3.0,0.0,52.35407,-2.099895
+S022621,Evesham,Benedictine monks,38.0,0.0,52.091653,-1.947392
+R000125,Cookhill,Cistercian nuns,0.0,12.0,52.265463,-1.863253
+S022364,"Dudley, St James",Cluniac monks,3.0,0.0,52.516969,-2.08681
+R000126,Halesowen,Premonstratensian canons,16.0,0.0,52.443461,-2.036708
+S023967,"York, All Saints, Fishergate",Benedictine monks,4.0,0.0,53.953467,-1.073928
+S024205,"York, Holy Trinity",Benedictine monks,16.0,0.0,53.956582,-1.088979
+S023965,"York, St Mary",Benedictine monks,60.0,0.0,53.962222,-1.087873
+S024205,"York, St Clement or Clementhorpe",Benedictine nuns,0.0,13.0,53.950932,-1.08347
+S023967,"York, St Andrew",Gilbertine canons,8.0,0.0,53.952349,-1.076447
+S023964,York,Carmelite friars,40.0,0.0,53.958914,-1.077468
+R000127,Bridlington,Augustinian canons,30.0,0.0,54.094237,-0.201942
+S023126,Haltemprice,Augustinian canons,13.0,0.0,53.764498,-0.420021
+S023921,Kirkham,Augustinian canons,26.0,0.0,54.082805,-0.876467
+S023180,North Ferriby,Augustinian canons,16.0,0.0,53.719262,-0.502754
+R000128,Burstall or Birstall,Benedictine monks,16.0,0.0,53.646286,0.05778
+S022933,Nunburnholme,Benedictine nuns,0.0,10.0,53.924519,-0.702896
+R000129,Thicket,Benedictine nuns,0.0,16.0,53.882429,-0.938473
+S023136,Hull or Kingston upon Hull,Carthusian monks,0.0,0.0,53.748962,-0.332857
+R000130,Meaux,Cistercian monks,42.0,0.0,53.839327,-0.343204
+S024305,Esholt,Cistercian nuns,0.0,14.0,53.852632,-1.71612
+S024305,Swine,Cistercian nuns,0.0,30.0,53.852632,-1.71612
+S023136,Kingston upon Hull,Carmelite friars,25.0,0.0,53.742522,-0.33605
+R000131,Hood,Augustinian canons,1.0,0.0,54.234072,-1.227524
+R000132,Marton,Augustinian canons,16.0,0.0,54.118447,-1.107046
+R000133,Goathland,Benedictine monks,1.0,0.0,54.394091,-0.706197
+S023285,Middlesbrough,Benedictine monks,3.0,0.0,54.582676,-1.233927
+S023576,Foukeholme,Benedictine nuns,0.0,4.0,54.33963,-1.315573
+S023477,Marrick,Benedictine nuns,0.0,20.0,54.375571,-1.898481
+S022733,Yedingham or Little Mareis,Benedictine nuns,0.0,16.0,54.206025,-0.628213
+R000134,Jervaulx,Cistercian monks,20.0,0.0,54.267037,-1.738118
+R000135,Wykeham,Cistercian nuns,0.0,18.0,54.223669,-0.525943
+R000136,Grosmont,Grandmontine monks,5.0,0.0,54.44065,-0.724918
+S001314,Scarborough,Carmelite friars,16.0,0.0,54.284356,-0.39652
+S023982,Bolton,Augustinian canons,15.0,0.0,53.982903,-1.890116
+R000137,Drax,Augustinian canons,13.0,0.0,53.747383,-0.985528
+R000138,Healaugh Park,Augustinian canons,10.0,0.0,53.911052,-1.262501
+S024500,Nostell,Augustinian canons,26.0,0.0,53.65059,-1.386827
+R000139,Kirkstall,Cistercian monks,36.0,0.0,53.820642,-1.606946
+R000140,Roche,Cistercian monks,20.0,0.0,53.402477,-1.183355
+R000141,Kirklees,Cistercian nuns,0.0,12.0,53.695171,-1.736743
+S024315,Nun Appleton,Cistercian nuns,0.0,30.0,53.853047,-1.156807
+R000142,Sinningthwaite,Cistercian nuns,0.0,16.0,53.932532,-1.298388
+R000143,Monk Bretton,Cluniac monks,16.0,0.0,53.554124,-1.437828
+S024256,Arthington,Cluniac nuns,0.0,19.0,53.901719,-1.562041
+R000144,Knaresborough,Trinitarian brothers,16.0,0.0,53.99586,-1.45717
+S024624,Doncaster,Carmelite friars,0.0,0.0,53.522578,-1.134902
+S013186,London,Carmelite friars,80.0,0.0,51.513312,-0.107208
