@@ -19,32 +19,8 @@ enabled: true
 
 steps:
 
-  # ---------------------------------------------
-  # WAVE 0: RELIGIOUS RESIDENTS
-  # ---------------------------------------------
-  - name: "Religious residents to monastic houses"
-    type: "venue"
-    description: "Allocate monks/nuns (12+) to monastic houses by sex, before household waves claim the population"
-
-    venue_type: "monastic_house"
-
-    subset_key: "resident"
-
-    eligibility:
-      - attribute: "age"
-        min: 12
-
-    capacity_config:
-      attribute_capacities:
-        column_mappings:
-          male_residents:
-            sex: "male"
-          female_residents:
-            sex: "female"
-      fallback_strategy: "strict"  # no overflow between sexes
-
-    strategy: "random"
-    max_allocations: null
+  # Religious residents (monastic_house) are created on top of the population
+  # after household allocation, by religious_residents.py.
 
   # ---------------------------------------------
   # WAVE 1: NUCLEAR FAMILIES

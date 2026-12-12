@@ -3,7 +3,7 @@ title: Implement church_assignment.py
 type: task (AFK)
 status: open
 assignee:
-blocked_by: []
+blocked_by: [12]
 ---
 ## Question
 

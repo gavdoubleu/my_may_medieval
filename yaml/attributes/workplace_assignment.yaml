@@ -42,6 +42,12 @@ filters:
     numerical:
       min: 18
       max: 64
+  religious:
+    attribute: "religious"
+    type: "categorical"
+    description: "The religious work in their monastic house"
+    categorical:
+      exclude: [true]
 
 # ============================================================================
 # Data Sources

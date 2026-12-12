@@ -4,13 +4,17 @@ Source: ~/Documents/Black_Death/Churches/output/religious_residences.csv
 (TEMP-keyed). Each house is matched to its nearest settlement. Within
 IN_SETTLEMENT_THRESHOLD_KM it sits in that settlement's geo_unit. Beyond it the
 house gets its own minted geo_unit R{n:06d} (houses sharing coordinates share
-one), with County and parish_id taken from the nearest settlement.
+one), with County and parish_id taken from the nearest settlement. Houses with
+no residents in 1348 (mostly later foundations) are dropped before placement.
 
 Writes:
 - data/venues/religious_residences.csv (geo_unit = S… or R…)
 - R… rows appended to geography_lay_subsidies/{hierarchy,coord_mbd_temp_id}.csv
   (existing R… rows replaced, so reruns are idempotent)
 - data/parish_churches/minted_geo_unit_parishes.csv: R… geo_unit → parish_id
+- all-zero R… rows in population_lay_subsidies/demography_{male,female}.csv
+  (MAY requires a demography row per loaded geo_unit; the religious are added
+  later by religious_residents.py)
 """
 
 from pathlib import Path
@@ -33,10 +37,19 @@ COORDINATES_PATH = GEOGRAPHY_DIRECTORY / "coord_mbd_temp_id.csv"
 SETTLEMENT_PARISHES_PATH = DATA_DIRECTORY / "parish_churches" / "settlement_parish_churches.csv"
 VENUES_OUTPUT_PATH = DATA_DIRECTORY / "venues" / "religious_residences.csv"
 MINTED_PARISHES_OUTPUT_PATH = DATA_DIRECTORY / "parish_churches" / "minted_geo_unit_parishes.csv"
+DEMOGRAPHY_PATHS = [
+    DATA_DIRECTORY / "population_lay_subsidies" / f"demography_{sex}.csv" for sex in ("male", "female")
+]
 
 
 def settlement_geo_unit(settlement_id: int) -> str:
     return f"S{int(settlement_id):06d}"
+
+
+def drop_unoccupied_houses(houses: pd.DataFrame) -> pd.DataFrame:
+    """Drop houses with no residents (not standing in 1348)."""
+    occupied = (houses["male_residents"].fillna(0) + houses["female_residents"].fillna(0)) > 0
+    return houses[occupied].reset_index(drop=True)
 
 
 def nearest_settlements(houses: pd.DataFrame, settlements: pd.DataFrame) -> pd.DataFrame:
@@ -125,12 +138,21 @@ def place_religious_houses(
     return venues.reset_index(drop=True), minted_hierarchy, minted_coordinates, minted_parishes
 
 
-def drop_minted_rows(frame: pd.DataFrame) -> pd.DataFrame:
-    return frame[~frame["MBD_Temp_ID"].str.startswith(MINTED_PREFIX)]
+def drop_minted_rows(frame: pd.DataFrame, id_column: str = "MBD_Temp_ID") -> pd.DataFrame:
+    return frame[~frame[id_column].str.startswith(MINTED_PREFIX)]
+
+
+def with_empty_demography_rows(demography: pd.DataFrame, minted_geo_units) -> pd.DataFrame:
+    """Replace any R… rows with all-zero rows for the given minted geo_units."""
+    lay_demography = drop_minted_rows(demography, "geo_unit")
+    empty_rows = pd.DataFrame(0, index=range(len(minted_geo_units)), columns=lay_demography.columns)
+    empty_rows["geo_unit"] = list(minted_geo_units)
+    return pd.concat([lay_demography, empty_rows], ignore_index=True)
 
 
 def main():
-    houses = pd.read_csv(SOURCE_PATH)
+    source_houses = pd.read_csv(SOURCE_PATH)
+    houses = drop_unoccupied_houses(source_houses)
     hierarchy = drop_minted_rows(pd.read_csv(HIERARCHY_PATH))
     coordinates = drop_minted_rows(pd.read_csv(COORDINATES_PATH))
     settlement_parishes = pd.read_csv(SETTLEMENT_PARISHES_PATH)
@@ -145,8 +167,14 @@ def main():
     pd.concat([hierarchy, minted_hierarchy]).to_csv(HIERARCHY_PATH, index=False)
     pd.concat([coordinates, minted_coordinates]).to_csv(COORDINATES_PATH, index=False)
     minted_parishes.to_csv(MINTED_PARISHES_OUTPUT_PATH, index=False)
+    for demography_path in DEMOGRAPHY_PATHS:
+        demography = pd.read_csv(demography_path)
+        with_empty_demography_rows(demography, minted_hierarchy["MBD_Temp_ID"]).to_csv(
+            demography_path, index=False
+        )
 
     in_settlement = venues["geo_unit"].str.startswith("S")
+    print(f"Dropped {len(source_houses) - len(houses)} houses with no residents")
     print(
         f"{len(venues)} houses: {in_settlement.sum()} in settlements, "
         f"{(~in_settlement).sum()} beside ({len(minted_hierarchy)} minted geo_units)"

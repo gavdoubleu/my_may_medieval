@@ -26,6 +26,8 @@ A full-England world `.h5` built by `create_world_medieval_updated.py` from the 
 - [Build parish church venues from parish_churches.csv](tickets/02-parish-church-venues.md): `churches.csv` = 9420 venues, one per Parish, at `S{church_settlement_id:06d}`, `parish_id` property; all in hierarchy.
 - [How do people attend their parish church?](tickets/03-church-attendance-by-parish.md): custom `church_assignment.py` via geo_unit → `parish_id` → church; everyone attends (incl. religious); `R…` units use nearest settlement's parish; religious get a `religious` attribute.
 - [Place religious houses in or beside settlements](tickets/05-religious-houses-to-settlements.md): 1 km threshold; 672 houses in S units, 145 in 144 minted `R…` units (County + parish of nearest S); `build_religious_residence_venues.py`.
+- [How are religious residents created on top of the population?](tickets/06-create-religious-residents.md): new people created after households (`religious_residents.py`), ages ≥10 from the national lay profile, `religious` + `monastic_order` props; 0-resident houses dropped; excluded from travel/sailing/lords land/workplace.
+- [Implement religious_residents.py](tickets/12-implement-religious-residents.md): 13,947 religious created after households; 798 houses, 138 R units (zero demography rows); world build script stale vs MAY preflight API.
 
 ## Not yet specified
 

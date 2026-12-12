@@ -30,6 +30,16 @@ Provisioned by two independent, coexisting mechanisms (`fair_assignment.py`/`tra
 - **Travel-driven**: `convert_to_guest_houses` converts households per `large_geo_units_csv` (`Num_guest_houses` column), for travel/sailing waypoint geo_units unrelated to fairs.
 Fair-driven provisioning always runs first; travel-driven provisioning skips any geo_unit that already has guest_house venues entirely (no top-up), since the two purposes (fair lodging vs travel-route stops) don't need to be reconciled into one combined cap.
 
+**Parish church**:
+A church `Venue` (`venue_type="church"`), one per Parish, standing in its Church settlement. Every resident of every Settlement in the Parish attends it, whatever their age or residence, the religious included.
+_Avoid_: church (unqualified); "local church" (the old one-per-geo_unit churches).
+
+**Religious**:
+A person living in a Monastic house (monk, nun, canon, friar). Added on top of the Lay Subsidy population, since the religious were exempt from it.
+
+**Monastic house**:
+A religious house (monastery, priory, nunnery, friary) standing in 1348, represented as a residence `Venue` (`venue_type="monastic_house"`). It is home and workplace to its Religious, and to no one else. Houses with no residents in 1348 (later foundations) are not modelled.
+
 ## Relationships
 
 - A **Fair** Venue hosts one or more **Feasts**, each with its own `Subset` (`subset_key='attendee'`, `activity_type=f'Fair_{feast_id}'`).

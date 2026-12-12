@@ -23,6 +23,7 @@ from world_specific_code.MedievalYaml.travel_assignment import assign_travel_act
 from world_specific_code.MedievalYaml.lords_land_assignment import assign_lords_land_venues
 from world_specific_code.MedievalYaml.market_assignment import assign_market_venues
 from world_specific_code.MedievalYaml.fair_assignment import load_fair_venues
+from world_specific_code.MedievalYaml.religious_residents import create_religious_residents
 from world_specific_code.MedievalYaml.calendar_event_registry import CalendarEventRegistry
 
 from may.social_networks import SocialNetworkBuilder
@@ -121,6 +122,15 @@ def main():
     logger.info("")
     logger.info("Creating World object...")
     world = World(geography=geo, population=population, venues=venues, household_distributor=household_distributor)
+
+    # Religious: added on top of the Lay Subsidy population (they were exempt from it)
+    religious_config = config.get("religious", {})
+    create_religious_residents(
+        world,
+        male_demography_path=os.path.join(population.data_dir, male_file),
+        female_demography_path=os.path.join(population.data_dir, female_file),
+        min_age=religious_config.get("min_age", 10),
+    )
     logger.info(world)
 
     # Create fair venues, fair-driven guest houses, and register day-trip/lodging

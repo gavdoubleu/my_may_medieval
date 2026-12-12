@@ -17,6 +17,8 @@ population:
     - social_contacts_local # intra-settlement W-S contacts
     - social_contacts_near  # near-range inter-settlement contacts (0.01–4 km)
     - social_contacts_med   # medium-range inter-settlement contacts (3–12 km)
+    - religious             # True for residents of a monastic_house; only set on the religious
+    - monastic_order        # order of their monastic_house; only set on the religious
 
 # =============================================
 # GEOGRAPHY
