@@ -20,7 +20,7 @@ A full-England world `.h5` built by `create_world_medieval_updated.py` from the 
 
 - Religious residents are added on top of the demography, because the religious were exempt from the Lay Subsidy (charting).
 - A religious house outside any settlement gets its own geo_unit, with a minted `R…` id and County taken from the nearest settlement (charting).
-- One priest per parish church: a local adult man who lives at the church (charting).
+- One priest per parish church: a man added on top of the population (clergy exempt from the Lay Subsidy) who lives at the church (charting; revised in [Allocate one priest per parish church](tickets/07-allocate-priests.md)).
 - [Swap in updated markets and fairs data](tickets/01-swap-markets-fairs-data.md): markets/fairs keyed by `S{settlement_id:06d}`, nearest-geo_unit fallback for null ids; 1896 market, 1579 fair venues.
 - [Rerun or remap travel and sailing data for S-ids?](tickets/04-travel-sailing-rebuild-approach.md): remap TEMP→nearest S, large towns → most populous S within 3 km; no pipeline rerun.
 - [Build parish church venues from parish_churches.csv](tickets/02-parish-church-venues.md): `churches.csv` = 9420 venues, one per Parish, at `S{church_settlement_id:06d}`, `parish_id` property; all in hierarchy.
@@ -28,7 +28,7 @@ A full-England world `.h5` built by `create_world_medieval_updated.py` from the 
 - [Place religious houses in or beside settlements](tickets/05-religious-houses-to-settlements.md): 1 km threshold; 672 houses in S units, 145 in 144 minted `R…` units (County + parish of nearest S); `build_religious_residence_venues.py`.
 - [How are religious residents created on top of the population?](tickets/06-create-religious-residents.md): new people created after households (`religious_residents.py`), ages ≥10 from the national lay profile, `religious` + `monastic_order` props; 0-resident houses dropped; excluded from travel/sailing/lords land/workplace.
 - [Implement religious_residents.py](tickets/12-implement-religious-residents.md): 13,947 religious created after households; 798 houses, 138 R units (zero demography rows); world build script stale vs MAY preflight API.
-- [Allocate one priest per parish church](tickets/07-allocate-priests.md): `priest_allocation.py` after religious; household man ≥24, unpartnered preferred, church settlement → rest of Parish → create; `church` now a residence, subset `priest`.
+- [Allocate one priest per parish church](tickets/07-allocate-priests.md): `create_priests` after religious: one new man per church, age ≥24 from the national male profile; `church` now a residence, subset `priest`.
 
 ## Not yet specified
 

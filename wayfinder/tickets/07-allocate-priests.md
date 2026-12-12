@@ -11,11 +11,9 @@ Decided: one adult man per parish church, drawn from the church settlement, move
 
 ## Resolution
 
-- New `priest_allocation.py` (`allocate_priests`), called in `create_world_medieval_updated.py` right after `create_religious_residents`, so after households and before fairs, guest houses, travel, lands and church attendance ([Implement church_assignment.py](11-implement-church-assignment.md)).
-- Candidate: household man aged ≥ `priests.min_age` (new `config.yaml` block, default 24, canonical age for ordination since Vienne 1311), not `religious`, not already a priest. Unpartnered men (no `cohabiting_couple`) are preferred; random pick.
-- Search order: church settlement → other loaded settlements of the same Parish (`settlement_parish_churches.csv`), nearest first; a man from elsewhere moves geo_unit to the church settlement. None found → new man created on top, age from the national male distribution ≥ min_age.
-- Household left: he leaves his subset; empty subsets are dropped; an emptied household venue is removed (`remove_venue`). A partnered priest's `cohabiting_couple` is cleared on both sides.
-- Priest: `residence` activity at the church, subset `priest`, `priest=True` (added to `serialization_config.yaml`). `church` is now `is_residence: true` in `venues_config.yaml`. `lords_land_assignment.py` skips priests; travel/sailing need no change (they draw from households).
-- Tests: `tests/test_priest_allocation.py` (5); 28/28 pass.
-- Integration check (scratch, new MAY API, Huntingdonshire + Rutland, households from a **synthetic** S-keyed household file): 152 churches → 152 priests, all from the church settlement, 0 created; 12 left a partner; 90 single-man households removed (17,913 → 17,823); ages 24–71, median 37; no one without a residence.
-- **Found:** `data/households/household_comp_simple.csv` is TEMP-keyed; household allocation raises under S ids ("188 MBD_Temp_ID(s) … have no household data row"). Noted on [Check lords land and household steps under S-ids](08-check-lords-land-households.md).
+- **Revised by user:** priests are created on top of the population rather than taken from households, because the clergy were exempt from the Lay Subsidy (same reasoning as the religious). That removes the household-leaving and no-eligible-man questions. Superseded first version: commit 98785f8.
+- `priest_allocation.py` (`create_priests`): one new man per loaded church. His age is sampled from the national lay male distribution ≥ `priests.min_age` (`config.yaml`, default 24, the canonical minimum age for ordination since Vienne 1311). He is placed in the church's geo_unit, has `priest=True`, and has the `residence` activity at the church with subset `priest`. Called in `create_world_medieval_updated.py` right after `create_religious_residents`, so after households.
+- `church` is now `is_residence: true` (`venues_config.yaml`). `priest` was added to `serialization_config.yaml`. `lords_land_assignment.py` skips priests. Travel and sailing need no change because they only draw from households.
+- Tests: `tests/test_priest_allocation.py` (2); 25/25 pass.
+- Integration check (scratch, new MAY API, Huntingdonshire + Rutland, households from a **synthetic** S-keyed file): 152 churches → 152 priests, ages 24–86 (median 36); households unchanged (17,913); no one without a residence.
+- **Found:** `data/households/household_comp_simple.csv` is TEMP-keyed, and household allocation raises under S ids. Noted on [Check lords land and household steps under S-ids](08-check-lords-land-households.md).

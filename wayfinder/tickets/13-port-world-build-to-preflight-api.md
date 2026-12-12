@@ -17,5 +17,5 @@ blocked_by: []
   - `serialization.config_file` is not set (the current file uses an `output:` block instead);
   - `timeline` is missing, but it must be `enabled: true` with at least one step, including `residence_allocation` when households are enabled.
 - Working reference: `MAY/create_world.py` `main()`. The old `PopulationManager(geo, data_dir)` + `load_demographics_from_csv` path is replaced by `PopulationManager.build(context[PopulationManager], geography=geo)`.
-- Do not break: `create_religious_residents` must run after household allocation and before fairs; it needs the demography CSV paths (`population.data_dir` + file names) and `religious.min_age` from `config.yaml`. `allocate_priests` runs right after it (needs `priests` config block + male demography path).
+- Do not break: `create_religious_residents` must run after household allocation and before fairs; it needs the demography CSV paths (`population.data_dir` + file names) and `religious.min_age` from `config.yaml`. `create_priests` runs right after it (needs `priests.min_age` + male demography path).
 - Tests: `python -m pytest tests -q` (23 pass at time of writing).
